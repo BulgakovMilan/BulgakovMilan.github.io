@@ -1,0 +1,1375 @@
+{
+  "id": "heart-4chamber-cutaway-v2",
+  "version": "2.1.0",
+  "qualityTier": "v2_hq_sculpt",
+  "glbUrl": "/models/heart-4chamber-cutaway.glb",
+  "glbSha256": "8d5d89a171865cb2a8b0e2a978b97517b08bbb57ce1023edb592965e085e964c",
+  "glbBytes": 7490772,
+  "blendSource": "assets/blender/heart-4chamber-cutaway-v2.blend",
+  "license": "CC BY 4.0",
+  "licenseNotice": "/models/HEART-CUTAWAY-LICENSE.md",
+  "author": "Derivative of BodyParts3D / Anatomography 4.0 (DBCLS, CC BY 4.0; 141 verified cardiac, coronary, and great-vessel meshes from body-{8,9,11,13,14}.bin; 5 misclassified brain ventricles strictly excluded) combined with original Blender 5.3 HQ v2.1.0 internal cardiac micro-anatomy sculpture (Trabeculae carneae, BVH-clamped Trabecula septomarginalis, BVH-snapped branching Chordae tendineae, Septum interventriculare pars muscularis & membranacea, Fossa ovalis & Limbus, Crista terminalis & Musculi pectinati, posteromedial LV papillary head, enclosed pulmonary/aortic sinus root windows, waxy subepicardial sulcal fat cushions), strict >= 1.8 mm BVH cavity clearance, differentiated Sapin-grounded PBR tissues, coronal cut-plane COLOR_0 rim shading, 24-ray BVH contact AO, TEX_IMAGE + COLOR_0 glTF roundtrip verification, and 33 Sapin/TA98 landmarks authored for ClinContour (03-Anatomy).",
+  "notes": [
+    "v2.1.0 PBR tissue differentiation: glistening wet endocardium (0.24-0.30), striated myocardial cut-wall (0.46-0.54) with fiber-oriented domain-warped micro-bump, waxy warm-amber subepicardial adipose (0.34-0.40), pearlescent fibrous valve cusps (0.38-0.46), and smooth elastic great-vessel tunica adventitia (0.32-0.44).",
+    "v2.1.0 anatomical polish: BVH-snapped secondary/tertiary chordae tendineae insertions onto AV leaflets, BVH-clamped RV moderator band + LV basal trabecular arches, deepened Fossa ovalis saucer & horseshoe limbus relief, and coronal cutaway cross-section wall darkening in COLOR_0.",
+    "v2.1.0 glTF roundtrip gate: asserts 100% expected mesh presence, 0 invalid polygon/vertex normals, 100% COLOR_0 preservation, and 100% baseColorTexture TEX_IMAGE survival on opaque cardiac PBR materials within <= 128 MiB mobile VRAM."
+  ],
+  "sourceBin": "/models/body-8.bin",
+  "sourceBinSha256": "18beacfdeadc8ad483d692672aae165f4323704cd7a9bfcbebbd703f5e268e25",
+  "extraSourceBins": [
+    "/models/body-9.bin",
+    "/models/body-11.bin",
+    "/models/body-13.bin",
+    "/models/body-14.bin"
+  ],
+  "extraSourceBinSha256s": {
+    "/models/body-9.bin": "0aa8aa09a379a2d759872659a2ef68fc4510ee37e435c4ebc63ee679722a4547",
+    "/models/body-11.bin": "e8c1afe7f30fe710ad164ec9cd2287a32881606e7eb590af47d76b3f84405027",
+    "/models/body-13.bin": "4c51b6be85d5b705d2b52b79b9ad1cdae0b65ad03c9402a2f2673c7633fd94f3",
+    "/models/body-14.bin": "58604526a0cd9e7dca4d8587cd9a42f9dd03ec6c4ebbc22a9bf017b31246f7e7"
+  },
+  "cutawayPlaneZThree": 0.036,
+  "epicardialFatMeshes": [
+    "heart__subepicardial_fat",
+    "heart__subepicardial_fat__lid"
+  ],
+  "medicalReview": "expert_medical_review_pending",
+  "annotationStatus": "provisional_cardiac_cutaway_not_for_official_exam_grading",
+  "gradingEligible": false,
+  "structureCount": 33,
+  "cutawayLidCount": 9,
+  "totals": {
+    "vertices": 96984,
+    "triangles": 179828
+  },
+  "bvhCavityClearanceAudit": {
+    "cavity-left-ventricle": {
+      "checkedVerts": 2720,
+      "vertsAdjusted": 84,
+      "minClearanceMm": 2.14,
+      "breaches": 0,
+      "localFlippedFaces": 0,
+      "endoExcludedFaces": 7218,
+      "signedVolumeCm3": 96.58
+    },
+    "cavity-right-ventricle": {
+      "checkedVerts": 2893,
+      "vertsAdjusted": 33,
+      "minClearanceMm": 2.161,
+      "breaches": 0,
+      "localFlippedFaces": 0,
+      "endoExcludedFaces": 7218,
+      "signedVolumeCm3": 115.67
+    },
+    "cavity-right-atrium": {
+      "checkedVerts": 2718,
+      "vertsAdjusted": 953,
+      "minClearanceMm": 2.14,
+      "breaches": 0,
+      "localFlippedFaces": 0,
+      "endoExcludedFaces": 3498,
+      "signedVolumeCm3": 73.29
+    },
+    "cavity-left-atrium": {
+      "checkedVerts": 2208,
+      "vertsAdjusted": 320,
+      "minClearanceMm": 2.104,
+      "breaches": 0,
+      "localFlippedFaces": 0,
+      "endoExcludedFaces": 3869,
+      "signedVolumeCm3": 45.18
+    }
+  },
+  "roundtripVerification": {
+    "meshes": 44,
+    "vertices": 132870,
+    "polygons": 179828,
+    "materials": 34,
+    "texturedMaterials": 34,
+    "opaqueMaterialsChecked": 34,
+    "colorAttrMeshes": 44,
+    "invalidNormals": 0,
+    "invalidVertexNormals": 0
+  },
+  "qaRenders": [
+    "docs/hq-anatomy-2026-11-23/heart/BLENDER_QA/heart-v2-anterior-intact.png",
+    "docs/hq-anatomy-2026-11-23/heart/BLENDER_QA/heart-v2-anterior-cutaway.png",
+    "docs/hq-anatomy-2026-11-23/heart/BLENDER_QA/heart-v2-closeup-ventricles-chordae.png",
+    "docs/hq-anatomy-2026-11-23/heart/BLENDER_QA/heart-v2-right-atrium-interior.png",
+    "docs/hq-anatomy-2026-11-23/heart/BLENDER_QA/heart-v2-superior-valves-ostia.png",
+    "docs/hq-anatomy-2026-11-23/heart/BLENDER_QA/heart-v2-posterior-coronary-sinus.png",
+    "docs/hq-anatomy-2026-11-23/heart/BLENDER_QA/heart-v2-qa-contact-sheet.png",
+    "docs/hq-anatomy-2026-11-23/heart/BLENDER_QA/heart-before-after-v1-v2.png"
+  ],
+  "structures": [
+    {
+      "id": "wall-ventricle",
+      "key": "wall_ventricle",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ2428",
+      "sourceIds": [
+        "FJ2428"
+      ],
+      "conceptId": "FMA13884",
+      "ru": "Миокард (стенка) желудочков сердца",
+      "latin": "Myocardium ventriculorum",
+      "group": "Стенки сердца",
+      "tissue": "myocardium",
+      "color": "#942830",
+      "recommendedView": "anterior",
+      "sapinNote": "Мышечная оболочка правого и левого желудочков; толщина стенки левого желудочка (10–15 мм) примерно втрое превосходит стенку правого (3–5 мм). Наружная поверхность покрыта эпикардом и субэпикардиальной клетчаткой в венечной и межжелудочковых бороздах.",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "heart__wall_ventricle",
+        "heart__wall_ventricle__lid"
+      ],
+      "lidMeshName": "heart__wall_ventricle__lid",
+      "triangles": 7333,
+      "surfaceAreaCm2": 239.93,
+      "pinPosition": [
+        0.041416,
+        1.298277,
+        -0.005132
+      ],
+      "pinNormal": [
+        -0.3312,
+        -0.19953,
+        0.92222
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "wall-right-atrium",
+      "key": "wall_right_atrium",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ2439",
+      "sourceIds": [
+        "FJ2439"
+      ],
+      "conceptId": "FMA9457",
+      "ru": "Стенка правого предсердия",
+      "latin": "Paries atrii dextri",
+      "group": "Стенки сердца",
+      "tissue": "myocardium_venous",
+      "color": "#7b2d40",
+      "recommendedView": "right_oblique",
+      "sapinNote": "Тонкая (2–3 мм) мышечная стенка правого предсердия с гладким синусом полых вен сзади и рельефом пограничного гребня и гребенчатых мышц кпереди и в правом ушке.",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "heart__wall_right_atrium",
+        "heart__wall_right_atrium__lid"
+      ],
+      "lidMeshName": "heart__wall_right_atrium__lid",
+      "triangles": 6299,
+      "surfaceAreaCm2": 181.47,
+      "pinPosition": [
+        -0.013602,
+        1.310305,
+        -0.000909
+      ],
+      "pinNormal": [
+        -0.24973,
+        -0.1066,
+        0.96243
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "wall-left-atrium",
+      "key": "wall_left_atrium",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ2438",
+      "sourceIds": [
+        "FJ2438"
+      ],
+      "conceptId": "FMA9531",
+      "ru": "Стенка левого предсердия",
+      "latin": "Paries atrii sinistri",
+      "group": "Стенки сердца",
+      "tissue": "myocardium",
+      "color": "#9c303a",
+      "recommendedView": "posterior",
+      "sapinNote": "Задняя камера основания сердца, принимающая четыре лёгочные вены (две правые и две левые); гребенчатые мышцы в ней ограничены полостью левого ушка (Auricula sinistra).",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__wall_left_atrium"
+      ],
+      "lidMeshName": null,
+      "triangles": 8834,
+      "surfaceAreaCm2": 225.23,
+      "pinPosition": [
+        0.021286,
+        1.317654,
+        0.000375
+      ],
+      "pinNormal": [
+        -0.36969,
+        0.17272,
+        -0.91296
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "cavity-left-ventricle",
+      "key": "cavity_left_ventricle",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ2422",
+      "sourceIds": [
+        "FJ2422"
+      ],
+      "conceptId": "FMA9466",
+      "ru": "Полость левого желудочка",
+      "latin": "Cavitas ventriculi sinistri",
+      "group": "Камеры сердца",
+      "tissue": "endocardium_left",
+      "color": "#b8444e",
+      "recommendedView": "left_oblique",
+      "sapinNote": "Конусовидная артериальная камера с гладким аортальным преддверием (Vestibulum aortae) и тонкопетлистыми мясистыми трабекулами; выталкивает кровь через клапан аорты.",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "heart__cavity_left_ventricle",
+        "heart__cavity_left_ventricle__lid"
+      ],
+      "lidMeshName": "heart__cavity_left_ventricle__lid",
+      "triangles": 2464,
+      "surfaceAreaCm2": 69.67,
+      "pinPosition": [
+        0.04159,
+        1.305795,
+        -0.003963
+      ],
+      "pinNormal": [
+        0.79854,
+        0.17989,
+        -0.57444
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "cavity-right-ventricle",
+      "key": "cavity_right_ventricle",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ2423",
+      "sourceIds": [
+        "FJ2423"
+      ],
+      "conceptId": "FMA9291",
+      "ru": "Полость правого желудочка",
+      "latin": "Cavitas ventriculi dextri",
+      "group": "Камеры сердца",
+      "tissue": "endocardium_right",
+      "color": "#7b405a",
+      "recommendedView": "anterior",
+      "sapinNote": "Венозная камера полулунного сечения: трабекулярный приточный отдел отделён наджелудочковым гребнем (Crista supraventricularis) от гладкого артериального конуса (Conus arteriosus).",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "heart__cavity_right_ventricle",
+        "heart__cavity_right_ventricle__lid"
+      ],
+      "lidMeshName": "heart__cavity_right_ventricle__lid",
+      "triangles": 431,
+      "surfaceAreaCm2": 12.36,
+      "pinPosition": [
+        0.00375,
+        1.28785,
+        0.017697
+      ],
+      "pinNormal": [
+        0.41407,
+        -0.05547,
+        -0.90856
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "cavity-left-atrium",
+      "key": "cavity_left_atrium",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ2425",
+      "sourceIds": [
+        "FJ2425"
+      ],
+      "conceptId": "FMA9465",
+      "ru": "Полость левого предсердия",
+      "latin": "Cavitas atrii sinistri",
+      "group": "Камеры сердца",
+      "tissue": "endocardium_left",
+      "color": "#c6545e",
+      "recommendedView": "posterior",
+      "sapinNote": "Гладкая внутренняя выстилка левого предсердия, принимающая артериальную кровь из четырёх лёгочных вен и направляющая её через митральный клапан в левый желудочек.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__cavity_left_atrium"
+      ],
+      "lidMeshName": null,
+      "triangles": 2498,
+      "surfaceAreaCm2": 82.28,
+      "pinPosition": [
+        0.018493,
+        1.321449,
+        -0.025603
+      ],
+      "pinNormal": [
+        0.0058,
+        0.24765,
+        -0.96883
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "cavity-right-atrium",
+      "key": "cavity_right_atrium",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ2424",
+      "sourceIds": [
+        "FJ2424"
+      ],
+      "conceptId": "FMA11359",
+      "ru": "Полость правого предсердия",
+      "latin": "Cavitas atrii dextri",
+      "group": "Камеры сердца",
+      "tissue": "endocardium_right",
+      "color": "#744468",
+      "recommendedView": "right_oblique",
+      "sapinNote": "Принимает венозную кровь из верхней и нижней полых вен и венечного синуса; на медиальной стенке видна овальная ямка (Fossa ovalis), на латеральной — пограничный гребень и гребенчатые мышцы.",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "heart__cavity_right_atrium",
+        "heart__cavity_right_atrium__lid"
+      ],
+      "lidMeshName": "heart__cavity_right_atrium__lid",
+      "triangles": 2113,
+      "surfaceAreaCm2": 77.17,
+      "pinPosition": [
+        -0.033094,
+        1.307531,
+        0.015421
+      ],
+      "pinNormal": [
+        -0.96605,
+        0.05541,
+        0.25235
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "mitral-anterior",
+      "key": "mitral_anterior",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ2420",
+      "sourceIds": [
+        "FJ2420"
+      ],
+      "conceptId": "FMA7242",
+      "ru": "Передняя створка митрального клапана",
+      "latin": "Cuspis anterior valvae mitralis",
+      "group": "Митральный клапан",
+      "tissue": "valve_mitral",
+      "color": "#efe0bd",
+      "recommendedView": "left_oblique",
+      "sapinNote": "Крупная передняя (аортальная) створка левого предсердно-желудочкового клапана (сегменты A1–A3), отделяющая приточный тракт левого желудочка от преддверия аорты; фиксирована сухожильными хордами.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__mitral_anterior"
+      ],
+      "lidMeshName": null,
+      "triangles": 6953,
+      "surfaceAreaCm2": 24.52,
+      "pinPosition": [
+        0.029323,
+        1.297528,
+        0.010844
+      ],
+      "pinNormal": [
+        0.97308,
+        -0.09549,
+        -0.20973
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "mitral-posterior",
+      "key": "mitral_posterior",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ2432",
+      "sourceIds": [
+        "FJ2432"
+      ],
+      "conceptId": "FMA7243",
+      "ru": "Задняя створка митрального клапана",
+      "latin": "Cuspis posterior valvae mitralis",
+      "group": "Митральный клапан",
+      "tissue": "valve_mitral",
+      "color": "#e5cfa1",
+      "recommendedView": "left_oblique",
+      "sapinNote": "Задняя (пристеночная) фестончатая створка митрального клапана (сегменты P1–P3), прикрепляющаяся к левому фиброзному кольцу и получающая хорды от обеих сосочковых мышц левого желудочка.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__mitral_posterior"
+      ],
+      "lidMeshName": null,
+      "triangles": 7198,
+      "surfaceAreaCm2": 26.22,
+      "pinPosition": [
+        0.034342,
+        1.291906,
+        0.001872
+      ],
+      "pinNormal": [
+        0.54658,
+        0.83634,
+        -0.04241
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "tricuspid-anterior",
+      "key": "tricuspid_anterior",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ2421",
+      "sourceIds": [
+        "FJ2421"
+      ],
+      "conceptId": "FMA7238",
+      "ru": "Передняя створка трёхстворчатого клапана",
+      "latin": "Cuspis anterior valvae tricuspidalis",
+      "group": "Трёхстворчатый клапан",
+      "tissue": "valve_tricuspid",
+      "color": "#dfe8ef",
+      "recommendedView": "anterior",
+      "sapinNote": "Наиболее крупная створка правого предсердно-желудочкового клапана; удерживается сухожильными хордами преимущественно от передней сосочковой мышцы правого желудочка.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__tricuspid_anterior"
+      ],
+      "lidMeshName": null,
+      "triangles": 6634,
+      "surfaceAreaCm2": 25.38,
+      "pinPosition": [
+        -0.002351,
+        1.292945,
+        0.036809
+      ],
+      "pinNormal": [
+        -0.53738,
+        0.38866,
+        0.74845
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "tricuspid-posterior",
+      "key": "tricuspid_posterior",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ2433",
+      "sourceIds": [
+        "FJ2433"
+      ],
+      "conceptId": "FMA7239",
+      "ru": "Задняя створка трёхстворчатого клапана",
+      "latin": "Cuspis posterior valvae tricuspidalis",
+      "group": "Трёхстворчатый клапан",
+      "tissue": "valve_tricuspid",
+      "color": "#cedee8",
+      "recommendedView": "anterior",
+      "sapinNote": "Задняя (нижняя) створка правого предсердно-желудочкового клапана, связанная хордами с задней и передней сосочковыми мышцами правого желудочка.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__tricuspid_posterior"
+      ],
+      "lidMeshName": null,
+      "triangles": 6981,
+      "surfaceAreaCm2": 15.12,
+      "pinPosition": [
+        -0.002319,
+        1.286573,
+        0.029637
+      ],
+      "pinNormal": [
+        -0.42502,
+        0.29689,
+        0.85511
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "tricuspid-septal",
+      "key": "tricuspid_septal",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ2436",
+      "sourceIds": [
+        "FJ2436"
+      ],
+      "conceptId": "FMA7240",
+      "ru": "Перегородочная створка трёхстворчатого клапана",
+      "latin": "Cuspis septalis valvae tricuspidalis",
+      "group": "Трёхстворчатый клапан",
+      "tissue": "valve_tricuspid",
+      "color": "#bfd4e2",
+      "recommendedView": "anterior",
+      "sapinNote": "Медиальная створка трёхстворчатого клапана, прилежащая к перепончатой и мышечной частям межжелудочковой перегородки (клинический ориентир треугольника Коха и АВ-узла).",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__tricuspid_septal"
+      ],
+      "lidMeshName": null,
+      "triangles": 6369,
+      "surfaceAreaCm2": 14.09,
+      "pinPosition": [
+        0.00245,
+        1.303452,
+        0.031007
+      ],
+      "pinNormal": [
+        -0.3214,
+        -0.68502,
+        0.6538
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "aortic-anterior",
+      "key": "aortic_anterior",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ2435",
+      "sourceIds": [
+        "FJ2435"
+      ],
+      "conceptId": "FMA7253",
+      "ru": "Заслонка клапана аорты (передняя / кандидат правой коронарной)",
+      "latin": "Valvula semilunaris anterior valvae aortae",
+      "group": "Клапан аорты",
+      "tissue": "valve_aortic",
+      "color": "#f2cf9a",
+      "recommendedView": "superior",
+      "sapinNote": "Полулунная заслонка аортального клапана с узелком (Nodulus Arantii) и луночками (Lunulae), расположенная в пазухе восходящей аорты напротив устья правой венечной артерии (FJ2723). Примечание сверки FMA<->TA98: маркировка anterior по FMA7253 требует врачебного подтверждения (геометрически соответствует правой коронарной заслонке TA98: Valvula semilunaris dextra).",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__aortic_anterior"
+      ],
+      "lidMeshName": null,
+      "triangles": 1298,
+      "surfaceAreaCm2": 3.84,
+      "pinPosition": [
+        0.019573,
+        1.321179,
+        0.023546
+      ],
+      "pinNormal": [
+        -0.3148,
+        0.37485,
+        0.872
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "aortic-left",
+      "key": "aortic_left",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ2426",
+      "sourceIds": [
+        "FJ2426"
+      ],
+      "conceptId": "FMA7254",
+      "ru": "Левая полулунная заслонка клапана аорты",
+      "latin": "Valvula semilunaris sinistra valvae aortae",
+      "group": "Клапан аорты",
+      "tissue": "valve_aortic",
+      "color": "#edc386",
+      "recommendedView": "superior",
+      "sapinNote": "Левая полулунная заслонка клапана аорты внутри левой аортальной пазухи (Sinus aortae), над которой непосредственно отходит ствол левой венечной артерии (FJ2737).",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__aortic_left"
+      ],
+      "lidMeshName": null,
+      "triangles": 1298,
+      "surfaceAreaCm2": 3.84,
+      "pinPosition": [
+        0.023743,
+        1.323196,
+        0.017153
+      ],
+      "pinNormal": [
+        0.64413,
+        0.75722,
+        -0.10825
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "aortic-right",
+      "key": "aortic_right",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ2431",
+      "sourceIds": [
+        "FJ2431"
+      ],
+      "conceptId": "FMA7252",
+      "ru": "Правая полулунная заслонка клапана аорты (кандидат задней некоронарной)",
+      "latin": "Valvula semilunaris dextra valvae aortae",
+      "group": "Клапан аорты",
+      "tissue": "valve_aortic",
+      "color": "#e6b672",
+      "recommendedView": "superior",
+      "sapinNote": "Полулунная заслонка аортального клапана, прилежащая к межпредсердной и перепончатой межжелудочковой перегородке. Примечание сверки FMA<->TA98: в TA98 соответствует задней (некоронарной) заслонке (Valvula semilunaris posterior); сохранена исходная FMA7252-маркировка до врачебного ревью.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__aortic_right"
+      ],
+      "lidMeshName": null,
+      "triangles": 1298,
+      "surfaceAreaCm2": 3.84,
+      "pinPosition": [
+        0.015978,
+        1.320884,
+        0.015866
+      ],
+      "pinNormal": [
+        -0.69867,
+        0.54286,
+        -0.466
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "pulmonary-left",
+      "key": "pulmonary_left",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ2417",
+      "sourceIds": [
+        "FJ2417"
+      ],
+      "conceptId": "FMA7247",
+      "ru": "Левая полулунная заслонка клапана лёгочного ствола",
+      "latin": "Valvula semilunaris sinistra valvae trunci pulmonalis",
+      "group": "Клапан лёгочного ствола",
+      "tissue": "valve_pulmonary",
+      "color": "#cfe9df",
+      "recommendedView": "superior",
+      "sapinNote": "Левая передняя полулунная заслонка клапана лёгочного ствола, заключённая внутри пазухи проксимального лёгочного ствола (FJ2966) на выходе артериального конуса ПЖ.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__pulmonary_left"
+      ],
+      "lidMeshName": null,
+      "triangles": 1298,
+      "surfaceAreaCm2": 4.23,
+      "pinPosition": [
+        0.028112,
+        1.331898,
+        0.046749
+      ],
+      "pinNormal": [
+        0.65669,
+        0.63429,
+        0.40796
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "pulmonary-right",
+      "key": "pulmonary_right",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ2434",
+      "sourceIds": [
+        "FJ2434"
+      ],
+      "conceptId": "FMA7249",
+      "ru": "Правая полулунная заслонка клапана лёгочного ствола",
+      "latin": "Valvula semilunaris dextra valvae trunci pulmonalis",
+      "group": "Клапан лёгочного ствола",
+      "tissue": "valve_pulmonary",
+      "color": "#b7dfd0",
+      "recommendedView": "superior",
+      "sapinNote": "Правая передняя полулунная заслонка клапана лёгочного ствола внутри основания Truncus pulmonalis с узелком (Nodulus valvulae semilunaris) по свободному краю.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__pulmonary_right"
+      ],
+      "lidMeshName": null,
+      "triangles": 1298,
+      "surfaceAreaCm2": 4.23,
+      "pinPosition": [
+        0.019863,
+        1.332714,
+        0.04355
+      ],
+      "pinNormal": [
+        -0.6401,
+        0.76243,
+        -0.09471
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "pulmonary-posterior",
+      "key": "pulmonary_posterior",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ2427",
+      "sourceIds": [
+        "FJ2427"
+      ],
+      "conceptId": "FMA7250",
+      "ru": "Задняя полулунная заслонка клапана лёгочного ствола",
+      "latin": "Valvula semilunaris posterior valvae trunci pulmonalis",
+      "group": "Клапан лёгочного ствола",
+      "tissue": "valve_pulmonary",
+      "color": "#a0d4c1",
+      "recommendedView": "superior",
+      "sapinNote": "Задняя (по FMA7250; обращённая к корню аорты) полулунная заслонка клапана лёгочного ствола; требует окончательной сверки FMA<->TA98 (anterior/dextra/sinistra) при врачебном ревью.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__pulmonary_posterior"
+      ],
+      "lidMeshName": null,
+      "triangles": 1298,
+      "surfaceAreaCm2": 4.23,
+      "pinPosition": [
+        0.027399,
+        1.326629,
+        0.035775
+      ],
+      "pinNormal": [
+        0.27107,
+        0.74858,
+        -0.6051
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "papillary-lv-anterolateral",
+      "key": "papillary_lv_anterolateral",
+      "origin": "bodyparts3d_plus_blender_53_sculpt",
+      "sourceId": "FJ2418",
+      "sourceIds": [
+        "FJ2418"
+      ],
+      "conceptId": "FMA7265",
+      "ru": "Переднелатеральная головка сосочковой мышцы левого желудочка",
+      "latin": "Caput anterolaterale musculi papillaris anterioris ventriculi sinistri",
+      "group": "Сосочковые мышцы",
+      "tissue": "papillary",
+      "color": "#b84048",
+      "recommendedView": "left_oblique",
+      "sapinNote": "Конусовидная головка передней сосочковой мышцы ЛЖ (двойное кровоснабжение из ПМЖВ и ОВ); направляет ветвящиеся сухожильные хорды к обеим створкам митрального клапана.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__papillary_lv_anterolateral"
+      ],
+      "lidMeshName": null,
+      "triangles": 2328,
+      "surfaceAreaCm2": 21.03,
+      "pinPosition": [
+        0.046924,
+        1.287029,
+        0.044149
+      ],
+      "pinNormal": [
+        0.8167,
+        0.47117,
+        -0.33315
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "papillary-lv-lateral",
+      "key": "papillary_lv_lateral",
+      "origin": "bodyparts3d_plus_blender_53_sculpt",
+      "sourceId": "FJ2429",
+      "sourceIds": [
+        "FJ2429"
+      ],
+      "conceptId": "FMA7264",
+      "ru": "Сосочковая мышца левого желудочка (латеральная и заднемедиальная головки)",
+      "latin": "Musculus papillaris ventriculi sinistri (caput laterale et posteromediale)",
+      "group": "Сосочковые мышцы",
+      "tissue": "papillary",
+      "color": "#a8363e",
+      "recommendedView": "left_oblique",
+      "sapinNote": "Крупный сосочковый комплекс ЛЖ (FJ2429 + анатомически дополненная заднемедиальная головка M. papillaris posterior на задненижней стенке ЛЖ, кровоснабжаемая ЗМЖВ и более уязвимая при нижнем ИМ).",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__papillary_lv_lateral"
+      ],
+      "lidMeshName": null,
+      "triangles": 2454,
+      "surfaceAreaCm2": 29.94,
+      "pinPosition": [
+        0.057,
+        1.281529,
+        0.020952
+      ],
+      "pinNormal": [
+        0.31879,
+        0.91217,
+        0.25752
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "papillary-rv-anterior",
+      "key": "papillary_rv_anterior",
+      "origin": "bodyparts3d_plus_blender_53_sculpt",
+      "sourceId": "FJ2419",
+      "sourceIds": [
+        "FJ2419"
+      ],
+      "conceptId": "FMA7260",
+      "ru": "Передняя сосочковая мышца правого желудочка",
+      "latin": "Musculus papillaris anterior ventriculi dextri",
+      "group": "Сосочковые мышцы",
+      "tissue": "papillary",
+      "color": "#9a3f59",
+      "recommendedView": "anterior",
+      "sapinNote": "Наиболее крупная сосочковая мышца ПЖ; к её основанию подходит перегородочно-краевая трабекула (модераторный пучок), а от вершины отходят хорды к передней и задней створкам.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__papillary_rv_anterior"
+      ],
+      "lidMeshName": null,
+      "triangles": 2460,
+      "surfaceAreaCm2": 20.96,
+      "pinPosition": [
+        0.027464,
+        1.270128,
+        0.066211
+      ],
+      "pinNormal": [
+        -0.03599,
+        -0.59492,
+        0.80298
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "papillary-rv-posterior",
+      "key": "papillary_rv_posterior",
+      "origin": "bodyparts3d_plus_blender_53_sculpt",
+      "sourceId": "FJ2430",
+      "sourceIds": [
+        "FJ2430"
+      ],
+      "conceptId": "FMA7261",
+      "ru": "Задняя сосочковая мышца правого желудочка",
+      "latin": "Musculus papillaris posterior ventriculi dextri",
+      "group": "Сосочковые мышцы",
+      "tissue": "papillary",
+      "color": "#8c3750",
+      "recommendedView": "anterior",
+      "sapinNote": "Расположена на задненижней (диафрагмальной) стенке правого желудочка и фиксирует хордами заднюю и перегородочную створки трёхстворчатого клапана.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__papillary_rv_posterior"
+      ],
+      "lidMeshName": null,
+      "triangles": 1962,
+      "surfaceAreaCm2": 15.07,
+      "pinPosition": [
+        0.021236,
+        1.2628,
+        0.04489
+      ],
+      "pinNormal": [
+        -0.63214,
+        0.34678,
+        0.69292
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "papillary-rv-septal",
+      "key": "papillary_rv_septal",
+      "origin": "bodyparts3d_plus_blender_53_sculpt",
+      "sourceId": "FJ2437",
+      "sourceIds": [
+        "FJ2437"
+      ],
+      "conceptId": "FMA7262",
+      "ru": "Перегородочная сосочковая мышца правого желудочка",
+      "latin": "Musculus papillaris septalis ventriculi dextri",
+      "group": "Сосочковые мышцы",
+      "tissue": "papillary",
+      "color": "#7f3249",
+      "recommendedView": "anterior",
+      "sapinNote": "Небольшая сосочковая мышца на межжелудочковой перегородке у нижней границы артериального конуса (мышца Ланчизи), направляющая хорды к перегородочной и передней створкам.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__papillary_rv_septal"
+      ],
+      "lidMeshName": null,
+      "triangles": 2370,
+      "surfaceAreaCm2": 10.11,
+      "pinPosition": [
+        0.022278,
+        1.305581,
+        0.036989
+      ],
+      "pinNormal": [
+        -0.56758,
+        0.4477,
+        0.69095
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "trabeculae-carneae",
+      "key": "trabeculae_carneae",
+      "origin": "original_blender_53_hq_sculpt",
+      "sourceId": null,
+      "sourceIds": [],
+      "conceptId": "TA98",
+      "ru": "Мясистые трабекулы и перегородочно-краевая трабекула",
+      "latin": "Trabeculae carneae (et trabecula septomarginalis)",
+      "group": "Внутренний рельеф желудочков и перегородка",
+      "tissue": "trabeculae",
+      "color": "#942e38",
+      "recommendedView": "anterior",
+      "sapinNote": "Переплетающиеся мышечные перекладины и мостики внутренней стенки желудочков (мелкопетлистые в ЛЖ, более грубые в ПЖ), включая перегородочно-краевую трабекулу ПЖ (модераторный пучок, проводящий правую ножку пучка Гиса к основанию передней сосочковой мышцы) и наджелудочковый гребень.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__trabeculae_carneae"
+      ],
+      "lidMeshName": null,
+      "triangles": 6304,
+      "surfaceAreaCm2": 38.72,
+      "pinPosition": [
+        0.021051,
+        1.274078,
+        0.012742
+      ],
+      "pinNormal": [
+        0.66923,
+        0.35763,
+        0.65133
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "chordae-tendineae",
+      "key": "chordae_tendineae",
+      "origin": "original_blender_53_hq_sculpt",
+      "sourceId": null,
+      "sourceIds": [],
+      "conceptId": "TA98",
+      "ru": "Сухожильные хорды",
+      "latin": "Chordae tendineae",
+      "group": "Сосочковые мышцы",
+      "tissue": "chordae",
+      "color": "#dcd3c4",
+      "recommendedView": "anterior",
+      "sapinNote": "Тонкие ветвящиеся первичные, вторичные и третичные коллагеновые нити (0,3–0,8 мм), идущие от вершин сосочковых мышц к свободному краю и желудочковой поверхности створок митрального и трёхстворчатого клапанов и предотвращающие их пролапс в предсердия в систолу.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__chordae_tendineae"
+      ],
+      "lidMeshName": null,
+      "triangles": 3806,
+      "surfaceAreaCm2": 2.36,
+      "pinPosition": [
+        0.032915,
+        1.285738,
+        0.025843
+      ],
+      "pinNormal": [
+        -0.06066,
+        -0.10155,
+        0.99298
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "septum-interventriculare",
+      "key": "septum_interventriculare",
+      "origin": "bodyparts3d_plus_blender_53_sculpt",
+      "sourceId": "FJ2428",
+      "sourceIds": [
+        "FJ2428"
+      ],
+      "conceptId": "FMA13884",
+      "ru": "Межжелудочковая перегородка (мышечная и перепончатая части)",
+      "latin": "Septum interventriculare (pars muscularis et membranacea)",
+      "group": "Внутренний рельеф желудочков и перегородка",
+      "tissue": "septum",
+      "color": "#a3353b",
+      "recommendedView": "anterior",
+      "sapinNote": "Толстая мышечная перегородка (Pars muscularis, ~9–11 мм), разделяющая правый и левый желудочки, с тонкой верхней фиброзной перепончатой частью (Pars membranacea) под клапаном аорты — частой локализацией врождённых ДМЖП и ходом пучка Гиса.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__septum_interventriculare"
+      ],
+      "lidMeshName": null,
+      "triangles": 416,
+      "surfaceAreaCm2": 35.97,
+      "pinPosition": [
+        0.017794,
+        1.29223,
+        0.02987
+      ],
+      "pinNormal": [
+        -0.75365,
+        -0.21641,
+        0.62062
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "fossa-ovalis",
+      "key": "fossa_ovalis",
+      "origin": "original_blender_53_hq_sculpt",
+      "sourceId": null,
+      "sourceIds": [],
+      "conceptId": "TA98",
+      "ru": "Овальная ямка и край овальной ямки",
+      "latin": "Fossa ovalis et limbus fossae ovalis",
+      "group": "Внутренний рельеф правого предсердия",
+      "tissue": "atrial_relief",
+      "color": "#cb8f96",
+      "recommendedView": "right_oblique",
+      "sapinNote": "Овальное истончённое углубление на межпредсердной перегородке со стороны правого предсердия (остаток плодного Foramen ovale), окружённое сверху и спереди мышечным валиком — краем овальной ямки (Limbus fossae ovalis); книзу виден рельеф устья венечного синуса.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__fossa_ovalis"
+      ],
+      "lidMeshName": null,
+      "triangles": 1184,
+      "surfaceAreaCm2": 5.95,
+      "pinPosition": [
+        -0.002162,
+        1.310462,
+        0.00337
+      ],
+      "pinNormal": [
+        -0.64085,
+        -0.01505,
+        0.76752
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "crista-terminalis-pectinati",
+      "key": "crista_terminalis_pectinati",
+      "origin": "original_blender_53_hq_sculpt",
+      "sourceId": null,
+      "sourceIds": [],
+      "conceptId": "TA98",
+      "ru": "Пограничный гребень и гребенчатые мышцы",
+      "latin": "Crista terminalis et musculi pectinati",
+      "group": "Внутренний рельеф правого предсердия",
+      "tissue": "atrial_relief",
+      "color": "#8e394e",
+      "recommendedView": "right_oblique",
+      "sapinNote": "Вертикальный мышечный пограничный гребень (Crista terminalis, в верхней части у ВПВ расположен синусно-предсердный узел) отделяет гладкий синус полых вен от переднелатеральной стенки и правого ушка, выстланных параллельными гребенчатыми мышцами (Musculi pectinati).",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__crista_terminalis_pectinati"
+      ],
+      "lidMeshName": null,
+      "triangles": 1896,
+      "surfaceAreaCm2": 8.14,
+      "pinPosition": [
+        -0.032255,
+        1.310305,
+        0.017282
+      ],
+      "pinNormal": [
+        0.00949,
+        0.03397,
+        0.99938
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "left-coronary-artery",
+      "key": "left_coronary_artery",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ2737",
+      "sourceIds": [
+        "FJ2737",
+        "FJ2631",
+        "FJ2632",
+        "FJ2633",
+        "FJ2634",
+        "FJ2635",
+        "FJ2636",
+        "FJ2637",
+        "FJ2638",
+        "FJ2639",
+        "FJ2640",
+        "FJ2641",
+        "FJ2642",
+        "FJ2643",
+        "FJ2644",
+        "FJ2645",
+        "FJ2646",
+        "FJ2647",
+        "FJ2648",
+        "FJ2649",
+        "FJ2650",
+        "FJ2651",
+        "FJ2652",
+        "FJ2653",
+        "FJ2654",
+        "FJ2732",
+        "FJ2733",
+        "FJ2734"
+      ],
+      "conceptId": "FMA3855",
+      "ru": "Левая венечная артерия (ПМЖВ и огибающая ветвь)",
+      "latin": "Arteria coronaria sinistra (r. interventricularis ant. et r. circumflexus)",
+      "group": "Венечные сосуды сердца",
+      "tissue": "coronary_artery",
+      "color": "#c92b30",
+      "recommendedView": "anterior",
+      "sapinNote": "Отходит от левой пазухи аорты (FJ2737) и делится на переднюю межжелудочковую ветвь (ПМЖВ / LAD, FJ2631–2648 с диагональными и перегородочными ветвями в передней борозде) и огибающую ветвь (LCx, FJ2649–2654 в левой части венечной борозды).",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "heart__left_coronary_artery",
+        "heart__left_coronary_artery__lid"
+      ],
+      "lidMeshName": "heart__left_coronary_artery__lid",
+      "triangles": 2609,
+      "surfaceAreaCm2": 8.61,
+      "pinPosition": [
+        0.0466,
+        1.329486,
+        0.010952
+      ],
+      "pinNormal": [
+        0.41315,
+        -0.75441,
+        0.51008
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "right-coronary-artery",
+      "key": "right_coronary_artery",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ2723",
+      "sourceIds": [
+        "FJ2723",
+        "FJ2670",
+        "FJ2676",
+        "FJ2671",
+        "FJ2673",
+        "FJ2677",
+        "FJ2667",
+        "FJ2668",
+        "FJ2672",
+        "FJ2674",
+        "FJ2675",
+        "FJ2692",
+        "FJ2693",
+        "FJ2694",
+        "FJ2695",
+        "FJ2696",
+        "FJ2697",
+        "FJ2698",
+        "FJ2699",
+        "FJ2700",
+        "FJ2714",
+        "FJ2715",
+        "FJ2716",
+        "FJ2717",
+        "FJ2718",
+        "FJ2719",
+        "FJ2720",
+        "FJ2721",
+        "FJ2722",
+        "FJ2735",
+        "FJ2736"
+      ],
+      "conceptId": "FMA3802",
+      "ru": "Правая венечная артерия и задняя межжелудочковая ветвь",
+      "latin": "Arteria coronaria dextra (r. interventricularis posterior)",
+      "group": "Венечные сосуды сердца",
+      "tissue": "coronary_artery",
+      "color": "#b4242c",
+      "recommendedView": "posterior",
+      "sapinNote": "Отходит от правой пазухи аорты (FJ2723), проходит в правой части венечной борозды, отдаёт правую краевую ветвь и в области креста сердца (Crux cordis) переходит в заднюю межжелудочковую ветвь (ЗМЖВ / PDA, FJ2692–2700 — правовенечный тип кровоснабжения, 70–85%).",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "heart__right_coronary_artery",
+        "heart__right_coronary_artery__lid"
+      ],
+      "lidMeshName": "heart__right_coronary_artery__lid",
+      "triangles": 4336,
+      "surfaceAreaCm2": 9.15,
+      "pinPosition": [
+        0.022483,
+        1.257764,
+        0.018597
+      ],
+      "pinNormal": [
+        -0.67564,
+        -0.21849,
+        -0.70411
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "coronary-sinus",
+      "key": "coronary_sinus",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ2655",
+      "sourceIds": [
+        "FJ2655",
+        "FJ2656",
+        "FJ2657",
+        "FJ2658",
+        "FJ2659",
+        "FJ2660",
+        "FJ2661",
+        "FJ2662",
+        "FJ2663",
+        "FJ2664",
+        "FJ2665",
+        "FJ2678",
+        "FJ2679",
+        "FJ2680",
+        "FJ2681",
+        "FJ2682",
+        "FJ2683",
+        "FJ2684",
+        "FJ2685",
+        "FJ2686",
+        "FJ2687",
+        "FJ2688",
+        "FJ2689",
+        "FJ2690",
+        "FJ2691",
+        "FJ2701",
+        "FJ2702",
+        "FJ2706",
+        "FJ2707",
+        "FJ2708",
+        "FJ2709",
+        "FJ2710",
+        "FJ2711",
+        "FJ2712",
+        "FJ2713",
+        "FJ2703",
+        "FJ2704",
+        "FJ2705",
+        "FJ2724",
+        "FJ2731",
+        "FJ2725",
+        "FJ2730",
+        "FJ2727",
+        "FJ2728",
+        "FJ2729"
+      ],
+      "conceptId": "FMA4706",
+      "ru": "Венечный синус и вены сердца",
+      "latin": "Sinus coronarius et venae cordis",
+      "group": "Венечные сосуды сердца",
+      "tissue": "coronary_vein",
+      "color": "#345996",
+      "recommendedView": "posterior",
+      "sapinNote": "Главный венозный коллектор сердца (FJ2655) в задней части венечной борозды, впадающий в правое предсердие; собирает большую (FJ2656–2665), среднюю (FJ2678–2691), малую (FJ2724/2731) вены сердца и заднюю вену левого желудочка.",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "heart__coronary_sinus",
+        "heart__coronary_sinus__lid"
+      ],
+      "lidMeshName": "heart__coronary_sinus__lid",
+      "triangles": 5998,
+      "surfaceAreaCm2": 26.13,
+      "pinPosition": [
+        0.017126,
+        1.280767,
+        -0.008124
+      ],
+      "pinNormal": [
+        -0.55717,
+        0.61561,
+        -0.5573
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "aorta-pulmonary-roots",
+      "key": "aorta_pulmonary_roots",
+      "origin": "bodyparts3d_plus_blender_53_sculpt",
+      "sourceId": "FJ3413",
+      "sourceIds": [
+        "FJ3413",
+        "FJ3411",
+        "FJ2966",
+        "FJ3019",
+        "FJ2924"
+      ],
+      "conceptId": "FMA3736",
+      "ru": "Восходящая аорта и лёгочный ствол",
+      "latin": "Aorta ascendens et truncus pulmonalis",
+      "group": "Магистральные сосуды основания сердца",
+      "tissue": "great_vessel",
+      "color": "#c95b5d",
+      "recommendedView": "superior",
+      "sapinNote": "Восходящая аорта с луковицей и пазухами (FJ3413, проксимальная дуга FJ3411) и лёгочный ствол с бифуркацией на правую и левую лёгочные артерии (FJ2966, FJ3019, FJ2924); переднее разрезное окно полностью охватывает оба полулунных клапана и устья венечных артерий.",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "heart__aorta_pulmonary_roots",
+        "heart__aorta_pulmonary_roots__lid"
+      ],
+      "lidMeshName": "heart__aorta_pulmonary_roots__lid",
+      "triangles": 23228,
+      "surfaceAreaCm2": 475.47,
+      "pinPosition": [
+        0.018809,
+        1.357381,
+        0.00758
+      ],
+      "pinNormal": [
+        0.89091,
+        0.37738,
+        0.2527
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "venae-cavae-pulmonales",
+      "key": "venae_cavae_pulmonales",
+      "origin": "bodyparts3d_4_0_derivative",
+      "sourceId": "FJ3645",
+      "sourceIds": [
+        "FJ3645",
+        "FJ3441",
+        "FJ3020",
+        "FJ3040",
+        "FJ2925",
+        "FJ2933",
+        "FJ2944",
+        "FJ2950",
+        "FJ2955"
+      ],
+      "conceptId": "FMA4720",
+      "ru": "Полые вены и лёгочные вены",
+      "latin": "Venae cavae superior et inferior, venae pulmonales",
+      "group": "Магистральные сосуды основания сердца",
+      "tissue": "great_vessel",
+      "color": "#506c9c",
+      "recommendedView": "posterior",
+      "sapinNote": "Проксимальные устьевые манжеты верхней (FJ3645) и нижней (FJ3441) полых вен, впадающих в правое предсердие, и четырёх лёгочных вен (FJ3020, FJ3040, FJ2925–2955), несущих оксигенированную кровь в заднюю стенку левого предсердия.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "heart__venae_cavae_pulmonales"
+      ],
+      "lidMeshName": null,
+      "triangles": 6904,
+      "surfaceAreaCm2": 101.4,
+      "pinPosition": [
+        -0.014988,
+        1.316786,
+        -0.00932
+      ],
+      "pinNormal": [
+        0.7489,
+        -0.25406,
+        -0.61205
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    }
+  ]
+}

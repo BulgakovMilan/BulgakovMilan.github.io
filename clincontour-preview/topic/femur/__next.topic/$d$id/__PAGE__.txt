@@ -1,0 +1,82 @@
+1:"/clincontour-preview/_next/static/chunks/3zim3ghn7r5rp.js"
+2:"/clincontour-preview/_next/static/chunks/0o_eoj8404yuc.js"
+3:"/clincontour-preview/_next/static/chunks/16ooz5qv01w9k.js"
+4:"LoadingBoundaryProvider"
+5:I[39756,["$1","$2","$3"],"$4"]
+6:"$Sreact.fragment"
+8:"ProgressProvider"
+9:I[2428,["$1","$2","$3"],"$8"]
+a:I[33204,["$1","$2","$3"],"Header"]
+b:I[39756,["$1","$2","$3"],"default"]
+c:"/clincontour-preview/_next/static/chunks/20-v9k94zbgnt.js"
+d:I[58298,["$1","$2","$3","$c"],"default"]
+e:I[37457,["$1","$2","$3"],"default"]
+f:I[22016,["$1","$2","$3"],""]
+10:I[33204,["$1","$2","$3"],"Footer"]
+19:"/clincontour-preview/_next/static/chunks/26w674wga3wr3.js"
+1a:"/clincontour-preview/_next/static/chunks/0fg_qalc1l4zi.js"
+1b:"/clincontour-preview/_next/static/chunks/2a5etvieonz0q.js"
+1c:"/clincontour-preview/_next/static/chunks/0rddxg1ex548t.js"
+1d:"/clincontour-preview/_next/static/chunks/42vqzayallvmu.js"
+1e:"/clincontour-preview/_next/static/chunks/27s_tn8z660v6.js"
+1f:"/clincontour-preview/_next/static/chunks/0rv-fqp62ig_-.js"
+20:"/clincontour-preview/_next/static/chunks/1iw_r0sa-wa0o.js"
+21:"/clincontour-preview/_next/static/chunks/22iueb946sqk7.js"
+22:"/clincontour-preview/_next/static/chunks/3sqdm2mnsyjoc.js"
+23:"/clincontour-preview/_next/static/chunks/360x5kgwmn3i-.js"
+24:"/clincontour-preview/_next/static/chunks/3793w-9mcei7f.js"
+25:"/clincontour-preview/_next/static/chunks/0o71rlmvm5whw.js"
+26:I[75066,["$1","$2","$3","$19","$1a","$1b","$1c","$1d","$1e","$1f","$20","$21","$22","$23","$24","$25"],"TopicOverview"]
+37:"ViewportBoundary"
+38:I[97367,["$1","$2","$3"],"$37"]
+39:"MetadataBoundary"
+3a:I[97367,["$1","$2","$3"],"$39"]
+3b:"$Sreact.suspense"
+:HL["/clincontour-preview/_next/static/chunks/09gu6t5q80v_o.css","style"]
+:HL["/clincontour-preview/_next/static/chunks/2_ru-qatpjj57.css","style"]
+:HL["/clincontour-preview/_next/static/chunks/2hti0xnzdt0eu.css","style"]
+7:T4d9,(function(){var b="/clincontour-preview";if(!b)return;function rw(u){if(typeof u!=="string")return u;if((u.startsWith("/models/")||u.startsWith("/atlas-full/")||u.startsWith("/images/"))&&!u.startsWith(b+"/"))return b+u;var o=window.location.origin;if(u.startsWith(o+"/models/")||u.startsWith(o+"/atlas-full/")||u.startsWith(o+"/images/"))return o+b+u.slice(o.length);return u;}var of=window.fetch;if(of){window.fetch=function(i,n){if(typeof i==="string")return of.call(this,rw(i),n);if(typeof URL!=="undefined"&&i instanceof URL){var r=rw(i.toString());return of.call(this,r===i.toString()?i:r,n);}if(i&&typeof i==="object"&&"url"in i&&typeof i.url==="string"){var ru=rw(i.url);if(ru!==i.url)return of.call(this,new Request(ru,i),n);}return of.call(this,i,n);};}var ox=XMLHttpRequest.prototype.open;if(ox){XMLHttpRequest.prototype.open=function(m,u){var a=Array.prototype.slice.call(arguments);if(typeof u==="string")a[1]=rw(u);return ox.apply(this,a);};}document.addEventListener("click",function(e){var el=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(!el)return;var h=el.getAttribute("href");if(h&&(h.startsWith("/models/")||h.startsWith("/atlas-full/"))&&!h.startsWith(b+"/")){el.setAttribute("href",b+h);}},true);})();12:X
+15:X
+15:C
+27:Tb0a,## Обязательно: 1. Положение и показ
+Бедренная кость — femur — кость бедра. Найдите целую кость справа и слева: сторона относится к человеку, а не к краю экрана. Для ориентировки направьте головку медиально, а шероховатую линию назад. Поворот модели меняет ракурс, но не анатомическую сторону.
+
+## Обязательно: 2. Проксимальный конец и тело
+Головка бедренной кости — caput femoris; шейка — collum femoris. Большой вертел — trochanter major, малый вертел — trochanter minor. На задней поверхности тела проходит шероховатая линия — linea aspera. Назовите эти ориентиры устно; выбор целой кости не считается показом головки или вертела.
+
+## Второй приоритет: 3. Дистальный конец
+Медиальный мыщелок бедренной кости — condylus medialis femoris; латеральный мыщелок бедренной кости — condylus lateralis femoris. Межмыщелковая ямка — fossa intercondylaris — расположена сзади, надколенниковая поверхность — facies patellaris — спереди. Не путайте мыщелки с надмыщелками.
+
+## Дополнительно: 4. Связь с коленом
+Перейдите к теме «Коленный сустав» и сравните целые кости в общем наборе. Объясните, почему спереди и сзади дистальный конец выглядит по-разному. Контуры исходной сетки не доказывают точность суставной поверхности.
+
+## Статус проверки
+Авторский учебный черновик первого курса. Постраничная сверка с Сапиным не выполнена; страницы и цитаты из него не заявляются. Отдельные факты и термины сверены с открытыми источниками, перечисленными в конце урока. Русские формулировки и полный устный ответ требуют анатомической рецензии. В 3D оцениваются только целые кости; хрящ, мениски, связки и костные ориентиры отдельно не размечены.18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$6","c",{"children":[["$","$L26",null,{"topic":{"id":"femur","sectionId":"lower-limb-bones","title":"Бедренная кость","latin":"femur","summary":"Бедренная кость — самая длинная трубчатая кость тела.","published":true,"minutes":10,"theory":"$27","oralAnswer":"## Название и сторона\nFemur; определите сторону по головке и задней поверхности.\n\n## Проксимальный конец\nCaput femoris, collum femoris, trochanter major et minor.\n\n## Тело и дистальный конец\nLinea aspera; condyli medialis et lateralis, fossa intercondylaris, facies patellaris.\n\n## Показ и ограничения\nПокажите обе целые кости. Ориентиры объясните устно по проверенному препарату или иллюстрации.","source":"https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb","review":"demo","questions":[{"id":"latin","type":"single","prompt":"Какое латинское название соответствует теме «Бедренная кость»?","options":[{"id":"a","text":"femur"},{"id":"b","text":"os hyoideum"},{"id":"c","text":"sutura sagittalis"}],"answer":["a"],"explanation":"Правильный термин: femur."},{"id":"region","type":"single","prompt":"К какому разделу анатомии в данном курсе относится тема «Бедренная кость»?","options":[{"id":"a","text":"Кости нижней конечности"},{"id":"b","text":"Гистология"},{"id":"c","text":"Биохимия"}],"answer":["a"],"explanation":"Тема находится в разделе «Кости нижней конечности»."}],"terms":[],"model":"skeleton","atlasQuery":"femur"}}],["$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33","$L34"],"$L35"]}],"p":"$@36","v":null,"s":"$12"}}]]
+16:[["children",{"s":{"n":"id","t":"d","k":"femur","s":[]},"h":96,"d":{"r":["$","$6","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Le",null,{}]}]]}],"p":"$@17","v":"$15","s":"$12"},"c":"$Q18"}]]
+13:[["children",{"s":"topic","h":96,"d":{"r":["$","$6","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Le",null,{}]}]]}],"p":"$@14","v":"$15","s":"$12"},"c":"$Q16"}]]
+0:{"t":{"t":{"s":"","h":84,"d":{"r":["$","$L5",null,{"loading":[["$","div","l",{"className":"container","role":"status","children":[["$","div",null,{"className":"skeleton"}],["$","p",null,{"children":"Загружаем материалы…"}]]}],[],null],"children":["$","$6","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/clincontour-preview/_next/static/chunks/09gu6t5q80v_o.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/clincontour-preview/_next/static/chunks/2_ru-qatpjj57.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/clincontour-preview/_next/static/chunks/2hti0xnzdt0eu.css","precedence":"next"}],["$","script","script-0",{"src":"/clincontour-preview/_next/static/chunks/3zim3ghn7r5rp.js","async":true}],["$","script","script-1",{"src":"/clincontour-preview/_next/static/chunks/0o_eoj8404yuc.js","async":true}],["$","script","script-2",{"src":"/clincontour-preview/_next/static/chunks/16ooz5qv01w9k.js","async":true}]],["$","html",null,{"lang":"ru","suppressHydrationWarning":true,"data-static-preview":"true","data-source-sha":"0ca14cf4c95bddfebbcc91e0dbe975b7a5da85e4","children":[["$","head",null,{"children":[["$","meta",null,{"name":"robots","content":"noindex,nofollow"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$7"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{document.documentElement.dataset.theme=localStorage.getItem('ffm-theme')||'light'}catch(e){}"}}]]}],["$","body",null,{"children":["$","$L9",null,{"children":[["$","$La",null,{}],["$","main",null,{"id":"main","tabIndex":-1,"children":["$","$Lb",null,{"parallelRouterKey":"children","error":"$d","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/clincontour-preview/_next/static/chunks/20-v9k94zbgnt.js","async":true}]],"template":["$","$Le",null,{}],"notFound":[["$","div",null,{"className":"container empty","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":"Материал не найден"}],["$","p",null,{"children":"Возможно, он ещё не опубликован."}],["$","$Lf",null,{"href":"/disciplines","className":"button","children":"К дисциплинам"}]]}],[]]}]}],["$","$L10",null,{"readOnly":true}]]}]}]]}]]}]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$6","h",{"children":[null,["$","$L38",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L3a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$3b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ФФМ / Практика — учебный тренажёр"}],["$","meta","1",{"name":"description","content":"Независимая образовательная платформа: теория, анатомический атлас и тренировки."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@3c","v":null,"s":"$12"}},"a":"$@3d","u":"$@3e","b":"0ba_T3ENGDwK9J7r2qlmT"}
+3f:I[97367,["$1","$2","$3"],"OutletBoundary"]
+28:["$","script","script-0",{"src":"/clincontour-preview/_next/static/chunks/26w674wga3wr3.js","async":true}]
+29:["$","script","script-1",{"src":"/clincontour-preview/_next/static/chunks/0fg_qalc1l4zi.js","async":true}]
+2a:["$","script","script-2",{"src":"/clincontour-preview/_next/static/chunks/2a5etvieonz0q.js","async":true}]
+2b:["$","script","script-3",{"src":"/clincontour-preview/_next/static/chunks/0rddxg1ex548t.js","async":true}]
+2c:["$","script","script-4",{"src":"/clincontour-preview/_next/static/chunks/42vqzayallvmu.js","async":true}]
+2d:["$","script","script-5",{"src":"/clincontour-preview/_next/static/chunks/27s_tn8z660v6.js","async":true}]
+2e:["$","script","script-6",{"src":"/clincontour-preview/_next/static/chunks/0rv-fqp62ig_-.js","async":true}]
+2f:["$","script","script-7",{"src":"/clincontour-preview/_next/static/chunks/1iw_r0sa-wa0o.js","async":true}]
+30:["$","script","script-8",{"src":"/clincontour-preview/_next/static/chunks/22iueb946sqk7.js","async":true}]
+31:["$","script","script-9",{"src":"/clincontour-preview/_next/static/chunks/3sqdm2mnsyjoc.js","async":true}]
+32:["$","script","script-10",{"src":"/clincontour-preview/_next/static/chunks/360x5kgwmn3i-.js","async":true}]
+33:["$","script","script-11",{"src":"/clincontour-preview/_next/static/chunks/3793w-9mcei7f.js","async":true}]
+34:["$","script","script-12",{"src":"/clincontour-preview/_next/static/chunks/0o71rlmvm5whw.js","async":true}]
+35:["$","$L3f",null,{"children":["$","$3b",null,{"name":"Next.MetadataOutlet","children":"$@40"}]}]
+12:300
+40:null
+3e:true
+12:C
+3d:0
+17:"$undefined"
+14:"$undefined"
+11:"$undefined"
+3c:"$undefined"
+36:"$undefined"

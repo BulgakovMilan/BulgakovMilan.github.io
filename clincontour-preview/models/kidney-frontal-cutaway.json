@@ -1,0 +1,563 @@
+{
+  "id": "kidney-frontal-cutaway-v2",
+  "version": "2.2.2",
+  "qualityTier": "v2_hq_sculpt",
+  "glbUrl": "/models/kidney-frontal-cutaway.glb",
+  "glbSha256": "3c6391690b367dcca92ccca282b9f9da654229af68e57ec163e13b9b0ac4990b",
+  "glbBytes": 9705956,
+  "blendSource": "assets/blender/kidney-frontal-cutaway-v2.blend",
+  "license": "CC BY 4.0",
+  "licenseNotice": "/models/KIDNEY-CUTAWAY-LICENSE.md",
+  "author": "Derivative of BodyParts3D / Anatomography 4.0 (DBCLS, CC BY 4.0; 15 core renal + 8 posterior spatial context meshes incl. T11 vertebra FJ3155 articulating with Costa XI from body-{1,11,13,14}.bin) combined with original Blender 5.3 HQ v2.2.2 internal sculpt (carved 3D Sinus renalis cavity, 9 asymmetric fluted pyramids & 9 cribriform papillae strictly BVH-clamped inside posterior capsule, 8 flush scalloped Bertin columns with seamless isotropic cortical labyrinth & Ferrein medullary ray continuity, pinch-free half-edge-oriented watertight fibrous capsule rim, 9 organic goblet-necked hollow minor calyces with gently scalloped fornix rims and warm pearlescent urothelium, 3 major calyces, C1 Fourier-matched seamless UPJ pelvis, enriched clustered sinus adipose lobules strictly recessed inside posterior wall, smoothly tapered proximal FJ3576 renal artery ostium, sinus-trimmed & Bezier-docked interlobar/arcuate/cortical-radiate vessels strictly BVH-clamped inside cortical silhouette, cylindrical arc-length vessel & fiber-aligned psoas major UVs, and isotropic Voronoi lobulated adrenal PBR), 1024px procedural PBR Albedo/Roughness/Normal textures, 24-ray contact BVH vertex AO, and 15 Sapin/TA98 landmarks authored for ClinContour (03-Anatomy).",
+  "sourceBins": [
+    "/models/body-1.bin",
+    "/models/body-11.bin",
+    "/models/body-13.bin",
+    "/models/body-14.bin"
+  ],
+  "sourceBinSha256s": {
+    "/models/body-1.bin": "aa077a4675f0d0dd3c9b0af39dc8cf6bcb348c3bf7d283478d4206ce30a5a0de",
+    "/models/body-11.bin": "e8c1afe7f30fe710ad164ec9cd2287a32881606e7eb590af47d76b3f84405027",
+    "/models/body-13.bin": "4c51b6be85d5b705d2b52b79b9ad1cdae0b65ad03c9402a2f2673c7633fd94f3",
+    "/models/body-14.bin": "58604526a0cd9e7dca4d8587cd9a42f9dd03ec6c4ebbc22a9bf017b31246f7e7"
+  },
+  "cutawayPlaneZThree": -0.011747,
+  "spatialContextMesh": "kidney__spatial_context",
+  "spatialContextSourceIds": [
+    "FJ3331",
+    "FJ3332",
+    "FJ3155",
+    "FJ3156",
+    "FJ3157",
+    "FJ3159",
+    "FJ3162",
+    "FJ1431"
+  ],
+  "medicalReview": "expert_medical_review_pending",
+  "annotationStatus": "provisional_kidney_cutaway_not_for_official_exam_grading",
+  "gradingEligible": false,
+  "structureCount": 15,
+  "cutawayLidCount": 2,
+  "totals": {
+    "vertices": 134753,
+    "triangles": 268667,
+    "coreVertices": 128326,
+    "coreTriangles": 255821,
+    "spatialContextVertices": 6427,
+    "spatialContextTriangles": 12846
+  },
+  "roundtripVerification": {
+    "meshes": 18,
+    "vertices": 172439,
+    "polygons": 268667,
+    "materials": 17,
+    "opaquePbrMaterials": 17,
+    "texImageMaterials": 17,
+    "uvMeshes": 18,
+    "color0Meshes": 18,
+    "invalidNormals": 0
+  },
+  "qaRenders": [
+    "docs/hq-anatomy-2026-11-23/kidney/BLENDER_QA/kidney-v2-anterior-intact.png",
+    "docs/hq-anatomy-2026-11-23/kidney/BLENDER_QA/kidney-v2-anterior-cutaway.png",
+    "docs/hq-anatomy-2026-11-23/kidney/BLENDER_QA/kidney-v2-anterior-xray-cutaway.png",
+    "docs/hq-anatomy-2026-11-23/kidney/BLENDER_QA/kidney-v2-posterior-context.png",
+    "docs/hq-anatomy-2026-11-23/kidney/BLENDER_QA/kidney-v2-medial-hilum.png",
+    "docs/hq-anatomy-2026-11-23/kidney/BLENDER_QA/kidney-v2-closeup-medulla-calyces.png",
+    "docs/hq-anatomy-2026-11-23/kidney/BLENDER_QA/kidney-v2-qa-contact-sheet.png",
+    "docs/hq-anatomy-2026-11-23/kidney/BLENDER_QA/kidney-before-after-v1-v2.png"
+  ],
+  "structures": [
+    {
+      "id": "fibrous-capsule",
+      "key": "capsule",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "sourceIds": [
+        "FJ3147"
+      ],
+      "conceptId": "FMA7204",
+      "ru": "Фиброзная капсула почки",
+      "latin": "Capsula fibrosa renis",
+      "group": "Оболочка и корковое вещество",
+      "tissue": "capsule",
+      "color": "#7c362e",
+      "recommendedView": "anterior_cutaway",
+      "sapinNote": "Плотная соединительнотканная оболочка, непосредственно покрывающая паренхиму почки с субкапсулярными звёздчатыми венулами (Venulae stellatae); построена как гладкое водонепроницаемое смещение +0,32 мм подразделения FJ3147 с передней рентген-крышкой.",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "kidney__capsule",
+        "kidney__capsule__lid"
+      ],
+      "lidMeshName": "kidney__capsule__lid",
+      "triangles": 24516,
+      "pinPosition": [
+        -0.059049,
+        1.101712,
+        -0.030673
+      ],
+      "pinNormal": [
+        -0.46518,
+        0.13027,
+        0.87558
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "renal-cortex",
+      "key": "cortex",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "sourceIds": [
+        "FJ3147"
+      ],
+      "conceptId": "FMA7204",
+      "ru": "Корковое вещество почки (правая почка)",
+      "latin": "Cortex renalis (Ren dexter)",
+      "group": "Оболочка и корковое вещество",
+      "tissue": "cortex",
+      "color": "#a84f42",
+      "recommendedView": "anterior_cutaway",
+      "sapinNote": "Наружный зернистый слой паренхимы почки толщиной ~7–8 мм, содержащий почечные тельца и извитые канальцы нефронов с лучистой частью (Radii medullares); на фронтальном срезе включает вырезанную 3D-полость почечной пазухи (Sinus renalis) и переходит в столбы Бертена.",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "kidney__cortex",
+        "kidney__cortex__lid"
+      ],
+      "lidMeshName": "kidney__cortex__lid",
+      "triangles": 72645,
+      "pinPosition": [
+        -0.060896,
+        1.098972,
+        -0.015127
+      ],
+      "pinNormal": [
+        0.19036,
+        0.24892,
+        0.94963
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "renal-columns",
+      "key": "renal_columns",
+      "geometryOrigin": "original_blender_53_hq_sculpt",
+      "sourceIds": [],
+      "conceptId": null,
+      "ru": "Почечные столбы (Бертена)",
+      "latin": "Columnae renales",
+      "group": "Мозговое вещество и столбы (срез)",
+      "tissue": "renal_column",
+      "color": "#a84f42",
+      "recommendedView": "anterior_cutaway",
+      "sapinNote": "8 непрерывных дугообразных тяжей коркового вещества, плавно и заподлицо переходящих от наружного коркового ободка между 9 почечными пирамидами; служат коридорами для междолевых артерий и вен (оригинальная анатомическая скульптура Blender 5.3 v2.1).",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "kidney__renal_columns"
+      ],
+      "lidMeshName": null,
+      "triangles": 5120,
+      "pinPosition": [
+        -0.064639,
+        1.094088,
+        -0.013606
+      ],
+      "pinNormal": [
+        -0.04561,
+        0.2821,
+        0.9583
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "medulla-pyramids",
+      "key": "medulla_pyramids",
+      "geometryOrigin": "original_blender_53_hq_sculpt",
+      "sourceIds": [],
+      "conceptId": null,
+      "ru": "Почечные пирамиды (мозговое вещество)",
+      "latin": "Pyramides renales (Medulla renalis)",
+      "group": "Мозговое вещество и столбы (срез)",
+      "tissue": "medulla_pyramid",
+      "color": "#7b2931",
+      "recommendedView": "anterior_cutaway",
+      "sapinNote": "9 асимметричных радиально исчерченных конусовидных участков мозгового вещества (включая парные полюсные доли), образованных прямыми канальцами и собирательными трубочками; основания обращены к коре, вершины переходят в почечные сосочки (Blender 5.3 v2).",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "kidney__medulla_pyramids"
+      ],
+      "lidMeshName": null,
+      "triangles": 3960,
+      "pinPosition": [
+        -0.061883,
+        1.095878,
+        -0.012793
+      ],
+      "pinNormal": [
+        0.19567,
+        -0.16295,
+        0.96704
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "renal-papillae",
+      "key": "renal_papillae",
+      "geometryOrigin": "original_blender_53_hq_sculpt",
+      "sourceIds": [],
+      "conceptId": null,
+      "ru": "Почечные сосочки (решётчатое поле)",
+      "latin": "Papillae renales (Area cribrosa)",
+      "group": "Мозговое вещество и столбы (срез)",
+      "tissue": "papilla",
+      "color": "#d5a79a",
+      "recommendedView": "closeup_medulla_calyces",
+      "sapinNote": "9 закруглённых бледно-розовых вершин почечных пирамид с решётчатым полем (Area cribrosa, Foramina papillaria), погружённых непосредственно в вогнутые чаши малых почечных чашек (оригинальная скульптура Blender 5.3 v2).",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "kidney__renal_papillae"
+      ],
+      "lidMeshName": null,
+      "triangles": 2592,
+      "pinPosition": [
+        -0.058662,
+        1.09639,
+        -0.013839
+      ],
+      "pinNormal": [
+        0.44506,
+        0.23456,
+        0.86424
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "minor-calyces",
+      "key": "minor_calyces",
+      "geometryOrigin": "original_blender_53_hq_sculpt",
+      "sourceIds": [],
+      "conceptId": null,
+      "ru": "Малые почечные чашки",
+      "latin": "Calices renales minores",
+      "group": "Чашечно-лоханочная система и мочеточник",
+      "tissue": "calyx_minor",
+      "color": "#e5cfa8",
+      "recommendedView": "closeup_medulla_calyces",
+      "sapinNote": "9 полых изящных бокаловидных воронкообразных начальных отделов мочевыводящих путей с тонким сводчатым краем (Fornix calicis) и перламутровым уротелиальным блеском, мягко охватывающих почечные сосочки внутри вырезанной почечной пазухи (Blender 5.3 v2.1).",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "kidney__minor_calyces"
+      ],
+      "lidMeshName": null,
+      "triangles": 9072,
+      "pinPosition": [
+        -0.053963,
+        1.096729,
+        -0.014979
+      ],
+      "pinNormal": [
+        0.19589,
+        0.10661,
+        0.97481
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "major-calyces",
+      "key": "major_calyces",
+      "geometryOrigin": "original_blender_53_hq_sculpt",
+      "sourceIds": [],
+      "conceptId": null,
+      "ru": "Большие почечные чашки",
+      "latin": "Calices renales majores",
+      "group": "Чашечно-лоханочная система и мочеточник",
+      "tissue": "calyx_major",
+      "color": "#ddc396",
+      "recommendedView": "anterior_cutaway",
+      "sapinNote": "3 асимметричных мышечно-фиброзных ствола (удлинённая верхняя, компактная средняя и широкая нижняя большие чашки), формирующихся слиянием малых чашек в почечной пазухе (оригинальная скульптура Blender 5.3 v2.1).",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "kidney__major_calyces"
+      ],
+      "lidMeshName": null,
+      "triangles": 2340,
+      "pinPosition": [
+        -0.04972,
+        1.096809,
+        -0.014411
+      ],
+      "pinNormal": [
+        0.02797,
+        -0.12767,
+        0.99142
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "renal-pelvis",
+      "key": "renal_pelvis",
+      "geometryOrigin": "original_blender_53_hq_sculpt",
+      "sourceIds": [],
+      "conceptId": null,
+      "ru": "Почечная лоханка",
+      "latin": "Pelvis renalis",
+      "group": "Чашечно-лоханочная система и мочеточник",
+      "tissue": "pelvis",
+      "color": "#d6ba8c",
+      "recommendedView": "medial_hilum",
+      "sapinNote": "Уплощённая воронкообразная полость в почечной пазухе и воротах почки, объединяющая большие чашки и плавно, без кольцевой ступеньки переходящая в пиелоуретеральный сегмент (ЛМС) правого мочеточника FJ3146; в воротах лежит кзади от сосудов.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "kidney__renal_pelvis"
+      ],
+      "lidMeshName": null,
+      "triangles": 864,
+      "pinPosition": [
+        -0.032425,
+        1.089741,
+        -0.009006
+      ],
+      "pinNormal": [
+        0.89599,
+        0.42871,
+        -0.1158
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "renal-sinus-fat",
+      "key": "sinus_fat",
+      "geometryOrigin": "original_blender_53_hq_sculpt",
+      "sourceIds": [],
+      "conceptId": null,
+      "ru": "Жировая клетчатка почечной пазухи",
+      "latin": "Corpus adiposum sinus renalis",
+      "group": "Чашечно-лоханочная система и мочеточник",
+      "tissue": "sinus_fat",
+      "color": "#e2bc62",
+      "recommendedView": "closeup_medulla_calyces",
+      "sapinNote": "Дольчатая рыхлая жировая клетчатка, заполняющая пространство внутри вогнутой почечной пазухи (Sinus renalis) между чашками, лоханкой и ветвями почечных сосудов и амортизирующая их пульсацию (оригинальная скульптура Blender 5.3 v2).",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "kidney__sinus_fat"
+      ],
+      "lidMeshName": null,
+      "triangles": 4158,
+      "pinPosition": [
+        -0.049802,
+        1.097383,
+        -0.016192
+      ],
+      "pinNormal": [
+        0.36537,
+        0.05736,
+        0.92909
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "right-ureter",
+      "key": "ureter",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "sourceIds": [
+        "FJ3146"
+      ],
+      "conceptId": "FMA15571",
+      "ru": "Правый мочеточник (брюшная часть)",
+      "latin": "Ureter dexter (Pars abdominalis)",
+      "group": "Чашечно-лоханочная система и мочеточник",
+      "tissue": "ureter",
+      "color": "#d6ba8c",
+      "recommendedView": "medial_hilum",
+      "sapinNote": "Забрюшинная мышечно-слизистая трубка (FJ3146, перпендикулярно и плавно сопряжённая с лоханкой на уровне ЛМС), спускающаяся по передней поверхности правой большой поясничной мышцы.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "kidney__ureter"
+      ],
+      "lidMeshName": null,
+      "triangles": 556,
+      "pinPosition": [
+        -0.030058,
+        1.03148,
+        0.007032
+      ],
+      "pinNormal": [
+        0.68802,
+        0.14562,
+        0.71094
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "right-adrenal",
+      "key": "adrenal",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "sourceIds": [
+        "FJ3130"
+      ],
+      "conceptId": "FMA15629",
+      "ru": "Правый надпочечник",
+      "latin": "Glandula suprarenalis dextra",
+      "group": "Почечная ножка, сосуды и надпочечник",
+      "tissue": "adrenal",
+      "color": "#d8a54a",
+      "recommendedView": "superior_adrenal",
+      "sapinNote": "Парная эндокринная железа треугольной формы (FJ3130 с выраженной передней бороздой ворот Sulcus anterior и органической дольчатой золотисто-жёлтой корой), прилежащая к верхнемедиальному полюсу правой почки.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "kidney__adrenal"
+      ],
+      "lidMeshName": null,
+      "triangles": 5446,
+      "pinPosition": [
+        -0.045546,
+        1.147317,
+        -0.00439
+      ],
+      "pinNormal": [
+        0.35488,
+        0.81783,
+        0.45301
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "renal-artery-trunk",
+      "key": "renal_artery_trunk",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "sourceIds": [
+        "FJ3576"
+      ],
+      "conceptId": "FMA66363",
+      "ru": "Ствол правой почечной артерии",
+      "latin": "Arteria renalis dextra (Truncus)",
+      "group": "Почечная ножка, сосуды и надпочечник",
+      "tissue": "renal_artery",
+      "color": "#b82b2e",
+      "recommendedView": "medial_hilum",
+      "sapinNote": "Крупная висцеральная ветвь брюшной аорты (FJ3576, сглаженный проксимальный устьевой калибр без вздутия), входящая в ворота почки между почечной веной и лоханкой.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "kidney__renal_artery_trunk"
+      ],
+      "lidMeshName": null,
+      "triangles": 1692,
+      "pinPosition": [
+        -0.010769,
+        1.112362,
+        0.008558
+      ],
+      "pinNormal": [
+        0.10307,
+        -0.85868,
+        0.50204
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "renal-artery-anterior",
+      "key": "renal_artery_anterior",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "sourceIds": [
+        "FJ3558",
+        "FJ3559",
+        "FJ3560",
+        "FJ3561",
+        "FJ3562",
+        "FJ3563"
+      ],
+      "conceptId": "FMA70486",
+      "ru": "Передняя ветвь правой почечной артерии (сегментарные, междолевые и дуговые ветви)",
+      "latin": "Ramus anterior arteriae renalis dextrae (Aa. interlobares et arcuatae)",
+      "group": "Почечная ножка, сосуды и надпочечник",
+      "tissue": "renal_artery",
+      "color": "#c63336",
+      "recommendedView": "anterior_cutaway",
+      "sapinNote": "Прелоханочная ветвь (FJ3558–FJ3563), отдающая сегментарные артерии и дополненная внутрипочечными междолевыми, дуговыми и корковыми лучистыми ветвями (Blender 5.3 v2.1), идущими в почечных столбах и по корково-мозговой границе.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "kidney__renal_artery_anterior"
+      ],
+      "lidMeshName": null,
+      "triangles": 9120,
+      "pinPosition": [
+        -0.052457,
+        1.097902,
+        -0.013
+      ],
+      "pinNormal": [
+        0.21591,
+        0.06896,
+        0.97397
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "renal-artery-posterior",
+      "key": "renal_artery_posterior",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "sourceIds": [
+        "FJ3573",
+        "FJ3574",
+        "FJ3575"
+      ],
+      "conceptId": "FMA70489",
+      "ru": "Задняя ветвь правой почечной артерии",
+      "latin": "Ramus posterior arteriae renalis dextrae",
+      "group": "Почечная ножка, сосуды и надпочечник",
+      "tissue": "renal_artery",
+      "color": "#9b222a",
+      "recommendedView": "posterior_hilum",
+      "sapinNote": "Позадилоханочная ветвь правой почечной артерии (FJ3573–FJ3575), огибающая почечную лоханку сзади и кровоснабжающая задний сегмент почки.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "kidney__renal_artery_posterior"
+      ],
+      "lidMeshName": null,
+      "triangles": 3498,
+      "pinPosition": [
+        -0.043414,
+        1.105801,
+        -0.018754
+      ],
+      "pinNormal": [
+        0.63884,
+        -0.01342,
+        -0.76922
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "renal-vein",
+      "key": "renal_vein",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "sourceIds": [
+        "FJ3577",
+        "FJ3578"
+      ],
+      "conceptId": "FMA14335",
+      "ru": "Правая почечная вена и внутрипочечное венозное дерево",
+      "latin": "Vena renalis dextra (Vv. interlobares et arcuatae)",
+      "group": "Почечная ножка, сосуды и надпочечник",
+      "tissue": "renal_vein",
+      "color": "#365d9c",
+      "recommendedView": "anterior_cutaway",
+      "sapinNote": "Расположена наиболее кпереди в воротах почки (топография В–А–М: вена — артерия — лоханка/мочеточник; FJ3577–FJ3578 дополнены дуговыми и междолевыми венами Blender 5.3 v2.1) и коротким стволом впадает в нижнюю полую вену.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "kidney__renal_vein"
+      ],
+      "lidMeshName": null,
+      "triangles": 10332,
+      "pinPosition": [
+        -0.047577,
+        1.097926,
+        -0.01518
+      ],
+      "pinNormal": [
+        0.33074,
+        -0.11412,
+        0.9368
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+# License & Provenance Notice — Mid-Sagittal Brain, Brainstem, Ventricles & Pituitary Cutaway (`brain-sagittal-cutaway.glb`)
+
+## License
+- **Derivative License:** Creative Commons Attribution 4.0 International (**CC BY 4.0**), inheriting the upstream license of BodyParts3D 4.0.
+- **License URL:** https://creativecommons.org/licenses/by/4.0/
+
+## Upstream Source Attribution
+- **Source Dataset:** BodyParts3D / Anatomography 4.0 — Database Center for Life Science (**DBCLS**), Japan.
+- **License of Upstream Source:** CC BY 4.0 (`public/models/ATTRIBUTION.md` / `public/models/atlas.json`).
+- **Source chunk files (SHA-256 verified by `scripts/blender/build_brain_cutaway.py` before unpacking):**
+  - `public/models/body-5.bin` — `32a967198ffed45839968228898f3d246c67f86fb26892c3ae270be30e2f1149`
+  - `public/models/body-6.bin` — `1c98dae807210cc51a4abc806134727c9544155cad0cc328cf2e1ae1f954d3ff`
+  - `public/models/body-7.bin` — `06340f48478eb989cec117a558290c0cd54eeead9641b565cbb8aab255b4e56b`
+- **Included Source Mesh IDs (74 real BodyParts3D meshes grouped into 24 Sapin/TA98-labelled structures (expert_medical_review_pending); 0 synthetic primitives):**
+  - **Кора большого мозга (извилины)** (*Cortex cerebri (Gyri cerebri)*):
+    - `FJ1732` (`FMA72670` Left angular gyrus, `body-5.bin`) — левая (+x)
+    - `FJ1744` (`FMA72658` Left inferior frontal gyrus, `body-6.bin`) — левая (+x)
+    - `FJ1746` (`FMA72688` Left inferior temporal gyrus, `body-6.bin`) — левая (+x)
+    - `FJ1748` (`FMA72978` Left insula, `body-6.bin`) — левая (+x)
+    - `FJ1783` (`FMA72690` Left fusiform gyrus, `body-6.bin`) — левая (+x)
+    - `FJ1785` (`FMA72706` Left parahippocampal gyrus, `body-6.bin`) — левая (+x)
+    - `FJ1787` (`FMA72656` Left middle frontal gyrus, `body-6.bin`) — левая (+x)
+    - `FJ1789` (`FMA72686` Left middle temporal gyrus, `body-6.bin`) — левая (+x)
+    - `FJ1791` (`FMA72976` Left occipital lobe, `body-6.bin`) — левая (+x)
+    - `FJ1793` (`FMA256194` Orbital gyrus, `body-6.bin`) — левая (+x)
+    - `FJ1797` (`FMA72666` Left postcentral gyrus, `body-6.bin`) — левая (+x)
+    - `FJ1800` (`FMA72662` Left precentral gyrus, `body-6.bin`) — левая (+x)
+    - `FJ1833` (`FMA72654` Left superior frontal gyrus, `body-6.bin`) — левая (+x)
+    - `FJ1837` (`FMA72801` Anterior part of left superior temporal gyrus, `body-6.bin`) — левая (+x)
+    - `FJ1839` (`FMA72805` Posterior part of left superior temporal gyrus, `body-6.bin`) — левая (+x)
+    - `FJ1841` (`FMA72668` Left supramarginal gyrus, `body-6.bin`) — левая (+x)
+    - `FJ1733` (`FMA72669` Right angular gyrus, `body-5.bin`) — правая (−x, крышка `__lid`)
+    - `FJ1745` (`FMA72657` Right inferior frontal gyrus, `body-6.bin`) — правая (−x, крышка `__lid`)
+    - `FJ1747` (`FMA72687` Right inferior temporal gyrus, `body-6.bin`) — правая (−x, крышка `__lid`)
+    - `FJ1749` (`FMA72977` Right insula, `body-6.bin`) — правая (−x, крышка `__lid`)
+    - `FJ1784` (`FMA72689` Right fusiform gyrus, `body-6.bin`) — правая (−x, крышка `__lid`)
+    - `FJ1786` (`FMA72705` Right parahippocampal gyrus, `body-6.bin`) — правая (−x, крышка `__lid`)
+    - `FJ1788` (`FMA72655` Right middle frontal gyrus, `body-6.bin`) — правая (−x, крышка `__lid`)
+    - `FJ1790` (`FMA72685` Right middle temporal gyrus, `body-6.bin`) — правая (−x, крышка `__lid`)
+    - `FJ1792` (`FMA72975` Right occipital lobe, `body-6.bin`) — правая (−x, крышка `__lid`)
+    - `FJ1794` (`FMA256194` Orbital gyrus, `body-6.bin`) — правая (−x, крышка `__lid`)
+    - `FJ1798` (`FMA72665` Right postcentral gyrus, `body-6.bin`) — правая (−x, крышка `__lid`)
+    - `FJ1801` (`FMA72661` Right precentral gyrus, `body-6.bin`) — правая (−x, крышка `__lid`)
+    - `FJ1834` (`FMA72653` Right superior frontal gyrus, `body-6.bin`) — правая (−x, крышка `__lid`)
+    - `FJ1838` (`FMA72800` Anterior part of right superior temporal gyrus, `body-6.bin`) — правая (−x, крышка `__lid`)
+    - `FJ1840` (`FMA72804` Posterior part of right superior temporal gyrus, `body-6.bin`) — правая (−x, крышка `__lid`)
+    - `FJ1842` (`FMA72667` Right supramarginal gyrus, `body-7.bin`) — правая (−x, крышка `__lid`)
+  - **Белое вещество полушария большого мозга** (*Substantia alba hemispherii cerebri*):
+    - `FJ1758` (`FMA260794` White matter of left cerebral hemisphere, `body-6.bin`) — левая (+x)
+    - `FJ1806` (`FMA260791` White matter of right cerebral hemisphere, `body-6.bin`) — правая (−x, крышка `__lid`)
+  - **Мозолистое тело** (*Corpus callosum*):
+    - `FJ1742` (`FMA86464` Corpus callosum, `body-5.bin`) — срединная (рассечена по средней линии)
+  - **Свод мозга (с комиссурой свода)** (*Fornix cerebri (Commissura fornicis)*):
+    - `FJ1756` (`FMA72925` Left fornix of forebrain, `body-6.bin`) — левая (+x)
+    - `FJ1741` (`FMA61970` Commissure of fornix of forebrain, `body-5.bin`) — срединная (рассечена по средней линии)
+    - `FJ1804` (`FMA72924` Right fornix of forebrain, `body-6.bin`) — правая (−x, крышка `__lid`)
+  - **Передняя спайка** (*Commissura anterior*):
+    - `FJ1734` (`FMA61961` Anterior commissure, `body-5.bin`) — срединная (рассечена по средней линии)
+  - **Поясная извилина** (*Gyrus cinguli*):
+    - `FJ1739` (`FMA72718` Left cingulate gyrus, `body-5.bin`) — левая (+x)
+    - `FJ1740` (`FMA72717` Right cingulate gyrus, `body-5.bin`) — правая (−x, крышка `__lid`)
+  - **Гиппокамп** (*Hippocampus*):
+    - `FJ1759` (`FMA72714` Left hippocampus, `body-6.bin`) — левая (+x)
+    - `FJ1807` (`FMA72713` Right hippocampus, `body-6.bin`) — правая (−x, крышка `__lid`)
+  - **Миндалевидное тело** (*Corpus amygdaloideum*):
+    - `FJ1753` (`FMA72833` Left amygdala, `body-6.bin`) — левая (+x)
+    - `FJ1829` (`FMA72832` Right amygdala, `body-6.bin`) — правая (−x, крышка `__lid`)
+  - **Боковой желудочек** (*Ventriculus lateralis*):
+    - `FJ1767` (`FMA78450` Left lateral ventricle, `body-6.bin`) — левая (+x)
+    - `FJ1814` (`FMA78449` Right lateral ventricle, `body-6.bin`) — правая (−x, крышка `__lid`)
+  - **Таламус** (*Thalamus*):
+    - `FJ1782` (`FMA258716` Left thalamus, `body-6.bin`) — левая (+x)
+    - `FJ1827` (`FMA258714` Right thalamus, `body-6.bin`) — правая (−x, крышка `__lid`)
+  - **Гипоталамус** (*Hypothalamus*):
+    - `FJ1760` (`FMA62008` Hypothalamus, `body-6.bin`) — левая (+x)
+    - `FJ1808` (`FMA62008` Hypothalamus, `body-6.bin`) — правая (−x, крышка `__lid`)
+  - **Сосцевидное тело** (*Corpus mamillare (Corpus mammillare)*):
+    - `FJ1768` (`FMA74877` Mammillary body, `body-6.bin`) — левая (+x)
+    - `FJ1815` (`FMA74877` Mammillary body, `body-6.bin`) — правая (−x, крышка `__lid`)
+  - **Зрительный перекрёст** (*Chiasma opticum*):
+    - `FJ1771` (`FMA62045` Optic chiasm, `body-6.bin`) — левая (+x)
+    - `FJ1818` (`FMA62045` Optic chiasm, `body-6.bin`) — правая (−x, крышка `__lid`)
+  - **Шишковидное тело (эпифиз)** (*Corpus pineale (Epiphysis)*):
+    - `FJ1795` (`FMA62033` Pineal body, `body-6.bin`) — срединная (рассечена по средней линии)
+  - **Гипофиз** (*Hypophysis (Glandula pituitaria)*):
+    - `FJ1796` (`FMA13889` Pituitary gland, `body-6.bin`) — срединная (рассечена по средней линии)
+  - **Средний мозг** (*Mesencephalon*):
+    - `FJ1770` (`FMA61993` Midbrain, `body-6.bin`) — левая (+x)
+    - `FJ1817` (`FMA61993` Midbrain, `body-6.bin`) — правая (−x, крышка `__lid`)
+  - **Ножки мозга** (*Pedunculi cerebri*):
+    - `FJ1774` (`FMA62394` Peduncle of midbrain, `body-6.bin`) — левая (+x)
+    - `FJ1821` (`FMA62394` Peduncle of midbrain, `body-6.bin`) — правая (−x, крышка `__lid`)
+  - **Холмики пластинки крыши** (*Colliculi superiores et inferiores (Lamina tecti)*):
+    - `FJ1779` (`FMA73423` Left superior colliculus, `body-6.bin`) — левая (+x)
+    - `FJ1762` (`FMA73435` Left inferior colliculus, `body-6.bin`) — левая (+x)
+    - `FJ1826` (`FMA73422` Right superior colliculus, `body-6.bin`) — правая (−x, крышка `__lid`)
+    - `FJ1810` (`FMA73434` Right inferior colliculus, `body-6.bin`) — правая (−x, крышка `__lid`)
+  - **Мост** (*Pons*):
+    - `FJ1775` (`FMA67943` Pons, `body-6.bin`) — левая (+x)
+    - `FJ1822` (`FMA67943` Pons, `body-6.bin`) — правая (−x, крышка `__lid`)
+  - **Продолговатый мозг** (*Medulla oblongata*):
+    - `FJ1769` (`FMA62004` Medulla oblongata, `body-6.bin`) — левая (+x)
+    - `FJ1831` (`FMA62004` Medulla oblongata, `body-6.bin`) — правая (−x, крышка `__lid`)
+  - **Мозжечок** (*Cerebellum*):
+    - `FJ1781` (`FMA67944` Cerebellum, `body-6.bin`) — левая (+x)
+    - `FJ1830` (`FMA67944` Cerebellum, `body-6.bin`) — правая (−x, крышка `__lid`)
+  - **III желудочек** (*Ventriculus tertius*):
+    - `FJ1730` (`FMA78454` Third ventricle, `body-5.bin`) — срединная (рассечена по средней линии)
+  - **Водопровод мозга** (*Aqueductus mesencephali*):
+    - `FJ1738` (`FMA78467` Cerebral aqueduct, `body-5.bin`) — срединная (рассечена по средней линии)
+  - **IV желудочек** (*Ventriculus quartus*):
+    - `FJ1731` (`FMA78469` Fourth ventricle, `body-5.bin`) — срединная (рассечена по средней линии)
+
+## Derivative Modifications
+- **v1 (`build_brain_cutaway.py`, 24 structures across 74 BodyParts3D 4.0 meshes):** Per-mesh weld, right-half (−x) meshes grouped as toggleable `*__lid` cutaway lids, unpaired midline meshes bisected exactly on the atlas midline plane and capped, millimetre-fraction concentric offsets to avoid Z-fighting, procedural 512 px roughness/normal maps, global-BVH vertex ambient occlusion, and 24 surface-snapped pins authored in Blender 5.3. (`FJ1843` Tentorium cerebelli excluded because no left counterpart exists.)
+- **HQ v2 pipeline (`build_brain_hq_v2.py`, 38 structures across 116 BodyParts3D 4.0 meshes + 7 `hqDetailMeshes`):** Retains **CC BY 4.0** with zero license mixing (`body-5.bin`, `body-6.bin`, `body-7.bin`, `body-8.bin`, `body-9.bin`). Preserves all 24 v1 structure IDs while expanding into **14 additional Sapin/TA98 structures** (individual cortical gyri `Gyrus precentralis/postcentralis/temporalis superior`, `Lobus occipitalis`, `Insula`; deep basal nuclei `Nucleus caudatus`, `Putamen`, `Globus pallidus`, `Capsula interna`; `Septum pellucidum`, `Plexus choroideus`, `Foramen interventriculare`, `N. et tractus opticus`, `Corpora geniculata` — tagged `bodyparts3d_plus_blender_53_sculpt` or `original_blender_53_hq_sculpt`) plus **7 `hqDetailMeshes`** including cerebellar `Arbor vitae`, cranial nerve rootlets `CN I, III–XII`, and Circle of Willis arterial context. See `docs/hq-anatomy-2026-11-23/brain/BRAIN_HQ_V2_ANATOMICAL_MAP.md`.
+
+## Clean-Room Declaration
+- 0% commercial or proprietary assets from Anatomy Learning or any other commercial atlas were used, inspected at binary level, extracted, or copied.
+
+## Medical Review Status
+- **Status:** `expert_medical_review_pending` (`gradingEligible: false`).
+- **Checklist:** `docs/benchmarks/anatomy-learning-2026-11-22/BRAIN_MEDICAL_REVIEW_CHECKLIST.md`.

@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fdiscipline\u002F[id]","\u002Fresults\u002F[id]","\u002Fsection\u002F[id]","\u002Fstudio\u002Flearn\u002F[organ]","\u002Fstudio\u002Ftopic\u002F[id]","\u002Ftopic\u002F[id]","\u002Ftopic\u002F[id]\u002F[mode]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": "ClinContour (03-Anatomy)",
+  "releaseKind": "read_only_static_preview",
+  "sourceRepo": "BulgakovMilan/ffm-anatomy-platform",
+  "sourceBranch": "agy/anatomy-learning-reference-20261122",
+  "sourceCommit": "0ca14cf4c95bddfebbcc91e0dbe975b7a5da85e4",
+  "sourceCommitShort": "0ca14cf4c9",
+  "publishedAt": "2026-11-27T00:17:55.515935+00:00",
+  "publicUrl": "https://bulgakovmilan.github.io/clincontour-preview/",
+  "basePath": "/clincontour-preview",
+  "pagesRepo": "BulgakovMilan/BulgakovMilan.github.io",
+  "pagesBranch": "main",
+  "preservedRootSiteUrl": "https://bulgakovmilan.github.io/",
+  "rollbackPagesBaseCommit": "77b2bb1b7f2c71860bf28498450245f75778c0d1",
+  "medicalReviewStatus": "expert_medical_review_pending",
+  "gradingEligible": false,
+  "atlasVisualQaPassedGroups": "0/28",
+  "disclaimerRu": "Публичный учебный предпросмотр только для чтения (read-only). Неофициальный проект, не является ресурсом МГУ/ФФМ. Все 3D-модели и ориентиры находятся в статусе ожидания независимой врачебной проверки (expert_medical_review_pending, gradingEligible=false) и не предназначены для клинических решений или официальной экзаменационной аттестации.",
+  "licenses": [
+    "BodyParts3D 4.0 (DBCLS): CC BY 4.0",
+    "BodyParts3D 4.3 (DBCLS): CC BY-SA 2.1 Japan",
+    "Z-Anatomy (joints-zanatomy.glb): CC BY-SA 4.0",
+    "Proprietary Anatomy Learning assets: 0 (strictly excluded)"
+  ],
+  "freshnessGateSnapshot": {
+    "repo": "C:\\Users\\milan\\Documents\\Antigravity-Projects\\03-Anatomy",
+    "semantic_visual_assessment": "NOT_PERFORMED",
+    "medical_expert_review": "NOT_PERFORMED",
+    "freshness_gate_pass": false,
+    "models": [
+      {
+        "model": "scapula",
+        "source": "scripts/blender/build_scapula_hq_v2.py",
+        "asset": "public/models/scapula-bony-markings.glb",
+        "render": "docs/hq-anatomy-2026-11-23/scapula/BLENDER_QA/scapula-v2-qa-contact-sheet.png",
+        "states": {
+          "glb": "STALE_SOURCE_NEWER_THAN_ARTIFACT",
+          "qa": "STALE_SOURCE_NEWER_THAN_ARTIFACT"
+        },
+        "source_commit": "a300e4ac8d",
+        "source_uncommitted": false,
+        "glb_commit": "fd373af78c",
+        "qa_commit": "fd373af78c",
+        "ready_for_visual_review": false
+      },
+      {
+        "model": "kidney",
+        "source": "scripts/blender/build_kidney_hq_v2.py",
+        "asset": "public/models/kidney-frontal-cutaway.glb",
+        "render": "docs/hq-anatomy-2026-11-23/kidney/BLENDER_QA/kidney-v2-qa-contact-sheet.png",
+        "states": {
+          "glb": "COMMIT_FRESH",
+          "qa": "COMMIT_FRESH"
+        },
+        "source_commit": "221dec4c39",
+        "source_uncommitted": false,
+        "glb_commit": "221dec4c39",
+        "qa_commit": "221dec4c39",
+        "ready_for_visual_review": true
+      },
+      {
+        "model": "heart",
+        "source": "scripts/blender/build_heart_hq_v2.py",
+        "asset": "public/models/heart-4chamber-cutaway.glb",
+        "render": "docs/hq-anatomy-2026-11-23/heart/BLENDER_QA/heart-v2-qa-contact-sheet.png",
+        "states": {
+          "glb": "STALE_SOURCE_NEWER_THAN_ARTIFACT",
+          "qa": "STALE_SOURCE_NEWER_THAN_ARTIFACT"
+        },
+        "source_commit": "68d016bf85",
+        "source_uncommitted": true,
+        "glb_commit": "221dec4c39",
+        "qa_commit": "221dec4c39",
+        "ready_for_visual_review": false
+      },
+      {
+        "model": "eyeball",
+        "source": "scripts/blender/build_eyeball_hq_v2.py",
+        "asset": "public/models/eyeball-3layer-cutaway.glb",
+        "render": "docs/hq-anatomy-2026-11-23/eyeball/BLENDER_QA/eyeball-v2-qa-contact-sheet.png",
+        "states": {
+          "glb": "COMMIT_FRESH",
+          "qa": "COMMIT_FRESH"
+        },
+        "source_commit": "68d016bf85",
+        "source_uncommitted": false,
+        "glb_commit": "68d016bf85",
+        "qa_commit": "68d016bf85",
+        "ready_for_visual_review": true
+      }
+    ]
+  },
+  "models": {
+    "kidney": {
+      "glbUrl": "/clincontour-preview/models/kidney-frontal-cutaway.glb",
+      "manifestUrl": "/clincontour-preview/models/kidney-frontal-cutaway.json",
+      "bytes": 9705956,
+      "sha256": "3c6391690b367dcca92ccca282b9f9da654229af68e57ec163e13b9b0ac4990b",
+      "visualQaStatus": "BLIND_PIXEL_PASS (Cycle #30, Carbon High)",
+      "medicalReview": "expert_medical_review_pending",
+      "gradingEligible": false
+    },
+    "eyeball": {
+      "glbUrl": "/clincontour-preview/models/eyeball-3layer-cutaway.glb",
+      "manifestUrl": "/clincontour-preview/models/eyeball-3layer-cutaway.json",
+      "bytes": 5647576,
+      "sha256": "8a96445a0bbc3c6f2afe1761be6e53c2449635882a7c673490f33b03beb00f31",
+      "visualQaStatus": "BLIND_PIXEL_PASS (Cycle #31, Carbon High)",
+      "medicalReview": "expert_medical_review_pending",
+      "gradingEligible": false
+    },
+    "heart": {
+      "glbUrl": "/clincontour-preview/models/heart-4chamber-cutaway.glb",
+      "manifestUrl": "/clincontour-preview/models/heart-4chamber-cutaway.json",
+      "bytes": 7490772,
+      "sha256": "8d5d89a171865cb2a8b0e2a978b97517b08bbb57ce1023edb592965e085e964c",
+      "visualQaStatus": "GLB v2.1.0 (Cycle #30; Cycle #31 4-defect rebuild awaiting HEAVY_OK)",
+      "medicalReview": "expert_medical_review_pending",
+      "gradingEligible": false
+    },
+    "scapula": {
+      "glbUrl": "/clincontour-preview/models/scapula-bony-markings.glb",
+      "manifestUrl": "/clincontour-preview/models/scapula-bony-markings.json",
+      "bytes": 5404312,
+      "sha256": "6f3568ddfd82d80303cc5957cee971050d430c62961c1a27b2154989eb82bca3",
+      "visualQaStatus": "GLB v2.0.0 (Astra 6.2 HQ WIP held in separate branch)",
+      "medicalReview": "expert_medical_review_pending",
+      "gradingEligible": false
+    },
+    "humerus": {
+      "glbUrl": "/clincontour-preview/models/humerus-bony-markings.glb",
+      "manifestUrl": "/clincontour-preview/models/humerus-bony-markings.json",
+      "bytes": 3088308,
+      "sha256": "a7d79a2e856e8bef78a3fd05ef4e7406589f9bd8e4393a72fa107e1fbb9baca6",
+      "visualQaStatus": "GLB v1.1 (WIP pending BVH rebuild)",
+      "medicalReview": "expert_medical_review_pending",
+      "gradingEligible": false
+    },
+    "brain": {
+      "glbUrl": "/clincontour-preview/models/brain-sagittal-cutaway.glb",
+      "manifestUrl": "/clincontour-preview/models/brain-sagittal-cutaway.json",
+      "bytes": 7110152,
+      "sha256": "977a590988e0f629c786ec02e3b694448fc75b9e316ce845e91f87bc59bc133a",
+      "visualQaStatus": "GLB v1.0.0 (v2 awaiting HEAVY_OK)",
+      "medicalReview": "expert_medical_review_pending",
+      "gradingEligible": false
+    }
+  }
+}

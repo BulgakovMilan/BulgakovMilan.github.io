@@ -1,0 +1,796 @@
+{
+  "id": "eyeball-3layer-cutaway-v1",
+  "version": "2.1.0",
+  "qualityTier": "v2_hq_sculpt",
+  "glbUrl": "/models/eyeball-3layer-cutaway.glb",
+  "glbSha256": "8a96445a0bbc3c6f2afe1761be6e53c2449635882a7c673490f33b03beb00f31",
+  "glbBytes": 5647576,
+  "blendSource": "assets/blender/eyeball-3layer-cutaway-v2.blend",
+  "license": "CC BY 4.0",
+  "licenseNotice": "/models/EYEBALL-CUTAWAY-LICENSE.md",
+  "author": "Derivative of BodyParts3D / Anatomography 4.0 (DBCLS, CC BY 4.0; 19 right eyeball/orbit meshes + FJ1380 Trochlea from body-0.bin with connected-component right-orbit stray-island filtering) combined with original Blender 5.3 HQ v2.1.0 intraocular sculpture (polar-UV Macula lutea & depressed Fovea centralis, raised cupped Discus nervi optici, differentiated scarlet arterioles vs dark-red venules of Vasa centralia retinae sparing FAZ, audited 76 radial Processus ciliares & tensioned Zonula ciliaris sheets, serrated 34-tooth Ora serrata, bluish-gray translucent Limbus corneae & annular Sinus venosus sclerae Schlemm canal, optic nerve dural sheath collar), WebGL-calibrated anti-washout optical/tissue PBR (<= 128 MiB mobile VRAM), 24-ray BVH vertex AO (COLOR_0), 100% opaque TEX_IMAGE + COLOR_0 glTF roundtrip verification, and 18 Sapin/TA98 landmarks authored for ClinContour (03-Anatomy).",
+  "notes": [
+    "v2.1.0 optical & tissue PBR realism (<= 128 MiB mobile VRAM: 4x 1024px hero + 12x 512px secondary sets): clear glossy icy-crystal optical Lens with deep dark physiological pupil depth (#07090e-#11151e + glossy specular) framed by a dark crenulated Margo pupillaris ruff and upper-lateral Iris cutaway lid exposing the biconvex lens equator.",
+    "v2.1.0 fundus, ciliary & orbital cone precision: normal-guided posterior retina spherization eliminating the raw BP3D fold temporal to Macula lutea, gracefully curved Murray-law tapering Vasa centralia retinae arcades sparing FAZ >= 1.25 mm, 76 deeply pleated dark brownish-plum Processus ciliares (ciliary_polar UV) + 76 triple-strand radial Zonula ciliaris fans on a terraced cutaway reveal, and Annulus tendineus communis (Zinn's ring) retrobulbar muscle-cone seating guaranteeing >= 1.15 mm positive 3D clearance around Nervus opticus and Glandula lacrimalis.",
+    "v2.1.0 glTF roundtrip gate: asserts 100% expected meshes non-empty, 0 invalid polygon/vertex normals, 100% COLOR_0 preservation, and 100% baseColorTexture TEX_IMAGE survival across all opaque ocular PBR materials."
+  ],
+  "sourceBin": "/models/body-0.bin",
+  "sourceBinSha256": "b33b2b5aac20f35fbf6871f916607bf3c4d386321c8c0fdadcca6b5d24e3641e",
+  "medicalReview": "expert_medical_review_pending",
+  "annotationStatus": "provisional_eyeball_cutaway_not_for_official_exam_grading",
+  "gradingEligible": false,
+  "structureCount": 18,
+  "cutawayLidCount": 7,
+  "totals": {
+    "vertices": 83874,
+    "triangles": 165805
+  },
+  "roundtripVerification": {
+    "meshes": 33,
+    "vertices": 104237,
+    "polygons": 165805,
+    "materials": 26,
+    "texturedMaterials": 20,
+    "opaqueMaterialsChecked": 20,
+    "meshesWithColor0": 33,
+    "invalidNormals": 0
+  },
+  "qaRenders": [
+    "docs/hq-anatomy-2026-11-23/eyeball/BLENDER_QA/eyeball-v2-anterior-cutaway.png",
+    "docs/hq-anatomy-2026-11-23/eyeball/BLENDER_QA/eyeball-v2-closeup-fundus.png",
+    "docs/hq-anatomy-2026-11-23/eyeball/BLENDER_QA/eyeball-v2-closeup-anterior-angle.png",
+    "docs/hq-anatomy-2026-11-23/eyeball/BLENDER_QA/eyeball-v2-lateral-sagittal.png",
+    "docs/hq-anatomy-2026-11-23/eyeball/BLENDER_QA/eyeball-v2-superior-orbit.png",
+    "docs/hq-anatomy-2026-11-23/eyeball/BLENDER_QA/eyeball-v2-posterior-optic.png",
+    "docs/hq-anatomy-2026-11-23/eyeball/BLENDER_QA/eyeball-v2-qa-contact-sheet.png",
+    "docs/hq-anatomy-2026-11-23/eyeball/BLENDER_QA/eyeball-before-after-v1-v2.png"
+  ],
+  "structures": [
+    {
+      "id": "sclera",
+      "key": "sclera",
+      "sourceIds": [
+        "FJ1368"
+      ],
+      "conceptId": "FMA58271",
+      "ru": "Склера (белочная оболочка)",
+      "latin": "Sclera",
+      "group": "Фиброзная оболочка",
+      "tissue": "fibrosa_sclera",
+      "color": "#fbf9f5",
+      "recommendedView": "anterior_cutaway",
+      "sapinNote": "Плотная наружная фиброзная оболочка, составляющая задние 5/6 окружности глазного яблока, переходящая спереди в лимб роговицы и служащая местом прикрепления глазодвигательных мышц.",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "eye__sclera",
+        "eye__sclera__lid"
+      ],
+      "lidMeshName": "eye__sclera__lid",
+      "triangles": 14279,
+      "pinPosition": [
+        -0.023551,
+        1.591371,
+        0.043496
+      ],
+      "pinNormal": [
+        -0.57534,
+        0.38994,
+        0.71898
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "cornea",
+      "key": "cornea",
+      "sourceIds": [
+        "FJ1340"
+      ],
+      "conceptId": "FMA58239",
+      "ru": "Роговица",
+      "latin": "Cornea",
+      "group": "Фиброзная оболочка",
+      "tissue": "fibrosa_cornea",
+      "color": "#b8dff5",
+      "recommendedView": "anterior_cutaway",
+      "sapinNote": "Прозрачная бессосудистая передняя часть фиброзной оболочки (~43 дптр) — главная светопреломляющая среда глаза, плавно сопряжённая со склерой в области лимба.",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "eye__cornea",
+        "eye__cornea__lid"
+      ],
+      "lidMeshName": "eye__cornea__lid",
+      "triangles": 5248,
+      "pinPosition": [
+        -0.032394,
+        1.59626,
+        0.065809
+      ],
+      "pinNormal": [
+        -0.2413,
+        0.06392,
+        0.96834
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "choroid",
+      "key": "choroid",
+      "sourceIds": [
+        "FJ1336",
+        "FJ1337"
+      ],
+      "conceptId": "FMA58299",
+      "ru": "Собственно сосудистая оболочка",
+      "latin": "Choroidea",
+      "group": "Сосудистая оболочка",
+      "tissue": "vasculosa_choroid",
+      "color": "#6b3230",
+      "recommendedView": "anterior_cutaway",
+      "sapinNote": "Богатая сосудами и пигментом задняя часть сосудистой оболочки (увеального тракта), питающая наружные слои сетчатки и поглощающая рассеянный свет.",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "eye__choroid",
+        "eye__choroid__lid"
+      ],
+      "lidMeshName": "eye__choroid__lid",
+      "triangles": 14258,
+      "pinPosition": [
+        -0.026509,
+        1.588763,
+        0.058861
+      ],
+      "pinNormal": [
+        -0.6072,
+        0.35071,
+        0.71296
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "corona-ciliaris",
+      "key": "corona_ciliaris",
+      "sourceIds": [
+        "FJ1338"
+      ],
+      "conceptId": "FMA58483",
+      "ru": "Ресничный венец (часть ресничного тела)",
+      "latin": "Corona ciliaris (pars plicata corporis ciliaris)",
+      "group": "Сосудистая оболочка",
+      "tissue": "vasculosa_ciliary",
+      "color": "#964656",
+      "recommendedView": "lateral_sagittal",
+      "sapinNote": "Содержит ресничную мышцу (M. ciliaris — аккомодация хрусталика) и ~70–80 радиальных ресничных отростков (Processus ciliares), продуцирующих водянистую влагу.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "eye__corona_ciliaris"
+      ],
+      "lidMeshName": null,
+      "triangles": 7552,
+      "pinPosition": [
+        -0.026729,
+        1.591214,
+        0.06076
+      ],
+      "pinNormal": [
+        -0.64237,
+        0.26155,
+        0.72038
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "iris",
+      "key": "iris",
+      "sourceIds": [
+        "FJ1348"
+      ],
+      "conceptId": "FMA58236",
+      "ru": "Радужка",
+      "latin": "Iris",
+      "group": "Сосудистая оболочка",
+      "tissue": "vasculosa_iris",
+      "color": "#bce3f0",
+      "recommendedView": "anterior_cutaway",
+      "sapinNote": "Передний отдел сосудистой оболочки со стромальными криптами, брыжжей (малым артериальным кругом) и отверстием зрачка (Pupilla), регулирующим световой поток.",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "eye__iris",
+        "eye__iris__lid"
+      ],
+      "lidMeshName": "eye__iris__lid",
+      "triangles": 7171,
+      "pinPosition": [
+        -0.030085,
+        1.59441,
+        0.062119
+      ],
+      "pinNormal": [
+        -0.43115,
+        0.39309,
+        0.81215
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "retina",
+      "key": "retina",
+      "sourceIds": [
+        "FJ1367"
+      ],
+      "conceptId": "FMA58607",
+      "ru": "Зрительная часть сетчатки",
+      "latin": "Pars optica retinae",
+      "group": "Внутренняя оболочка (сетчатка)",
+      "tissue": "interna_retina",
+      "color": "#e88d68",
+      "recommendedView": "anterior_cutaway",
+      "sapinNote": "Светочувствительная внутренняя оболочка с жёлтым пятном и центральной ямкой (Macula lutea et fovea centralis), диском зрительного нерва, сосудами сетчатки и зубчатым краем (Ora serrata).",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "eye__retina",
+        "eye__retina__lid"
+      ],
+      "lidMeshName": "eye__retina__lid",
+      "triangles": 19108,
+      "pinPosition": [
+        -0.025255,
+        1.592681,
+        0.044077
+      ],
+      "pinNormal": [
+        -0.5205,
+        0.34156,
+        0.78257
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "lens",
+      "key": "lens",
+      "sourceIds": [
+        "FJ1356"
+      ],
+      "conceptId": "FMA58242",
+      "ru": "Хрусталик",
+      "latin": "Lens",
+      "group": "Светопреломляющий аппарат",
+      "tissue": "refractive_lens",
+      "color": "#c8e4f4",
+      "recommendedView": "lateral_sagittal",
+      "sapinNote": "Двояковыпуклая эластичная прозрачная биологическая линза (задняя поверхность более выпуклая, чем передняя), изменяющая кривизну при аккомодации.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "eye__lens"
+      ],
+      "lidMeshName": null,
+      "triangles": 9132,
+      "pinPosition": [
+        -0.031816,
+        1.596363,
+        0.061497
+      ],
+      "pinNormal": [
+        -0.16196,
+        0.02551,
+        0.98647
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "zonula-ciliaris",
+      "key": "zonula_ciliaris",
+      "sourceIds": [
+        "FJ1371"
+      ],
+      "conceptId": "FMA58839",
+      "ru": "Ресничный поясок (цинновы связки)",
+      "latin": "Zonula ciliaris",
+      "group": "Светопреломляющий аппарат",
+      "tissue": "refractive_lens",
+      "color": "#e8eef5",
+      "recommendedView": "lateral_sagittal",
+      "sapinNote": "Система тонких радиальных волокон (Fibrae zonulares), подвешивающих капсулу хрусталика к ресничному телу и передающих натяжение при аккомодации.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "eye__zonula_ciliaris"
+      ],
+      "lidMeshName": null,
+      "triangles": 7200,
+      "pinPosition": [
+        -0.030327,
+        1.590903,
+        0.05945
+      ],
+      "pinNormal": [
+        -0.31335,
+        0.03158,
+        0.94911
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "vitreous-body",
+      "key": "vitreous_body",
+      "sourceIds": [
+        "FJ1382"
+      ],
+      "conceptId": "FMA58828",
+      "ru": "Стекловидное тело",
+      "latin": "Corpus vitreum",
+      "group": "Светопреломляющий аппарат",
+      "tissue": "refractive_vitreous",
+      "color": "#cbe4fc",
+      "recommendedView": "anterior_cutaway",
+      "sapinNote": "Оптически прозрачное студнеобразное тело (99% воды + гиалуроновая кислота и коллаген), заполняющее стекловидную камеру за хрусталиком и прижимающее сетчатку к сосудистой оболочке.",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "eye__vitreous_body",
+        "eye__vitreous_body__lid"
+      ],
+      "lidMeshName": "eye__vitreous_body__lid",
+      "triangles": 6669,
+      "pinPosition": [
+        -0.029514,
+        1.59511,
+        0.056909
+      ],
+      "pinNormal": [
+        -0.22833,
+        0.1874,
+        0.95538
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "anterior-chamber",
+      "key": "anterior_chamber",
+      "sourceIds": [
+        "FJ1332"
+      ],
+      "conceptId": "FMA58081",
+      "ru": "Передняя камера глазного яблока",
+      "latin": "Camera anterior bulbi",
+      "group": "Светопреломляющий аппарат",
+      "tissue": "refractive_chamber",
+      "color": "#bae6fd",
+      "recommendedView": "lateral_sagittal",
+      "sapinNote": "Пространство между задней поверхностью роговицы и передней поверхностью радужки, заполненное водянистой влагой (Humor aquosus), оттекает через радужно-роговичный угол в шлеммов канал.",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "eye__anterior_chamber",
+        "eye__anterior_chamber__lid"
+      ],
+      "lidMeshName": "eye__anterior_chamber__lid",
+      "triangles": 4190,
+      "pinPosition": [
+        -0.032232,
+        1.594944,
+        0.064883
+      ],
+      "pinNormal": [
+        -0.27263,
+        -0.11781,
+        0.95488
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "optic-nerve",
+      "key": "optic_nerve",
+      "sourceIds": [
+        "FJ1364"
+      ],
+      "conceptId": "FMA50875",
+      "ru": "Зрительный нерв [II]",
+      "latin": "Nervus opticus [II]",
+      "group": "Зрительный нерв и вспомогательный аппарат",
+      "tissue": "nervous_optic",
+      "color": "#f6d874",
+      "recommendedView": "posterior_optic",
+      "sapinNote": "II пара черепных нервов в твёрдом менингеальном влагалище (Vagina externa n. optici), выходящая медиальнее заднего полюса глаза в области решётчатой пластинки склеры.",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "eye__optic_nerve"
+      ],
+      "lidMeshName": null,
+      "triangles": 2952,
+      "pinPosition": [
+        -0.01626,
+        1.60779,
+        0.022527
+      ],
+      "pinNormal": [
+        -0.14397,
+        0.90268,
+        0.40551
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "lacrimal-gland",
+      "key": "lacrimal_gland",
+      "sourceIds": [
+        "FJ1350"
+      ],
+      "conceptId": "FMA59102",
+      "ru": "Слёзная железа",
+      "latin": "Glandula lacrimalis",
+      "group": "Зрительный нерв и вспомогательный аппарат",
+      "tissue": "gland_lacrimal",
+      "color": "#f8ddb0",
+      "recommendedView": "superior_orbit",
+      "sapinNote": "Дольчатая трубчато-альвеолярная железа (глазничная и вековая части) в верхнелатеральном углу глазницы (Fossa glandulae lacrimalis лобной кости).",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "eye__lacrimal_gland"
+      ],
+      "lidMeshName": null,
+      "triangles": 7000,
+      "pinPosition": [
+        -0.043654,
+        1.60835,
+        0.055564
+      ],
+      "pinNormal": [
+        -0.81188,
+        0.04754,
+        0.58188
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "superior-rectus",
+      "key": "superior_rectus",
+      "sourceIds": [
+        "FJ1374"
+      ],
+      "conceptId": "FMA49044",
+      "ru": "Верхняя прямая мышца глаза",
+      "latin": "Musculus rectus superior",
+      "group": "Глазодвигательные мышцы",
+      "tissue": "extraocular_muscle",
+      "color": "#e8a4a4",
+      "recommendedView": "superior_orbit",
+      "sapinNote": "Прикрепляется к склере ~7,7 мм кзади от лимба (спираль Тийо); поворачивает глазное яблоко вверх и медиально; иннервация — n. oculomotorius [III].",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "eye__superior_rectus"
+      ],
+      "lidMeshName": null,
+      "triangles": 2800,
+      "pinPosition": [
+        -0.027285,
+        1.610543,
+        0.04488
+      ],
+      "pinNormal": [
+        -0.15135,
+        0.9815,
+        -0.11728
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "inferior-rectus",
+      "key": "inferior_rectus",
+      "sourceIds": [
+        "FJ1346"
+      ],
+      "conceptId": "FMA49046",
+      "ru": "Нижняя прямая мышца глаза",
+      "latin": "Musculus rectus inferior",
+      "group": "Глазодвигательные мышцы",
+      "tissue": "extraocular_muscle",
+      "color": "#e29a9c",
+      "recommendedView": "lateral_sagittal",
+      "sapinNote": "Прикрепляется к склере ~6,5 мм кзади от лимба; поворачивает глазное яблоко вниз и медиально; иннервация — n. oculomotorius [III].",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "eye__inferior_rectus"
+      ],
+      "lidMeshName": null,
+      "triangles": 2800,
+      "pinPosition": [
+        -0.024322,
+        1.588135,
+        0.041373
+      ],
+      "pinNormal": [
+        -0.25166,
+        0.86684,
+        0.43041
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "medial-rectus",
+      "key": "medial_rectus",
+      "sourceIds": [
+        "FJ1359"
+      ],
+      "conceptId": "FMA49056",
+      "ru": "Медиальная прямая мышца глаза",
+      "latin": "Musculus rectus medialis",
+      "group": "Глазодвигательные мышцы",
+      "tissue": "extraocular_muscle",
+      "color": "#ecaaac",
+      "recommendedView": "superior_orbit",
+      "sapinNote": "Прикрепляется ближе всех к лимбу (~5,5 мм); приводит глазное яблоко кнутри; иннервация — n. oculomotorius [III].",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "eye__medial_rectus"
+      ],
+      "lidMeshName": null,
+      "triangles": 2797,
+      "pinPosition": [
+        -0.017774,
+        1.598934,
+        0.045973
+      ],
+      "pinNormal": [
+        -0.98619,
+        0.14181,
+        0.08555
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "lateral-rectus",
+      "key": "lateral_rectus",
+      "sourceIds": [
+        "FJ1355"
+      ],
+      "conceptId": "FMA49054",
+      "ru": "Латеральная прямая мышца глаза",
+      "latin": "Musculus rectus lateralis",
+      "group": "Глазодвигательные мышцы",
+      "tissue": "extraocular_muscle",
+      "color": "#e49ea6",
+      "recommendedView": "lateral_sagittal",
+      "sapinNote": "Прикрепляется к склере ~6,9 мм кзади от лимба; отводит глазное яблоко кнаружи; иннервация — n. abducens [VI].",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "eye__lateral_rectus"
+      ],
+      "lidMeshName": null,
+      "triangles": 2798,
+      "pinPosition": [
+        -0.037959,
+        1.605081,
+        0.043408
+      ],
+      "pinNormal": [
+        0.00706,
+        0.96096,
+        0.27661
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "superior-oblique",
+      "key": "superior_oblique",
+      "sourceIds": [
+        "FJ1373"
+      ],
+      "conceptId": "FMA49052",
+      "ru": "Верхняя косая мышца глаза",
+      "latin": "Musculus obliquus superior",
+      "group": "Глазодвигательные мышцы",
+      "tissue": "extraocular_muscle",
+      "color": "#dc96a2",
+      "recommendedView": "superior_orbit",
+      "sapinNote": "Перекидывается через хрящевой блок (Trochlea, FJ1380), поворачивает глаз вниз и латерально (инторзия); иннервация — n. trochlearis [IV].",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "eye__superior_oblique"
+      ],
+      "lidMeshName": null,
+      "triangles": 2800,
+      "pinPosition": [
+        -0.028074,
+        1.608935,
+        0.053493
+      ],
+      "pinNormal": [
+        -0.47361,
+        0.25969,
+        0.84158
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "inferior-oblique",
+      "key": "inferior_oblique",
+      "sourceIds": [
+        "FJ1345"
+      ],
+      "conceptId": "FMA49050",
+      "ru": "Нижняя косая мышца глаза",
+      "latin": "Musculus obliquus inferior",
+      "group": "Глазодвигательные мышцы",
+      "tissue": "extraocular_muscle",
+      "color": "#e29ba8",
+      "recommendedView": "anterior_cutaway",
+      "sapinNote": "Начинается от нижней стенки глазницы и прикрепляется позади экватора в области проекции макулы; поворачивает глаз вверх и латерально; иннервация — n. oculomotorius [III].",
+      "hasCutawayLid": false,
+      "meshNames": [
+        "eye__inferior_oblique"
+      ],
+      "lidMeshName": null,
+      "triangles": 2800,
+      "pinPosition": [
+        -0.036243,
+        1.583902,
+        0.054181
+      ],
+      "pinNormal": [
+        -0.45647,
+        0.30536,
+        0.8357
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    }
+  ],
+  "hqDetailMeshes": [
+    {
+      "id": "macula-lutea",
+      "meshName": "eye__macula_lutea",
+      "conceptId": "FMA58637",
+      "geometryOrigin": "original_blender_53_hq_sculpt",
+      "ru": "Жёлтое пятно и центральная ямка",
+      "latin": "Macula lutea et fovea centralis",
+      "triangles": 1080,
+      "pinPosition": [
+        -0.030884,
+        1.596212,
+        0.041786
+      ],
+      "pinNormal": [
+        -0.2256,
+        0.10907,
+        0.96809
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "optic-disc",
+      "meshName": "eye__optic_disc",
+      "conceptId": null,
+      "geometryOrigin": "original_blender_53_hq_sculpt",
+      "ru": "Диск зрительного нерва (сосочек)",
+      "latin": "Discus nervi optici",
+      "triangles": 828,
+      "pinPosition": [
+        -0.027551,
+        1.597154,
+        0.042266
+      ],
+      "pinNormal": [
+        -0.49142,
+        0.21128,
+        0.8449
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "retinal-arteries",
+      "meshName": "eye__retinal_arteries",
+      "conceptId": null,
+      "geometryOrigin": "original_blender_53_hq_sculpt",
+      "ru": "Центральная артерия сетчатки (ветви)",
+      "latin": "Arteria centralis retinae",
+      "triangles": 9344,
+      "pinPosition": [
+        -0.028009,
+        1.595852,
+        0.042447
+      ],
+      "pinNormal": [
+        -0.35567,
+        0.055,
+        0.93299
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "retinal-veins",
+      "meshName": "eye__retinal_veins",
+      "conceptId": null,
+      "geometryOrigin": "original_blender_53_hq_sculpt",
+      "ru": "Центральная вена сетчатки (ветви)",
+      "latin": "Vena centralis retinae",
+      "triangles": 6448,
+      "pinPosition": [
+        -0.027937,
+        1.595506,
+        0.042509
+      ],
+      "pinNormal": [
+        -0.35238,
+        0.08485,
+        0.932
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "schlemm-canal",
+      "meshName": "eye__schlemm_canal",
+      "conceptId": null,
+      "geometryOrigin": "original_blender_53_hq_sculpt",
+      "ru": "Венозный синус склеры (шлеммов канал)",
+      "latin": "Sinus venosus sclerae",
+      "triangles": 2908,
+      "pinPosition": [
+        -0.025865,
+        1.591896,
+        0.061737
+      ],
+      "pinNormal": [
+        -0.47572,
+        0.3651,
+        0.80025
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "limbus-corneae",
+      "meshName": "eye__limbus_corneae",
+      "conceptId": null,
+      "geometryOrigin": "original_blender_53_hq_sculpt",
+      "ru": "Лимб роговицы (роговично-склеральное соединение)",
+      "latin": "Limbus corneae",
+      "triangles": 2882,
+      "pinPosition": [
+        -0.026111,
+        1.591184,
+        0.062156
+      ],
+      "pinNormal": [
+        -0.40786,
+        0.38706,
+        0.82694
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "ora-serrata",
+      "meshName": "eye__ora_serrata",
+      "conceptId": null,
+      "geometryOrigin": "original_blender_53_hq_sculpt",
+      "ru": "Зубчатый край сетчатки",
+      "latin": "Ora serrata",
+      "triangles": 226,
+      "pinPosition": [
+        -0.023852,
+        1.591036,
+        0.058164
+      ],
+      "pinNormal": [
+        -0.78871,
+        0.59765,
+        -0.14401
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "trochlea-orbitalis",
+      "meshName": "eye__trochlea",
+      "conceptId": "FMA49067",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Блок верхней косой мышцы",
+      "latin": "Trochlea musculi obliqui superioris",
+      "triangles": 2388,
+      "pinPosition": [
+        -0.016054,
+        1.612672,
+        0.064905
+      ],
+      "pinNormal": [
+        -0.56898,
+        0.26583,
+        0.7782
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    }
+  ]
+}

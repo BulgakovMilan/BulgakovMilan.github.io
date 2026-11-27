@@ -1,0 +1,1265 @@
+{
+  "id": "brain-sagittal-cutaway-v1",
+  "version": "1.0.0",
+  "glbUrl": "/models/brain-sagittal-cutaway.glb",
+  "glbSha256": "977a590988e0f629c786ec02e3b694448fc75b9e316ce845e91f87bc59bc133a",
+  "glbBytes": 7110152,
+  "blendSource": "assets/blender/brain-sagittal-cutaway-v1.blend",
+  "license": "CC BY 4.0",
+  "licenseNotice": "/models/BRAIN-CUTAWAY-LICENSE.md",
+  "author": "Derivative of BodyParts3D / Anatomography 4.0 (© DBCLS, CC BY 4.0); mid-sagittal brain, brainstem, ventricle and hypothalamo-pituitary cutaway with PBR shading, global BVH vertex AO and 24 Sapin/TA98 pins authored in Blender 5.3 for FFM 03-Anatomy.",
+  "sourceBins": [
+    {
+      "url": "/models/body-5.bin",
+      "sha256": "32a967198ffed45839968228898f3d246c67f86fb26892c3ae270be30e2f1149"
+    },
+    {
+      "url": "/models/body-6.bin",
+      "sha256": "1c98dae807210cc51a4abc806134727c9544155cad0cc328cf2e1ae1f954d3ff"
+    },
+    {
+      "url": "/models/body-7.bin",
+      "sha256": "06340f48478eb989cec117a558290c0cd54eeead9641b565cbb8aab255b4e56b"
+    }
+  ],
+  "medicalReview": "expert_medical_review_pending",
+  "annotationStatus": "provisional_brain_cutaway_not_for_official_exam_grading",
+  "gradingEligible": false,
+  "structureCount": 24,
+  "cutawayLidCount": 24,
+  "midlineX": -0.000629,
+  "worldOrigin": [
+    -0.000726,
+    1.625611,
+    -0.020326
+  ],
+  "modelScale": 6.39,
+  "totals": {
+    "vertices": 82383,
+    "triangles": 164460
+  },
+  "qaRenders": [
+    "docs/benchmarks/anatomy-learning-2026-11-22/BLENDER_QA/brain-medial-sagittal.png",
+    "docs/benchmarks/anatomy-learning-2026-11-22/BLENDER_QA/brain-ventricles-xray.png",
+    "docs/benchmarks/anatomy-learning-2026-11-22/BLENDER_QA/brain-pituitary-closeup.png",
+    "docs/benchmarks/anatomy-learning-2026-11-22/BLENDER_QA/brain-posterior-brainstem.png"
+  ],
+  "buildWarnings": [],
+  "structures": [
+    {
+      "id": "cortex",
+      "key": "cortex",
+      "sourceIds": [
+        "FJ1732",
+        "FJ1744",
+        "FJ1746",
+        "FJ1748",
+        "FJ1783",
+        "FJ1785",
+        "FJ1787",
+        "FJ1789",
+        "FJ1791",
+        "FJ1793",
+        "FJ1797",
+        "FJ1800",
+        "FJ1833",
+        "FJ1837",
+        "FJ1839",
+        "FJ1841",
+        "FJ1733",
+        "FJ1745",
+        "FJ1747",
+        "FJ1749",
+        "FJ1784",
+        "FJ1786",
+        "FJ1788",
+        "FJ1790",
+        "FJ1792",
+        "FJ1794",
+        "FJ1798",
+        "FJ1801",
+        "FJ1834",
+        "FJ1838",
+        "FJ1840",
+        "FJ1842"
+      ],
+      "sideIds": {
+        "left": [
+          "FJ1732",
+          "FJ1744",
+          "FJ1746",
+          "FJ1748",
+          "FJ1783",
+          "FJ1785",
+          "FJ1787",
+          "FJ1789",
+          "FJ1791",
+          "FJ1793",
+          "FJ1797",
+          "FJ1800",
+          "FJ1833",
+          "FJ1837",
+          "FJ1839",
+          "FJ1841"
+        ],
+        "midline": [],
+        "right": [
+          "FJ1733",
+          "FJ1745",
+          "FJ1747",
+          "FJ1749",
+          "FJ1784",
+          "FJ1786",
+          "FJ1788",
+          "FJ1790",
+          "FJ1792",
+          "FJ1794",
+          "FJ1798",
+          "FJ1801",
+          "FJ1834",
+          "FJ1838",
+          "FJ1840",
+          "FJ1842"
+        ]
+      },
+      "conceptId": "FMA72670",
+      "conceptIds": [
+        "FMA256194",
+        "FMA72653",
+        "FMA72654",
+        "FMA72655",
+        "FMA72656",
+        "FMA72657",
+        "FMA72658",
+        "FMA72661",
+        "FMA72662",
+        "FMA72665",
+        "FMA72666",
+        "FMA72667",
+        "FMA72668",
+        "FMA72669",
+        "FMA72670",
+        "FMA72685",
+        "FMA72686",
+        "FMA72687",
+        "FMA72688",
+        "FMA72689",
+        "FMA72690",
+        "FMA72705",
+        "FMA72706",
+        "FMA72800",
+        "FMA72801",
+        "FMA72804",
+        "FMA72805",
+        "FMA72975",
+        "FMA72976",
+        "FMA72977",
+        "FMA72978"
+      ],
+      "ru": "Кора большого мозга (извилины)",
+      "latin": "Cortex cerebri (Gyri cerebri)",
+      "group": "Конечный мозг (Telencephalon)",
+      "tissue": "cortex_grey",
+      "color": "#c4a1a0",
+      "recommendedView": "medial_sagittal",
+      "sapinNote": "Серое вещество толщиной 2–4 мм, образующее извилины и борозды полушарий (доли: лобная, теменная, височная, затылочная, островок). В модели собраны 16 основных извилин BodyParts3D на каждое полушарие; поясная извилина вынесена отдельно.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__cortex",
+        "brain__cortex__lid"
+      ],
+      "lidMeshName": "brain__cortex__lid",
+      "triangles": 36896,
+      "pinPosition": [
+        0.031567,
+        1.648865,
+        -0.016495
+      ],
+      "pinNormal": [
+        -0.98186,
+        -0.18907,
+        0.01455
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "white-matter",
+      "key": "white_matter",
+      "sourceIds": [
+        "FJ1758",
+        "FJ1806"
+      ],
+      "sideIds": {
+        "left": [
+          "FJ1758"
+        ],
+        "midline": [],
+        "right": [
+          "FJ1806"
+        ]
+      },
+      "conceptId": "FMA260794",
+      "conceptIds": [
+        "FMA260791",
+        "FMA260794"
+      ],
+      "ru": "Белое вещество полушария большого мозга",
+      "latin": "Substantia alba hemispherii cerebri",
+      "group": "Конечный мозг (Telencephalon)",
+      "tissue": "white_matter",
+      "color": "#e9dcc3",
+      "recommendedView": "superior_ventricles",
+      "sapinNote": "Проводящие пути полушария: ассоциативные, комиссуральные и проекционные волокна; проекционные волокна формируют лучистый венец и внутреннюю капсулу.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__white_matter",
+        "brain__white_matter__lid"
+      ],
+      "lidMeshName": "brain__white_matter__lid",
+      "triangles": 10572,
+      "pinPosition": [
+        0.023172,
+        1.653887,
+        -0.026472
+      ],
+      "pinNormal": [
+        -0.66812,
+        -0.62133,
+        0.40935
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "corpus-callosum",
+      "key": "corpus_callosum",
+      "sourceIds": [
+        "FJ1742"
+      ],
+      "sideIds": {
+        "left": [],
+        "midline": [
+          "FJ1742"
+        ],
+        "right": []
+      },
+      "conceptId": "FMA86464",
+      "conceptIds": [
+        "FMA86464"
+      ],
+      "ru": "Мозолистое тело",
+      "latin": "Corpus callosum",
+      "group": "Конечный мозг (Telencephalon)",
+      "tissue": "white_tract",
+      "color": "#f2d98a",
+      "recommendedView": "medial_sagittal",
+      "sapinNote": "Крупнейшая комиссура, соединяющая полушария; отделы: клюв (rostrum), колено (genu), ствол (truncus), валик (splenium). Над ним лежит поясная извилина, под ним — свод и прозрачная перегородка.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__corpus_callosum",
+        "brain__corpus_callosum__lid"
+      ],
+      "lidMeshName": "brain__corpus_callosum__lid",
+      "triangles": 4076,
+      "pinPosition": [
+        -0.000879,
+        1.650521,
+        -0.017545
+      ],
+      "pinNormal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "fornix",
+      "key": "fornix",
+      "sourceIds": [
+        "FJ1756",
+        "FJ1741",
+        "FJ1804"
+      ],
+      "sideIds": {
+        "left": [
+          "FJ1756"
+        ],
+        "midline": [
+          "FJ1741"
+        ],
+        "right": [
+          "FJ1804"
+        ]
+      },
+      "conceptId": "FMA72925",
+      "conceptIds": [
+        "FMA61970",
+        "FMA72924",
+        "FMA72925"
+      ],
+      "ru": "Свод мозга (с комиссурой свода)",
+      "latin": "Fornix cerebri (Commissura fornicis)",
+      "group": "Конечный мозг (Telencephalon)",
+      "tissue": "white_tract",
+      "color": "#e8b04a",
+      "recommendedView": "medial_sagittal",
+      "sapinNote": "Дугообразный проекционный путь лимбической системы от гиппокампа к сосцевидным телам (круг Пейпеса); колонки свода ограничивают межжелудочковое отверстие спереди.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__fornix",
+        "brain__fornix__lid"
+      ],
+      "lidMeshName": "brain__fornix__lid",
+      "triangles": 3384,
+      "pinPosition": [
+        0.001043,
+        1.639138,
+        -0.023012
+      ],
+      "pinNormal": [
+        -0.72939,
+        -0.68013,
+        -0.07361
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "anterior-commissure",
+      "key": "anterior_commissure",
+      "sourceIds": [
+        "FJ1734"
+      ],
+      "sideIds": {
+        "left": [],
+        "midline": [
+          "FJ1734"
+        ],
+        "right": []
+      },
+      "conceptId": "FMA61961",
+      "conceptIds": [
+        "FMA61961"
+      ],
+      "ru": "Передняя спайка",
+      "latin": "Commissura anterior",
+      "group": "Конечный мозг (Telencephalon)",
+      "tissue": "white_tract",
+      "color": "#f4a259",
+      "recommendedView": "medial_sagittal",
+      "sapinNote": "Небольшая комиссура перед колонками свода в верхней части конечной пластинки; соединяет обонятельные структуры и передние отделы височных долей.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__anterior_commissure",
+        "brain__anterior_commissure__lid"
+      ],
+      "lidMeshName": "brain__anterior_commissure__lid",
+      "triangles": 396,
+      "pinPosition": [
+        -0.000979,
+        1.631211,
+        0.003171
+      ],
+      "pinNormal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "cingulate-gyrus",
+      "key": "cingulate_gyrus",
+      "sourceIds": [
+        "FJ1739",
+        "FJ1740"
+      ],
+      "sideIds": {
+        "left": [
+          "FJ1739"
+        ],
+        "midline": [],
+        "right": [
+          "FJ1740"
+        ]
+      },
+      "conceptId": "FMA72718",
+      "conceptIds": [
+        "FMA72717",
+        "FMA72718"
+      ],
+      "ru": "Поясная извилина",
+      "latin": "Gyrus cinguli",
+      "group": "Конечный мозг (Telencephalon)",
+      "tissue": "cortex_grey",
+      "color": "#d9777f",
+      "recommendedView": "medial_sagittal",
+      "sapinNote": "Медиальная извилина лимбической доли над мозолистым телом; входит в лимбическую систему (эмоции, внимание, вегетативная регуляция).",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__cingulate_gyrus",
+        "brain__cingulate_gyrus__lid"
+      ],
+      "lidMeshName": "brain__cingulate_gyrus__lid",
+      "triangles": 1480,
+      "pinPosition": [
+        0.002119,
+        1.658854,
+        -0.014147
+      ],
+      "pinNormal": [
+        -0.62004,
+        -0.78098,
+        0.07494
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "hippocampus",
+      "key": "hippocampus",
+      "sourceIds": [
+        "FJ1759",
+        "FJ1807"
+      ],
+      "sideIds": {
+        "left": [
+          "FJ1759"
+        ],
+        "midline": [],
+        "right": [
+          "FJ1807"
+        ]
+      },
+      "conceptId": "FMA72714",
+      "conceptIds": [
+        "FMA72713",
+        "FMA72714"
+      ],
+      "ru": "Гиппокамп",
+      "latin": "Hippocampus",
+      "group": "Конечный мозг (Telencephalon)",
+      "tissue": "limbic_nucleus",
+      "color": "#5b9bd5",
+      "recommendedView": "superior_ventricles",
+      "sapinNote": "Структура архикортекса в медиальной височной доле, формирует дно нижнего рога бокового желудочка; ключевая роль в памяти, уязвим при ишемии и болезни Альцгеймера.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__hippocampus",
+        "brain__hippocampus__lid"
+      ],
+      "lidMeshName": "brain__hippocampus__lid",
+      "triangles": 784,
+      "pinPosition": [
+        0.024147,
+        1.615895,
+        -0.021067
+      ],
+      "pinNormal": [
+        -0.99097,
+        0.1315,
+        0.02632
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "amygdala",
+      "key": "amygdala",
+      "sourceIds": [
+        "FJ1753",
+        "FJ1829"
+      ],
+      "sideIds": {
+        "left": [
+          "FJ1753"
+        ],
+        "midline": [],
+        "right": [
+          "FJ1829"
+        ]
+      },
+      "conceptId": "FMA72833",
+      "conceptIds": [
+        "FMA72832",
+        "FMA72833"
+      ],
+      "ru": "Миндалевидное тело",
+      "latin": "Corpus amygdaloideum",
+      "group": "Конечный мозг (Telencephalon)",
+      "tissue": "limbic_nucleus",
+      "color": "#e07a5f",
+      "recommendedView": "superior_ventricles",
+      "sapinNote": "Подкорковое ядро медиальной височной доли кпереди от верхушки гиппокампа; эмоции, страх, вегетативные реакции.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__amygdala",
+        "brain__amygdala__lid"
+      ],
+      "lidMeshName": "brain__amygdala__lid",
+      "triangles": 380,
+      "pinPosition": [
+        0.016711,
+        1.618005,
+        0.000764
+      ],
+      "pinNormal": [
+        -0.96006,
+        0.26438,
+        -0.09156
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "lateral-ventricle",
+      "key": "lateral_ventricle",
+      "sourceIds": [
+        "FJ1767",
+        "FJ1814"
+      ],
+      "sideIds": {
+        "left": [
+          "FJ1767"
+        ],
+        "midline": [],
+        "right": [
+          "FJ1814"
+        ]
+      },
+      "conceptId": "FMA78450",
+      "conceptIds": [
+        "FMA78449",
+        "FMA78450"
+      ],
+      "ru": "Боковой желудочек",
+      "latin": "Ventriculus lateralis",
+      "group": "Желудочковая система",
+      "tissue": "ventricle_csf",
+      "color": "#4cc9f0",
+      "recommendedView": "superior_ventricles",
+      "sapinNote": "Полость полушария, сообщающаяся с III желудочком через межжелудочковое отверстие (Монро); части: передний рог, центральная часть, задний рог, нижний рог. Содержит сосудистое сплетение.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__lateral_ventricle",
+        "brain__lateral_ventricle__lid"
+      ],
+      "lidMeshName": "brain__lateral_ventricle__lid",
+      "triangles": 3952,
+      "pinPosition": [
+        0.001947,
+        1.643139,
+        -0.021671
+      ],
+      "pinNormal": [
+        -0.62008,
+        -0.78454,
+        0.00063
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "thalamus",
+      "key": "thalamus",
+      "sourceIds": [
+        "FJ1782",
+        "FJ1827"
+      ],
+      "sideIds": {
+        "left": [
+          "FJ1782"
+        ],
+        "midline": [],
+        "right": [
+          "FJ1827"
+        ]
+      },
+      "conceptId": "FMA258716",
+      "conceptIds": [
+        "FMA258714",
+        "FMA258716"
+      ],
+      "ru": "Таламус",
+      "latin": "Thalamus",
+      "group": "Промежуточный мозг и гипоталамо-гипофизарная ось",
+      "tissue": "diencephalon",
+      "color": "#d4a373",
+      "recommendedView": "medial_sagittal",
+      "sapinNote": "Крупнейшее ядро промежуточного мозга — подкорковый коллектор чувствительных путей (кроме обонятельного); образует боковую стенку III желудочка.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__thalamus",
+        "brain__thalamus__lid"
+      ],
+      "lidMeshName": "brain__thalamus__lid",
+      "triangles": 1388,
+      "pinPosition": [
+        0.000484,
+        1.630651,
+        -0.019561
+      ],
+      "pinNormal": [
+        -0.97211,
+        -0.12463,
+        -0.19864
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "hypothalamus",
+      "key": "hypothalamus",
+      "sourceIds": [
+        "FJ1760",
+        "FJ1808"
+      ],
+      "sideIds": {
+        "left": [
+          "FJ1760"
+        ],
+        "midline": [],
+        "right": [
+          "FJ1808"
+        ]
+      },
+      "conceptId": "FMA62008",
+      "conceptIds": [
+        "FMA62008"
+      ],
+      "ru": "Гипоталамус",
+      "latin": "Hypothalamus",
+      "group": "Промежуточный мозг и гипоталамо-гипофизарная ось",
+      "tissue": "diencephalon",
+      "color": "#e76f51",
+      "recommendedView": "anterior_chiasm",
+      "sapinNote": "Высший вегетативный центр под гипоталамической бороздой; через воротную систему и нейросекрецию (АДГ, окситоцин) управляет гипофизом.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__hypothalamus",
+        "brain__hypothalamus__lid"
+      ],
+      "lidMeshName": "brain__hypothalamus__lid",
+      "triangles": 1306,
+      "pinPosition": [
+        -0.000632,
+        1.620488,
+        0.001283
+      ],
+      "pinNormal": [
+        -0.99996,
+        -0.00343,
+        -0.00867
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "mammillary-body",
+      "key": "mammillary_body",
+      "sourceIds": [
+        "FJ1768",
+        "FJ1815"
+      ],
+      "sideIds": {
+        "left": [
+          "FJ1768"
+        ],
+        "midline": [],
+        "right": [
+          "FJ1815"
+        ]
+      },
+      "conceptId": "FMA74877",
+      "conceptIds": [
+        "FMA74877"
+      ],
+      "ru": "Сосцевидное тело",
+      "latin": "Corpus mamillare (Corpus mammillare)",
+      "group": "Промежуточный мозг и гипоталамо-гипофизарная ось",
+      "tissue": "diencephalon",
+      "color": "#bc4749",
+      "recommendedView": "anterior_chiasm",
+      "sapinNote": "Парное округлое образование заднего гипоталамуса; получает колонки свода и входит в круг Пейпеса (память).",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__mammillary_body",
+        "brain__mammillary_body__lid"
+      ],
+      "lidMeshName": "brain__mammillary_body__lid",
+      "triangles": 204,
+      "pinPosition": [
+        -0.000502,
+        1.618955,
+        -0.005819
+      ],
+      "pinNormal": [
+        -0.99907,
+        0.00556,
+        -0.04277
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "optic-chiasm",
+      "key": "optic_chiasm",
+      "sourceIds": [
+        "FJ1771",
+        "FJ1818"
+      ],
+      "sideIds": {
+        "left": [
+          "FJ1771"
+        ],
+        "midline": [],
+        "right": [
+          "FJ1818"
+        ]
+      },
+      "conceptId": "FMA62045",
+      "conceptIds": [
+        "FMA62045"
+      ],
+      "ru": "Зрительный перекрёст",
+      "latin": "Chiasma opticum",
+      "group": "Промежуточный мозг и гипоталамо-гипофизарная ось",
+      "tissue": "optic_pathway",
+      "color": "#ffd166",
+      "recommendedView": "anterior_chiasm",
+      "sapinNote": "Перекрест медиальных волокон зрительных нервов (от носовых половин сетчатки) над диафрагмой седла перед воронкой гипофиза; сдавление аденомой гипофиза вызывает битемпоральную гемианопсию.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__optic_chiasm",
+        "brain__optic_chiasm__lid"
+      ],
+      "lidMeshName": "brain__optic_chiasm__lid",
+      "triangles": 866,
+      "pinPosition": [
+        -0.000638,
+        1.618278,
+        0.005095
+      ],
+      "pinNormal": [
+        -0.9999,
+        0.00979,
+        0.01067
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "pineal-body",
+      "key": "pineal_body",
+      "sourceIds": [
+        "FJ1795"
+      ],
+      "sideIds": {
+        "left": [],
+        "midline": [
+          "FJ1795"
+        ],
+        "right": []
+      },
+      "conceptId": "FMA62033",
+      "conceptIds": [
+        "FMA62033"
+      ],
+      "ru": "Шишковидное тело (эпифиз)",
+      "latin": "Corpus pineale (Epiphysis)",
+      "group": "Промежуточный мозг и гипоталамо-гипофизарная ось",
+      "tissue": "endocrine_gland",
+      "color": "#a855f7",
+      "recommendedView": "medial_sagittal",
+      "sapinNote": "Эндокринная железа эпиталамуса над верхними холмиками пластинки крыши; секретирует мелатонин; кальцификация служит рентгенологическим ориентиром средней линии.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__pineal_body",
+        "brain__pineal_body__lid"
+      ],
+      "lidMeshName": "brain__pineal_body__lid",
+      "triangles": 414,
+      "pinPosition": [
+        -0.000879,
+        1.621591,
+        -0.035559
+      ],
+      "pinNormal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "pituitary-gland",
+      "key": "pituitary_gland",
+      "sourceIds": [
+        "FJ1796"
+      ],
+      "sideIds": {
+        "left": [],
+        "midline": [
+          "FJ1796"
+        ],
+        "right": []
+      },
+      "conceptId": "FMA13889",
+      "conceptIds": [
+        "FMA13889"
+      ],
+      "ru": "Гипофиз",
+      "latin": "Hypophysis (Glandula pituitaria)",
+      "group": "Промежуточный мозг и гипоталамо-гипофизарная ось",
+      "tissue": "endocrine_gland",
+      "color": "#ff4d8d",
+      "recommendedView": "anterior_chiasm",
+      "sapinNote": "Эндокринная железа в турецком седле, связанная воронкой с гипоталамусом: аденогипофиз и нейрогипофиз. В модели — единый меш без разделения долей и без воронки.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__pituitary_gland",
+        "brain__pituitary_gland__lid"
+      ],
+      "lidMeshName": "brain__pituitary_gland__lid",
+      "triangles": 766,
+      "pinPosition": [
+        -0.000879,
+        1.606133,
+        0.005298
+      ],
+      "pinNormal": [
+        -1.0,
+        -0.0,
+        0.0
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "midbrain",
+      "key": "midbrain",
+      "sourceIds": [
+        "FJ1770",
+        "FJ1817"
+      ],
+      "sideIds": {
+        "left": [
+          "FJ1770"
+        ],
+        "midline": [],
+        "right": [
+          "FJ1817"
+        ]
+      },
+      "conceptId": "FMA61993",
+      "conceptIds": [
+        "FMA61993"
+      ],
+      "ru": "Средний мозг",
+      "latin": "Mesencephalon",
+      "group": "Ствол мозга и мозжечок",
+      "tissue": "brainstem",
+      "color": "#8e7dbe",
+      "recommendedView": "medial_sagittal",
+      "sapinNote": "Отдел ствола между мостом и промежуточным мозгом; содержит водопровод, ядра III и IV пар черепных нервов, красное ядро и чёрную субстанцию.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__midbrain",
+        "brain__midbrain__lid"
+      ],
+      "lidMeshName": "brain__midbrain__lid",
+      "triangles": 1531,
+      "pinPosition": [
+        -0.000645,
+        1.618005,
+        -0.017524
+      ],
+      "pinNormal": [
+        -0.99999,
+        0.00394,
+        0.00065
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "cerebral-peduncle",
+      "key": "cerebral_peduncle",
+      "sourceIds": [
+        "FJ1774",
+        "FJ1821"
+      ],
+      "sideIds": {
+        "left": [
+          "FJ1774"
+        ],
+        "midline": [],
+        "right": [
+          "FJ1821"
+        ]
+      },
+      "conceptId": "FMA62394",
+      "conceptIds": [
+        "FMA62394"
+      ],
+      "ru": "Ножки мозга",
+      "latin": "Pedunculi cerebri",
+      "group": "Ствол мозга и мозжечок",
+      "tissue": "brainstem",
+      "color": "#7a6aa6",
+      "recommendedView": "anterior_chiasm",
+      "sapinNote": "Вентральная часть среднего мозга, видимая в межножковой ямке; содержит корково-спинномозговые, корково-ядерные и корково-мостовые пути.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__cerebral_peduncle",
+        "brain__cerebral_peduncle__lid"
+      ],
+      "lidMeshName": "brain__cerebral_peduncle__lid",
+      "triangles": 1782,
+      "pinPosition": [
+        0.011806,
+        1.616275,
+        -0.012497
+      ],
+      "pinNormal": [
+        -0.85542,
+        0.25924,
+        -0.44838
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "colliculi",
+      "key": "colliculi",
+      "sourceIds": [
+        "FJ1779",
+        "FJ1762",
+        "FJ1826",
+        "FJ1810"
+      ],
+      "sideIds": {
+        "left": [
+          "FJ1779",
+          "FJ1762"
+        ],
+        "midline": [],
+        "right": [
+          "FJ1826",
+          "FJ1810"
+        ]
+      },
+      "conceptId": "FMA73423",
+      "conceptIds": [
+        "FMA73422",
+        "FMA73423",
+        "FMA73434",
+        "FMA73435"
+      ],
+      "ru": "Холмики пластинки крыши",
+      "latin": "Colliculi superiores et inferiores (Lamina tecti)",
+      "group": "Ствол мозга и мозжечок",
+      "tissue": "brainstem",
+      "color": "#b39ddb",
+      "recommendedView": "posterior_brainstem",
+      "sapinNote": "Верхние холмики — подкорковые зрительные рефлекторные центры, нижние — слуховые; лежат под шишковидным телом.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__colliculi",
+        "brain__colliculi__lid"
+      ],
+      "lidMeshName": "brain__colliculi__lid",
+      "triangles": 336,
+      "pinPosition": [
+        0.001151,
+        1.613175,
+        -0.030112
+      ],
+      "pinNormal": [
+        -0.66171,
+        0.74908,
+        0.03194
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "pons",
+      "key": "pons",
+      "sourceIds": [
+        "FJ1775",
+        "FJ1822"
+      ],
+      "sideIds": {
+        "left": [
+          "FJ1775"
+        ],
+        "midline": [],
+        "right": [
+          "FJ1822"
+        ]
+      },
+      "conceptId": "FMA67943",
+      "conceptIds": [
+        "FMA67943"
+      ],
+      "ru": "Мост",
+      "latin": "Pons",
+      "group": "Ствол мозга и мозжечок",
+      "tissue": "brainstem",
+      "color": "#4fa3a5",
+      "recommendedView": "posterior_brainstem",
+      "sapinNote": "Отдел ствола между средним и продолговатым мозгом; вентральное основание моста с ядрами моста, ядра V–VIII пар; связан с мозжечком средними ножками.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__pons",
+        "brain__pons__lid"
+      ],
+      "lidMeshName": "brain__pons__lid",
+      "triangles": 2808,
+      "pinPosition": [
+        -0.000628,
+        1.595358,
+        -0.024391
+      ],
+      "pinNormal": [
+        -0.99986,
+        -0.00358,
+        -0.01631
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "medulla-oblongata",
+      "key": "medulla_oblongata",
+      "sourceIds": [
+        "FJ1769",
+        "FJ1831"
+      ],
+      "sideIds": {
+        "left": [
+          "FJ1769"
+        ],
+        "midline": [],
+        "right": [
+          "FJ1831"
+        ]
+      },
+      "conceptId": "FMA62004",
+      "conceptIds": [
+        "FMA62004"
+      ],
+      "ru": "Продолговатый мозг",
+      "latin": "Medulla oblongata",
+      "group": "Ствол мозга и мозжечок",
+      "tissue": "brainstem",
+      "color": "#4f8f6f",
+      "recommendedView": "posterior_brainstem",
+      "sapinNote": "Каудальный отдел ствола на уровне большого затылочного отверстия, продолжение спинного мозга; дыхательный и сосудодвигательный центры, ядра IX–XII пар.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__medulla_oblongata",
+        "brain__medulla_oblongata__lid"
+      ],
+      "lidMeshName": "brain__medulla_oblongata__lid",
+      "triangles": 1326,
+      "pinPosition": [
+        -0.000629,
+        1.564078,
+        -0.034959
+      ],
+      "pinNormal": [
+        -0.99988,
+        0.01476,
+        0.00371
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "cerebellum",
+      "key": "cerebellum",
+      "sourceIds": [
+        "FJ1781",
+        "FJ1830"
+      ],
+      "sideIds": {
+        "left": [
+          "FJ1781"
+        ],
+        "midline": [],
+        "right": [
+          "FJ1830"
+        ]
+      },
+      "conceptId": "FMA67944",
+      "conceptIds": [
+        "FMA67944"
+      ],
+      "ru": "Мозжечок",
+      "latin": "Cerebellum",
+      "group": "Ствол мозга и мозжечок",
+      "tissue": "cerebellum",
+      "color": "#c08a5a",
+      "recommendedView": "posterior_brainstem",
+      "sapinNote": "Расположен в задней черепной ямке под наметом мозжечка; червь и полушария; координация движений и равновесие; связан со стволом тремя парами ножек.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__cerebellum",
+        "brain__cerebellum__lid"
+      ],
+      "lidMeshName": "brain__cerebellum__lid",
+      "triangles": 5238,
+      "pinPosition": [
+        -0.000605,
+        1.592085,
+        -0.060078
+      ],
+      "pinNormal": [
+        -0.99987,
+        0.01609,
+        0.003
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "third-ventricle",
+      "key": "third_ventricle",
+      "sourceIds": [
+        "FJ1730"
+      ],
+      "sideIds": {
+        "left": [],
+        "midline": [
+          "FJ1730"
+        ],
+        "right": []
+      },
+      "conceptId": "FMA78454",
+      "conceptIds": [
+        "FMA78454"
+      ],
+      "ru": "III желудочек",
+      "latin": "Ventriculus tertius",
+      "group": "Желудочковая система",
+      "tissue": "ventricle_csf",
+      "color": "#38b6ff",
+      "recommendedView": "medial_sagittal",
+      "sapinNote": "Щелевидная срединная полость промежуточного мозга между таламусами; сообщается с боковыми желудочками через межжелудочковое отверстие, с IV желудочком — через водопровод мозга.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__third_ventricle",
+        "brain__third_ventricle__lid"
+      ],
+      "lidMeshName": "brain__third_ventricle__lid",
+      "triangles": 1016,
+      "pinPosition": [
+        -0.001429,
+        1.628288,
+        -0.013009
+      ],
+      "pinNormal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "cerebral-aqueduct",
+      "key": "cerebral_aqueduct",
+      "sourceIds": [
+        "FJ1738"
+      ],
+      "sideIds": {
+        "left": [],
+        "midline": [
+          "FJ1738"
+        ],
+        "right": []
+      },
+      "conceptId": "FMA78467",
+      "conceptIds": [
+        "FMA78467"
+      ],
+      "ru": "Водопровод мозга",
+      "latin": "Aqueductus mesencephali",
+      "group": "Желудочковая система",
+      "tissue": "ventricle_csf",
+      "color": "#00b4d8",
+      "recommendedView": "medial_sagittal",
+      "sapinNote": "Узкий канал (около 15 мм) в среднем мозге, соединяющий III и IV желудочки; стеноз вызывает обструктивную гидроцефалию.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__cerebral_aqueduct",
+        "brain__cerebral_aqueduct__lid"
+      ],
+      "lidMeshName": "brain__cerebral_aqueduct__lid",
+      "triangles": 348,
+      "pinPosition": [
+        -0.001429,
+        1.615258,
+        -0.025329
+      ],
+      "pinNormal": [
+        -1.0,
+        0.0,
+        -0.0
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    },
+    {
+      "id": "fourth-ventricle",
+      "key": "fourth_ventricle",
+      "sourceIds": [
+        "FJ1731"
+      ],
+      "sideIds": {
+        "left": [],
+        "midline": [
+          "FJ1731"
+        ],
+        "right": []
+      },
+      "conceptId": "FMA78469",
+      "conceptIds": [
+        "FMA78469"
+      ],
+      "ru": "IV желудочек",
+      "latin": "Ventriculus quartus",
+      "group": "Желудочковая система",
+      "tissue": "ventricle_csf",
+      "color": "#4895ef",
+      "recommendedView": "posterior_brainstem",
+      "sapinNote": "Ромбовидная полость между мостом, продолговатым мозгом и мозжечком (дно — ромбовидная ямка); через срединную и боковые апертуры сообщается с субарахноидальным пространством.",
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "hasCutawayLid": true,
+      "meshNames": [
+        "brain__fourth_ventricle",
+        "brain__fourth_ventricle__lid"
+      ],
+      "lidMeshName": "brain__fourth_ventricle__lid",
+      "triangles": 1602,
+      "pinPosition": [
+        -0.001429,
+        1.587985,
+        -0.033977
+      ],
+      "pinNormal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "reviewStatus": "expert_medical_review_pending"
+    }
+  ]
+}
