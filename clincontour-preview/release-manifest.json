@@ -4,15 +4,15 @@
   "releaseKind": "read_only_static_preview",
   "sourceRepo": "BulgakovMilan/ffm-anatomy-platform",
   "sourceBranch": "agy/anatomy-learning-reference-20261122",
-  "sourceCommit": "0ca14cf4c95bddfebbcc91e0dbe975b7a5da85e4",
-  "sourceCommitShort": "0ca14cf4c9",
-  "publishedAt": "2026-11-27T00:17:55.515935+00:00",
+  "sourceCommit": "7c1d8f983c46df3d326f5ae00a35a1370870fe94",
+  "sourceCommitShort": "7c1d8f983c",
+  "publishedAt": "2026-11-28T03:47:49.510558+00:00",
   "publicUrl": "https://bulgakovmilan.github.io/clincontour-preview/",
   "basePath": "/clincontour-preview",
   "pagesRepo": "BulgakovMilan/BulgakovMilan.github.io",
   "pagesBranch": "main",
   "preservedRootSiteUrl": "https://bulgakovmilan.github.io/",
-  "rollbackPagesBaseCommit": "77b2bb1b7f2c71860bf28498450245f75778c0d1",
+  "rollbackPagesBaseCommit": "9adb596f70f3f907af8b12ca2105e82587d619dd",
   "medicalReviewStatus": "expert_medical_review_pending",
   "gradingEligible": false,
   "atlasVisualQaPassedGroups": "0/28",
@@ -65,14 +65,14 @@
         "asset": "public/models/heart-4chamber-cutaway.glb",
         "render": "docs/hq-anatomy-2026-11-23/heart/BLENDER_QA/heart-v2-qa-contact-sheet.png",
         "states": {
-          "glb": "STALE_SOURCE_NEWER_THAN_ARTIFACT",
-          "qa": "STALE_SOURCE_NEWER_THAN_ARTIFACT"
+          "glb": "COMMIT_FRESH",
+          "qa": "COMMIT_FRESH"
         },
-        "source_commit": "68d016bf85",
-        "source_uncommitted": true,
-        "glb_commit": "221dec4c39",
-        "qa_commit": "221dec4c39",
-        "ready_for_visual_review": false
+        "source_commit": "f2221c71fa",
+        "source_uncommitted": false,
+        "glb_commit": "f2221c71fa",
+        "qa_commit": "f2221c71fa",
+        "ready_for_visual_review": true
       },
       {
         "model": "eyeball",
@@ -83,10 +83,10 @@
           "glb": "COMMIT_FRESH",
           "qa": "COMMIT_FRESH"
         },
-        "source_commit": "68d016bf85",
+        "source_commit": "f2221c71fa",
         "source_uncommitted": false,
-        "glb_commit": "68d016bf85",
-        "qa_commit": "68d016bf85",
+        "glb_commit": "f2221c71fa",
+        "qa_commit": "f2221c71fa",
         "ready_for_visual_review": true
       }
     ]
@@ -104,8 +104,8 @@
     "eyeball": {
       "glbUrl": "/clincontour-preview/models/eyeball-3layer-cutaway.glb",
       "manifestUrl": "/clincontour-preview/models/eyeball-3layer-cutaway.json",
-      "bytes": 5647576,
-      "sha256": "8a96445a0bbc3c6f2afe1761be6e53c2449635882a7c673490f33b03beb00f31",
+      "bytes": 5626732,
+      "sha256": "15addd37761f15887dcf7b84dcc5d23d538d71f0f213ce7b55d3356107e5ba2e",
       "visualQaStatus": "BLIND_PIXEL_PASS (Cycle #31, Carbon High)",
       "medicalReview": "expert_medical_review_pending",
       "gradingEligible": false
@@ -113,8 +113,8 @@
     "heart": {
       "glbUrl": "/clincontour-preview/models/heart-4chamber-cutaway.glb",
       "manifestUrl": "/clincontour-preview/models/heart-4chamber-cutaway.json",
-      "bytes": 7490772,
-      "sha256": "8d5d89a171865cb2a8b0e2a978b97517b08bbb57ce1023edb592965e085e964c",
+      "bytes": 7483564,
+      "sha256": "080533c0afcb7d7b816bb23e9fb88c09b6305d47e415ebca0c120ad819a9f23e",
       "visualQaStatus": "GLB v2.1.0 (Cycle #30; Cycle #31 4-defect rebuild awaiting HEAVY_OK)",
       "medicalReview": "expert_medical_review_pending",
       "gradingEligible": false
@@ -131,8 +131,8 @@
     "humerus": {
       "glbUrl": "/clincontour-preview/models/humerus-bony-markings.glb",
       "manifestUrl": "/clincontour-preview/models/humerus-bony-markings.json",
-      "bytes": 3088308,
-      "sha256": "a7d79a2e856e8bef78a3fd05ef4e7406589f9bd8e4393a72fa107e1fbb9baca6",
+      "bytes": 3016448,
+      "sha256": "afe45dabe3570731ebbf3b127a19d69ddd9eeff95700c34f1895414e2e97073b",
       "visualQaStatus": "GLB v1.1 (WIP pending BVH rebuild)",
       "medicalReview": "expert_medical_review_pending",
       "gradingEligible": false
@@ -140,8 +140,8 @@
     "brain": {
       "glbUrl": "/clincontour-preview/models/brain-sagittal-cutaway.glb",
       "manifestUrl": "/clincontour-preview/models/brain-sagittal-cutaway.json",
-      "bytes": 7110152,
-      "sha256": "977a590988e0f629c786ec02e3b694448fc75b9e316ce845e91f87bc59bc133a",
+      "bytes": 10410828,
+      "sha256": "0741ec195f8b34b2775cdd5b0edeb32ed2ac0c75930142146d88c9ab73ab2b9b",
       "visualQaStatus": "GLB v1.0.0 (v2 awaiting HEAVY_OK)",
       "medicalReview": "expert_medical_review_pending",
       "gradingEligible": false

@@ -67,6 +67,15 @@
     "docs/hq-anatomy-2026-11-23/kidney/BLENDER_QA/kidney-v2-qa-contact-sheet.png",
     "docs/hq-anatomy-2026-11-23/kidney/BLENDER_QA/kidney-before-after-v1-v2.png"
   ],
+  "blindVisualQaStatus": "PASS",
+  "blindVisualQaGlbSha256": "3c6391690b367dcca92ccca282b9f9da654229af68e57ec163e13b9b0ac4990b",
+  "blindVisualQaReviewerModel": "gemini-4-carbon-high",
+  "blindVisualQaReviewedAt": "2026-11-27T00:05:04Z",
+  "blindVisualQaEvidence": "Cycle #32 independent cross-model blind pixel QA (gemini-4-carbon-high) inspected all 6 960px Blender 5.3 renders + matching-camera A/B sheet: pinch-free capsule rim, continuous Bertin columns + Ferrein rays, 9 pyramids/papillae cleanly seated in minor calyces, C1 UPJ pelvis, strict V-A-P hilum order, T11/Costa XI-XII/psoas posterior context PASS (medical expert review still pending).",
+  "realPickingQaStatus": "PASS",
+  "realPickingQaGlbSha256": "3c6391690b367dcca92ccca282b9f9da654229af68e57ec163e13b9b0ac4990b",
+  "realPickingQaTestSpec": "tests/e2e/coupled-theory-3d.spec.ts (Kidney HQ v2 1440px & 390px pins-OFF WebGL mesh raycast + WCAG 2.1 AA)",
+  "realPickingQaVerifiedAt": "2026-11-26T22:22:00Z",
   "structures": [
     {
       "id": "fibrous-capsule",

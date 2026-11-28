@@ -1,0 +1,1003 @@
+{
+  "id": "sphenoid-bone-hq-v1",
+  "version": "1.0.0",
+  "glbUrl": "/models/sphenoid-bone-hq.glb",
+  "glbSha256": "6b77c47d02a7d0e8673578dcd5b6497f732a6ea0907567a71ae79eb3b423fb4d",
+  "glbBytes": 2828360,
+  "blendSource": "assets/blender/sphenoid-bone-hq-v1.blend",
+  "license": "CC BY 4.0",
+  "licenseNotice": "/models/SPHENOID-BONY-MARKINGS-LICENSE.md",
+  "upstreamLicenseAuditNote": "Bundled public/models/skeleton.bin & body-{0,5,6}.bin declare CC BY 4.0; upstream DBCLS BodyParts3D originally publishes under CC BY-SA 2.1 Japan — verify upstream relicensing chain before commercial monetization.",
+  "author": "Clean-room Blender 5.3 derivative of BodyParts3D 4.0 (FJ3394 Os sphenoidale + FJ1796/FJ1771/FJ1818/FJ1364/FJ1313/FJ1682/FJ1682M/FJ1344 neurovascular spatial anchors) with dual-ray BVH >= 1.6 mm wall-thickness guard, 6 bilateral X-Ray skull-base passage guides, paired internal Sinus sphenoidalis chamber, 1024px isotropic cranial bone PBR, and 24-ray BVH AO for ClinContour.",
+  "sourceBin": "/models/skeleton.bin",
+  "sourceBinSha256": "3ce4f466afaf459f3362bb12036075d6151b769e34ad9c820c8b99ae00768c52",
+  "sourceBoneId": "FJ3394",
+  "sourceConceptId": "FMA52736",
+  "anchorChunks": {
+    "body0Bin": "/models/body-0.bin",
+    "body0BinSha256": "b33b2b5aac20f35fbf6871f916607bf3c4d386321c8c0fdadcca6b5d24e3641e",
+    "body5Bin": "/models/body-5.bin",
+    "body5BinSha256": "32a967198ffed45839968228898f3d246c67f86fb26892c3ae270be30e2f1149",
+    "body6Bin": "/models/body-6.bin",
+    "body6BinSha256": "1c98dae807210cc51a4abc806134727c9544155cad0cc328cf2e1ae1f954d3ff"
+  },
+  "anchorIds": {
+    "pituitary": "FJ1796",
+    "opticChiasm": [
+      "FJ1771",
+      "FJ1818"
+    ],
+    "opticNerves": [
+      "FJ1364",
+      "FJ1313"
+    ],
+    "internalCarotidArteries": [
+      "FJ1682",
+      "FJ1682M"
+    ],
+    "superiorOrbitalFissureNerves": [
+      "FJ1344",
+      "FJ1372",
+      "FJ1381",
+      "FJ1363"
+    ]
+  },
+  "bounds": {
+    "min": [
+      -0.056165,
+      1.557119,
+      -0.009349
+    ],
+    "max": [
+      0.054806,
+      1.626478,
+      0.044881
+    ]
+  },
+  "qualityTier": "v1_hq_sculpt_xray_passages",
+  "medicalReview": "expert_medical_review_pending",
+  "annotationStatus": "provisional_polygonal_zones_not_for_automated_grading",
+  "gradingEligible": false,
+  "landmarkCount": 20,
+  "passageGuideCount": 6,
+  "sinusCavity": {
+    "meshName": "sphenoid_cavity__sinus_sphenoidalis",
+    "landmarkId": "sinus-sphenoidalis",
+    "geometryOrigin": "original_blender_53_hq_sculpt",
+    "triangles": 960,
+    "areaCm2": 10.17,
+    "pinPosition": [
+      -0.005177,
+      1.5914,
+      0.011
+    ],
+    "pinNormal": [
+      0.0,
+      0.30113,
+      0.95358
+    ]
+  },
+  "topology": {
+    "vertices": 28964,
+    "triangles": 57988,
+    "nonManifoldEdges": 0,
+    "boundaryEdges": 0,
+    "looseVertices": 0,
+    "zeroAreaTriangles": 0,
+    "signedVolumeCm3": 45.974,
+    "surfaceAreaCm2": 192.84,
+    "connectedComponents": 1,
+    "subdivisionLevel": 2,
+    "sculptedLandmarks": 20,
+    "minWallThicknessMm": 1.63,
+    "bvhGuardClampedVerts": 2774,
+    "postDecimateReboundVerts": 148,
+    "passageGuideTriangles": 9256,
+    "sinusCavityTriangles": 960,
+    "totalTriangles": 68204,
+    "roundtripInvalidPolygonNormals": 0,
+    "roundtripInvalidNormals": 0
+  },
+  "qaRenders": [
+    "docs/hq-anatomy-2026-11-23/sphenoid-bone/BLENDER_QA/sphenoid-v1-superior-endocranial.png",
+    "docs/hq-anatomy-2026-11-23/sphenoid-bone/BLENDER_QA/sphenoid-v1-anterior-orbital.png",
+    "docs/hq-anatomy-2026-11-23/sphenoid-bone/BLENDER_QA/sphenoid-v1-posterior-pterygoid.png",
+    "docs/hq-anatomy-2026-11-23/sphenoid-bone/BLENDER_QA/sphenoid-v1-inferior-base.png",
+    "docs/hq-anatomy-2026-11-23/sphenoid-bone/BLENDER_QA/sphenoid-v1-sagittal-sinus-cutaway.png",
+    "docs/hq-anatomy-2026-11-23/sphenoid-bone/BLENDER_QA/sphenoid-v1-xray-canals.png",
+    "docs/hq-anatomy-2026-11-23/sphenoid-bone/BLENDER_QA/sphenoid-v1-lateral-profile.png"
+  ],
+  "qaContactSheet": "docs/hq-anatomy-2026-11-23/sphenoid-bone/BLENDER_QA/sphenoid-v1-qa-contact-sheet.png",
+  "qaBeforeAfterSheet": "docs/hq-anatomy-2026-11-23/sphenoid-bone/BLENDER_QA/sphenoid-v1-before-after-matching.png",
+  "zones": [
+    {
+      "id": "bone-corpus",
+      "key": "bone_corpus",
+      "isLandmark": false,
+      "isBilateral": false,
+      "hasPassageGuide": false,
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Кортикальная основа тела клиновидной кости",
+      "latin": "Corpus ossis sphenoidalis",
+      "group": "Основа кости",
+      "surfaceKind": "cortical_bone",
+      "color": "#d8cfbe",
+      "recommendedView": "superior_endocranial",
+      "sapinNote": "Нейтральная кортикальная поверхность тела клиновидной кости между выделенными ориентирами: клиновидное возвышение (Jugum sphenoidale), предперекрёстная борозда (Sulcus prechiasmaticus), скат (Clivus), клиновидный гребень и клюв (Crista et rostrum sphenoidale).",
+      "aliases": [
+        "тело клиновидной кости",
+        "клиновидное возвышение",
+        "предперекрёстная борозда",
+        "скат",
+        "клиновидный гребень",
+        "клиновидный клюв",
+        "corpus ossis sphenoidalis",
+        "jugum sphenoidale",
+        "sulcus prechiasmaticus",
+        "clivus",
+        "crista sphenoidalis",
+        "rostrum sphenoidale"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "meshName": "sphenoid__bone_corpus",
+      "triangles": 4846,
+      "areaCm2": 16.31,
+      "pinPosition": [
+        -0.011198,
+        1.590164,
+        0.016695
+      ],
+      "pinNormal": [
+        0.51599,
+        0.41268,
+        0.75064
+      ]
+    },
+    {
+      "id": "sella-turcica",
+      "key": "sella_turcica",
+      "isLandmark": true,
+      "isBilateral": false,
+      "hasPassageGuide": false,
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Турецкое седло",
+      "latin": "Sella turcica",
+      "group": "Тело клиновидной кости, турецкое седло и пазуха",
+      "surfaceKind": "sellar_dense",
+      "color": "#d9a441",
+      "recommendedView": "superior_endocranial",
+      "sapinNote": "Седловидное углубление на верхней (мозговой) поверхности тела клиновидной кости, объединяющее гипофизарную ямку в центре, бугорок седла спереди и спинку седла сзади; служит костным ложем гипофиза.",
+      "aliases": [
+        "турецкое седло",
+        "sella turcica"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "meshName": "sphenoid__sella_turcica",
+      "triangles": 902,
+      "areaCm2": 2.1,
+      "pinPosition": [
+        -0.007982,
+        1.600539,
+        0.004725
+      ],
+      "pinNormal": [
+        0.36061,
+        0.93073,
+        0.06077
+      ]
+    },
+    {
+      "id": "fossa-hypophysialis",
+      "key": "fossa_hypophysialis",
+      "isLandmark": true,
+      "isBilateral": false,
+      "hasPassageGuide": false,
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Гипофизарная ямка",
+      "latin": "Fossa hypophysialis",
+      "group": "Тело клиновидной кости, турецкое седло и пазуха",
+      "surfaceKind": "sellar_dense",
+      "color": "#e07a5f",
+      "recommendedView": "superior_endocranial",
+      "sapinNote": "Глубокое гладкое чашеобразное углубление в центре турецкого седла (вмещает гипофиз — Hypophysis); тонкое костное дно ямки отделяет гипофиз от полости клиновидной пазухи (путь транссфеноидального доступа).",
+      "aliases": [
+        "гипофизарная ямка",
+        "ложе гипофиза",
+        "fossa hypophysialis"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "meshName": "sphenoid__fossa_hypophysialis",
+      "triangles": 465,
+      "areaCm2": 1.67,
+      "pinPosition": [
+        -0.000814,
+        1.598916,
+        0.006782
+      ],
+      "pinNormal": [
+        0.02026,
+        0.86065,
+        -0.5088
+      ]
+    },
+    {
+      "id": "dorsum-sellae",
+      "key": "dorsum_sellae",
+      "isLandmark": true,
+      "isBilateral": false,
+      "hasPassageGuide": false,
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Спинка седла и задние наклонённые отростки",
+      "latin": "Dorsum sellae et processus clinoidei posteriores",
+      "group": "Тело клиновидной кости, турецкое седло и пазуха",
+      "surfaceKind": "sellar_dense",
+      "color": "#c97b63",
+      "recommendedView": "posterior_pterygoid_clivus",
+      "sapinNote": "Вертикальная четырёхугольная пластинка, ограничивающая турецкое седло сзади и переходящая книзу в скат (Clivus); её верхнелатеральные углы вытянуты в парные задние наклонённые отростки (прикрепление намёта мозжечка).",
+      "aliases": [
+        "спинка седла",
+        "задние наклонённые отростки",
+        "dorsum sellae",
+        "processus clinoideus posterior",
+        "processus clinoidei posteriores"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "meshName": "sphenoid__dorsum_sellae",
+      "triangles": 1616,
+      "areaCm2": 4.25,
+      "pinPosition": [
+        -0.000817,
+        1.603569,
+        -0.004656
+      ],
+      "pinNormal": [
+        0.0357,
+        0.16298,
+        -0.98598
+      ]
+    },
+    {
+      "id": "tuberculum-sellae",
+      "key": "tuberculum_sellae",
+      "isLandmark": true,
+      "isBilateral": false,
+      "hasPassageGuide": false,
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Бугорок седла",
+      "latin": "Tuberculum sellae",
+      "group": "Тело клиновидной кости, турецкое седло и пазуха",
+      "surfaceKind": "sellar_dense",
+      "color": "#e3b952",
+      "recommendedView": "superior_endocranial",
+      "sapinNote": "Поперечное костное возвышение непосредственно кпереди от гипофизарной ямки и кзади от предперекрёстной борозды (Sulcus prechiasmaticus), ограничивающее турецкое седло спереди.",
+      "aliases": [
+        "бугорок седла",
+        "tuberculum sellae"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "meshName": "sphenoid__tuberculum_sellae",
+      "triangles": 549,
+      "areaCm2": 1.85,
+      "pinPosition": [
+        -0.000193,
+        1.60861,
+        0.011552
+      ],
+      "pinNormal": [
+        -0.00832,
+        0.52271,
+        -0.85247
+      ]
+    },
+    {
+      "id": "processus-clinoideus-anterior",
+      "key": "processus_clinoideus_anterior",
+      "isLandmark": true,
+      "isBilateral": true,
+      "hasPassageGuide": false,
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Передний наклонённый отросток",
+      "latin": "Processus clinoideus anterior",
+      "group": "Тело клиновидной кости, турецкое седло и пазуха",
+      "surfaceKind": "sellar_dense",
+      "color": "#d48c45",
+      "recommendedView": "superior_endocranial",
+      "sapinNote": "Заострённый медиально-задний выступ свободного заднего края малого крыла, нависающий над входом в пещеристый синус и выходом внутренней сонной артерии; место прикрепления свободного края намёта мозжечка.",
+      "aliases": [
+        "передний наклонённый отросток",
+        "передние наклонённые отростки",
+        "processus clinoideus anterior"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "meshName": "sphenoid__processus_clinoideus_anterior",
+      "triangles": 1322,
+      "areaCm2": 2.72,
+      "pinPosition": [
+        -0.016027,
+        1.611575,
+        0.011805
+      ],
+      "pinNormal": [
+        -0.04266,
+        0.95721,
+        -0.28625
+      ]
+    },
+    {
+      "id": "sinus-sphenoidalis",
+      "key": "sinus_sphenoidalis",
+      "isLandmark": true,
+      "isBilateral": false,
+      "hasPassageGuide": false,
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Клиновидная пазуха, перегородка и апертуры",
+      "latin": "Sinus sphenoidalis, septum et apertura sinus sphenoidalis",
+      "group": "Тело клиновидной кости, турецкое седло и пазуха",
+      "surfaceKind": "sinus_wall",
+      "color": "#4ea8c9",
+      "recommendedView": "sagittal_sinus_cutaway",
+      "sapinNote": "Парная воздухоносная околоносовая полость в толще тела клиновидной кости, разделённая перегородкой (Septum sinuum sphenoidalium) и открывающаяся спереди парными апертурами в клиновидно-решётчатое углубление полости носа; главный эндоскопический хирургический коридор к гипофизу.",
+      "aliases": [
+        "клиновидная пазуха",
+        "апертура клиновидной пазухи",
+        "перегородка клиновидных пазух",
+        "sinus sphenoidalis",
+        "apertura sinus sphenoidalis",
+        "septum sinuum sphenoidalium"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "meshName": "sphenoid__sinus_sphenoidalis",
+      "triangles": 4094,
+      "areaCm2": 7.89,
+      "pinPosition": [
+        -0.000148,
+        1.595634,
+        0.020984
+      ],
+      "pinNormal": [
+        -0.88268,
+        0.1378,
+        0.44932
+      ]
+    },
+    {
+      "id": "sulcus-caroticus",
+      "key": "sulcus_caroticus",
+      "isLandmark": true,
+      "isBilateral": true,
+      "hasPassageGuide": false,
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Сонная борозда и клиновидный язычок",
+      "latin": "Sulcus caroticus et lingula sphenoidalis",
+      "group": "Тело клиновидной кости, турецкое седло и пазуха",
+      "surfaceKind": "sellar_dense",
+      "color": "#d64550",
+      "recommendedView": "superior_endocranial",
+      "sapinNote": "Гладкий S-образный сосудистый жёлоб на боковой поверхности тела клиновидной кости, ограниченный сзади и латерально заострённым клиновидным язычком (Lingula sphenoidalis); служит ложем пещеристого сегмента внутренней сонной артерии (A. carotis interna) внутри пещеристого синуса.",
+      "aliases": [
+        "сонная борозда",
+        "клиновидный язычок",
+        "sulcus caroticus",
+        "lingula sphenoidalis"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "meshName": "sphenoid__sulcus_caroticus",
+      "triangles": 2035,
+      "areaCm2": 5.17,
+      "pinPosition": [
+        -0.014483,
+        1.59505,
+        0.001981
+      ],
+      "pinNormal": [
+        -0.28798,
+        0.72122,
+        -0.63001
+      ]
+    },
+    {
+      "id": "ala-minor",
+      "key": "ala_minor",
+      "isLandmark": true,
+      "isBilateral": true,
+      "hasPassageGuide": false,
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Малое крыло клиновидной кости",
+      "latin": "Ala minor",
+      "group": "Малые и большие крылья",
+      "surfaceKind": "cortical_bone",
+      "color": "#68b39a",
+      "recommendedView": "superior_endocranial",
+      "sapinNote": "Парная тонкая треугольная горизонтальная пластинка, отходящая двумя корнями от передневерхнего края тела (между корнями проходит зрительный канал); её свободный задний край служит границей между передней и средней черепными ямками, а нижняя поверхность образует заднюю часть верхней стенки глазницы.",
+      "aliases": [
+        "малое крыло",
+        "малые крылья",
+        "ala minor",
+        "alae minores"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "meshName": "sphenoid__ala_minor",
+      "triangles": 3834,
+      "areaCm2": 14.44,
+      "pinPosition": [
+        -0.022793,
+        1.613832,
+        0.028135
+      ],
+      "pinNormal": [
+        -0.04388,
+        0.47687,
+        0.87788
+      ]
+    },
+    {
+      "id": "ala-major",
+      "key": "ala_major",
+      "isLandmark": true,
+      "isBilateral": true,
+      "hasPassageGuide": false,
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Большое крыло клиновидной кости (4 поверхности и подвисочный гребень)",
+      "latin": "Ala major",
+      "group": "Малые и большие крылья",
+      "surfaceKind": "cortical_bone",
+      "color": "#7c9fd4",
+      "recommendedView": "anterior_orbital_pterygopalatine",
+      "sapinNote": "Парное широкое крыло, отходящее от боковой поверхности тела и имеющее 4 поверхности по Сапину: мозговую (Facies cerebralis — дно средней черепной ямки), глазничную (Facies orbitalis — латеральная стенка глазницы), височную (Facies temporalis с подвисочным гребнем Crista infratemporalis) и верхнечелюстную (Facies maxillaris — задняя стенка крылонёбной ямки).",
+      "aliases": [
+        "большое крыло",
+        "большие крылья",
+        "мозговая поверхность большого крыла",
+        "глазничная поверхность большого крыла",
+        "височная поверхность большого крыла",
+        "подвисочный гребень",
+        "верхнечелюстная поверхность большого крыла",
+        "ala major",
+        "alae majores",
+        "facies cerebralis",
+        "facies orbitalis",
+        "facies temporalis",
+        "crista infratemporalis",
+        "facies maxillaris"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "meshName": "sphenoid__ala_major",
+      "triangles": 19052,
+      "areaCm2": 81.33,
+      "pinPosition": [
+        -0.03971,
+        1.595036,
+        0.026931
+      ],
+      "pinNormal": [
+        -0.39379,
+        -0.6239,
+        0.67504
+      ]
+    },
+    {
+      "id": "canalis-opticus",
+      "key": "canalis_opticus",
+      "isLandmark": true,
+      "isBilateral": true,
+      "hasPassageGuide": true,
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Зрительный канал",
+      "latin": "Canalis opticus",
+      "group": "Отверстия, щели и каналы основания черепа (X-Ray)",
+      "surfaceKind": "sellar_dense",
+      "color": "#f2b82e",
+      "recommendedView": "xray_neurovascular_canals",
+      "sapinNote": "Костный канал длиной ~8–10 мм и диаметром ~4,5 мм между двумя корнями малого крыла, направленный кпереди и латерально (~35–40°); соединяет среднюю черепную ямку с глазницей и пропускает зрительный нерв (N. opticus [II]) и глазную артерию (A. ophthalmica).",
+      "aliases": [
+        "зрительный канал",
+        "canalis opticus"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "meshName": "sphenoid__canalis_opticus",
+      "triangles": 1463,
+      "areaCm2": 3.69,
+      "pinPosition": [
+        -0.012428,
+        1.607046,
+        0.018925
+      ],
+      "pinNormal": [
+        -0.27905,
+        0.92976,
+        0.24017
+      ]
+    },
+    {
+      "id": "fissura-orbitalis-superior",
+      "key": "fissura_orbitalis_superior",
+      "isLandmark": true,
+      "isBilateral": true,
+      "hasPassageGuide": true,
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Верхняя глазничная щель",
+      "latin": "Fissura orbitalis superior",
+      "group": "Отверстия, щели и каналы основания черепа (X-Ray)",
+      "surfaceKind": "cortical_bone",
+      "color": "#38bdf8",
+      "recommendedView": "anterior_orbital_pterygopalatine",
+      "sapinNote": "Запятовидная щель между малым и большим крыльями, соединяющая среднюю черепную ямку с глазницей; пропускает глазодвигательный (CN III), блоковый (CN IV), глазной (CN V1), отводящий (CN VI) нервы и верхнюю глазную вену (V. ophthalmica superior).",
+      "aliases": [
+        "верхняя глазничная щель",
+        "fissura orbitalis superior"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "meshName": "sphenoid__fissura_orbitalis_superior",
+      "triangles": 1734,
+      "areaCm2": 5.13,
+      "pinPosition": [
+        -0.022432,
+        1.606365,
+        0.023813
+      ],
+      "pinNormal": [
+        0.70364,
+        0.55342,
+        0.44566
+      ]
+    },
+    {
+      "id": "foramen-rotundum",
+      "key": "foramen_rotundum",
+      "isLandmark": true,
+      "isBilateral": true,
+      "hasPassageGuide": true,
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Круглое отверстие",
+      "latin": "Foramen rotundum",
+      "group": "Отверстия, щели и каналы основания черепа (X-Ray)",
+      "surfaceKind": "cortical_bone",
+      "color": "#a855f7",
+      "recommendedView": "anterior_orbital_pterygopalatine",
+      "sapinNote": "Короткий округлый канал у медиального основания большого крыла кзади и книзу от верхней глазничной щели; соединяет среднюю черепную ямку с крылонёбной ямкой (Fossa pterygopalatina) и пропускает верхнечелюстной нерв (N. maxillaris [V2]).",
+      "aliases": [
+        "круглое отверстие",
+        "foramen rotundum"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "meshName": "sphenoid__foramen_rotundum",
+      "triangles": 1931,
+      "areaCm2": 4.55,
+      "pinPosition": [
+        -0.018421,
+        1.595489,
+        0.018724
+      ],
+      "pinNormal": [
+        -0.85179,
+        -0.04649,
+        0.52182
+      ]
+    },
+    {
+      "id": "foramen-ovale",
+      "key": "foramen_ovale",
+      "isLandmark": true,
+      "isBilateral": true,
+      "hasPassageGuide": true,
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Овальное отверстие",
+      "latin": "Foramen ovale",
+      "group": "Отверстия, щели и каналы основания черепа (X-Ray)",
+      "surfaceKind": "cortical_bone",
+      "color": "#f97316",
+      "recommendedView": "inferior_skull_base",
+      "sapinNote": "Крупное овальное отверстие (~6–8 × 3–4 мм) в заднемедиальном отделе большого крыла кзади и латеральнее круглого отверстия; соединяет среднюю черепную ямку с подвисочной ямкой и пропускает нижнечелюстной нерв (N. mandibularis [V3]), добавочную менингеальную артерию и эмиссарное венозное сплетение.",
+      "aliases": [
+        "овальное отверстие",
+        "foramen ovale"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "meshName": "sphenoid__foramen_ovale",
+      "triangles": 2524,
+      "areaCm2": 4.45,
+      "pinPosition": [
+        -0.026301,
+        1.58652,
+        0.003386
+      ],
+      "pinNormal": [
+        0.47303,
+        -0.46517,
+        -0.74824
+      ]
+    },
+    {
+      "id": "foramen-spinosum",
+      "key": "foramen_spinosum",
+      "isLandmark": true,
+      "isBilateral": true,
+      "hasPassageGuide": true,
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Остистое отверстие и ость клиновидной кости",
+      "latin": "Foramen spinosum et spina ossis sphenoidalis",
+      "group": "Отверстия, щели и каналы основания черепа (X-Ray)",
+      "surfaceKind": "cortical_bone",
+      "color": "#ef4444",
+      "recommendedView": "inferior_skull_base",
+      "sapinNote": "Небольшое округлое отверстие (~2 мм) у заднего угла большого крыла рядом с остью клиновидной кости (Spina ossis sphenoidalis — крепление lig. sphenomandibulare); пропускает среднюю менингеальную артерию и вену (A. et v. meningea media — источник эпидуральных гематом!) и менингеальную ветвь V3.",
+      "aliases": [
+        "остистое отверстие",
+        "ость клиновидной кости",
+        "foramen spinosum",
+        "spina ossis sphenoidalis"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "meshName": "sphenoid__foramen_spinosum",
+      "triangles": 2872,
+      "areaCm2": 5.39,
+      "pinPosition": [
+        -0.031995,
+        1.580242,
+        -0.003084
+      ],
+      "pinNormal": [
+        0.74398,
+        -0.46925,
+        0.4757
+      ]
+    },
+    {
+      "id": "canalis-pterygoideus",
+      "key": "canalis_pterygoideus",
+      "isLandmark": true,
+      "isBilateral": true,
+      "hasPassageGuide": true,
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Крыловидный (видиев) канал",
+      "latin": "Canalis pterygoideus",
+      "group": "Отверстия, щели и каналы основания черепа (X-Ray)",
+      "surfaceKind": "suture_rough",
+      "color": "#14b8a6",
+      "recommendedView": "xray_neurovascular_canals",
+      "sapinNote": "Узкий горизонтальный сагиттальный канал (~12–15 мм) в основании крыловидного отростка книзу от круглого отверстия; соединяет наружное основание черепа (переднюю стенку рваного отверстия) с крылонёбной ямкой и пропускает нерв крыловидного канала (видиев нерв = n. petrosus major + n. petrosus profundus) и одноимённые сосуды.",
+      "aliases": [
+        "крыловидный канал",
+        "видиев канал",
+        "canalis pterygoideus",
+        "nervus canalis pterygoidei"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "meshName": "sphenoid__canalis_pterygoideus",
+      "triangles": 957,
+      "areaCm2": 5.5,
+      "pinPosition": [
+        -0.015539,
+        1.584395,
+        0.01272
+      ],
+      "pinNormal": [
+        -0.1771,
+        0.98415,
+        0.00964
+      ]
+    },
+    {
+      "id": "processus-pterygoideus",
+      "key": "processus_pterygoideus",
+      "isLandmark": true,
+      "isBilateral": true,
+      "hasPassageGuide": false,
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Крыловидный отросток (основание и вырезка)",
+      "latin": "Processus pterygoideus",
+      "group": "Крыловидные отростки",
+      "surfaceKind": "suture_rough",
+      "color": "#c28e5c",
+      "recommendedView": "posterior_pterygoid_clivus",
+      "sapinNote": "Парный вертикально нисходящий отросток от места соединения тела и большого крыла; его передняя сросшаяся поверхность ограничивает сзади крылонёбную ямку, а нижняя крыловидная вырезка (Incisura pterygoidea) принимает пирамидальный отросток нёбной кости.",
+      "aliases": [
+        "крыловидный отросток",
+        "крыловидная вырезка",
+        "processus pterygoideus",
+        "incisura pterygoidea"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "meshName": "sphenoid__processus_pterygoideus",
+      "triangles": 1861,
+      "areaCm2": 6.4,
+      "pinPosition": [
+        -0.019499,
+        1.580512,
+        0.013161
+      ],
+      "pinNormal": [
+        0.33643,
+        0.13288,
+        -0.93229
+      ]
+    },
+    {
+      "id": "lamina-medialis-pterygoidea",
+      "key": "lamina_medialis_pterygoidea",
+      "isLandmark": true,
+      "isBilateral": true,
+      "hasPassageGuide": false,
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Медиальная пластинка крыловидного отростка",
+      "latin": "Lamina medialis processus pterygoidei",
+      "group": "Крыловидные отростки",
+      "surfaceKind": "cortical_bone",
+      "color": "#5fb58c",
+      "recommendedView": "posterior_pterygoid_clivus",
+      "sapinNote": "Более узкая и длинная вертикальная пластинка крыловидного отростка, образующая латеральную границу хоан (Choanae — задних отверстий полости носа) и несущая внизу крыловидный крючок.",
+      "aliases": [
+        "медиальная пластинка крыловидного отростка",
+        "lamina medialis processus pterygoidei",
+        "lamina medialis"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "meshName": "sphenoid__lamina_medialis_pterygoidea",
+      "triangles": 1243,
+      "areaCm2": 4.38,
+      "pinPosition": [
+        -0.016279,
+        1.56955,
+        0.020028
+      ],
+      "pinNormal": [
+        -0.82751,
+        -0.2649,
+        -0.49503
+      ]
+    },
+    {
+      "id": "lamina-lateralis-pterygoidea",
+      "key": "lamina_lateralis_pterygoidea",
+      "isLandmark": true,
+      "isBilateral": true,
+      "hasPassageGuide": false,
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Латеральная пластинка крыловидного отростка",
+      "latin": "Lamina lateralis processus pterygoidei",
+      "group": "Крыловидные отростки",
+      "surfaceKind": "suture_rough",
+      "color": "#b889c9",
+      "recommendedView": "posterior_pterygoid_clivus",
+      "sapinNote": "Более широкая и тонкая пластинка, отклонённая кзади и латерально в подвисочную ямку: от её наружной поверхности начинается нижняя головка латеральной крыловидной мышцы (m. pterygoideus lateralis), а от внутренней — медиальная крыловидная мышца (m. pterygoideus medialis).",
+      "aliases": [
+        "латеральная пластинка крыловидного отростка",
+        "lamina lateralis processus pterygoidei",
+        "lamina lateralis"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "meshName": "sphenoid__lamina_lateralis_pterygoidea",
+      "triangles": 1575,
+      "areaCm2": 7.32,
+      "pinPosition": [
+        -0.026329,
+        1.56752,
+        0.015735
+      ],
+      "pinNormal": [
+        0.77661,
+        -0.28034,
+        -0.56417
+      ]
+    },
+    {
+      "id": "fossa-pterygoidea",
+      "key": "fossa_pterygoidea",
+      "isLandmark": true,
+      "isBilateral": true,
+      "hasPassageGuide": false,
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Крыловидная и ладьевидная ямки",
+      "latin": "Fossa pterygoidea et fossa scaphoidea",
+      "group": "Крыловидные отростки",
+      "surfaceKind": "suture_rough",
+      "color": "#6f8fd4",
+      "recommendedView": "posterior_pterygoid_clivus",
+      "sapinNote": "Глубокое заднее углубление между медиальной и латеральной пластинками крыловидного отростка (место начала m. pterygoideus medialis); в верхнем отделе у основания медиальной пластинки выделяется небольшая ладьевидная ямка (Fossa scaphoidea — начало m. tensor veli palatini).",
+      "aliases": [
+        "крыловидная ямка",
+        "ладьевидная ямка",
+        "fossa pterygoidea",
+        "fossa scaphoidea"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "meshName": "sphenoid__fossa_pterygoidea",
+      "triangles": 1436,
+      "areaCm2": 5.87,
+      "pinPosition": [
+        -0.022067,
+        1.572455,
+        0.017656
+      ],
+      "pinNormal": [
+        0.67078,
+        -0.44554,
+        -0.59291
+      ]
+    },
+    {
+      "id": "hamulus-pterygoideus",
+      "key": "hamulus_pterygoideus",
+      "isLandmark": true,
+      "isBilateral": true,
+      "hasPassageGuide": false,
+      "geometryOrigin": "bodyparts3d_4_0_derivative",
+      "ru": "Крыловидный крючок",
+      "latin": "Hamulus pterygoideus",
+      "group": "Крыловидные отростки",
+      "surfaceKind": "sellar_dense",
+      "color": "#e8927c",
+      "recommendedView": "posterior_pterygoid_clivus",
+      "sapinNote": "Изящный изогнутый кзади и латерально костный крючок на нижнем конце медиальной пластинки с гладкой бороздой (Sulcus hamuli pterygoidei); служит костным блоком, через который перекидывается сухожилие мышцы, напрягающей нёбную занавеску (m. tensor veli palatini), и местом крепления крыловидно-нижнечелюстного шва.",
+      "aliases": [
+        "крыловидный крючок",
+        "борозда крыловидного крючка",
+        "hamulus pterygoideus",
+        "sulcus hamuli pterygoidei"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "meshName": "sphenoid__hamulus_pterygoideus",
+      "triangles": 1677,
+      "areaCm2": 2.4,
+      "pinPosition": [
+        -0.016148,
+        1.561318,
+        0.022776
+      ],
+      "pinNormal": [
+        -0.78302,
+        -0.09155,
+        -0.61522
+      ]
+    }
+  ],
+  "passageGuides": [
+    {
+      "key": "canalis_opticus",
+      "landmarkId": "canalis-opticus",
+      "meshName": "sphenoid_guide__canalis_opticus",
+      "ru": "Зрительный канал — N. opticus [II] и A. ophthalmica",
+      "latin": "Canalis opticus (N. opticus [II], A. ophthalmica)",
+      "color": "#f2b82e",
+      "connects": "Fossa cranii media <-> Orbita",
+      "contents": "N. opticus [II], A. ophthalmica",
+      "geometryOrigin": "original_blender_53_hq_sculpt",
+      "triangles": 2392,
+      "areaCm2": 3.94,
+      "pinPosition": [
+        -0.012211,
+        1.6092,
+        0.018
+      ],
+      "pinNormal": [
+        -0.35046,
+        0.82107,
+        0.45059
+      ]
+    },
+    {
+      "key": "fissura_orbitalis_superior",
+      "landmarkId": "fissura-orbitalis-superior",
+      "meshName": "sphenoid_guide__fissura_orbitalis_superior",
+      "ru": "Верхняя глазничная щель — CN III, IV, V1, VI и V. ophthalmica superior",
+      "latin": "Fissura orbitalis superior (CN III, IV, V1, VI, V. ophthalmica superior)",
+      "color": "#38bdf8",
+      "connects": "Fossa cranii media <-> Orbita",
+      "contents": "N. oculomotorius [III], N. trochlearis [IV], N. ophthalmicus [V1], N. abducens [VI], V. ophthalmica superior",
+      "geometryOrigin": "original_blender_53_hq_sculpt",
+      "triangles": 2448,
+      "areaCm2": 4.73,
+      "pinPosition": [
+        -0.020677,
+        1.6064,
+        0.0195
+      ],
+      "pinNormal": [
+        -0.25039,
+        0.40062,
+        0.88137
+      ]
+    },
+    {
+      "key": "foramen_rotundum",
+      "landmarkId": "foramen-rotundum",
+      "meshName": "sphenoid_guide__foramen_rotundum",
+      "ru": "Круглое отверстие — N. maxillaris [V2]",
+      "latin": "Foramen rotundum (N. maxillaris [V2])",
+      "color": "#a855f7",
+      "connects": "Fossa cranii media <-> Fossa pterygopalatina",
+      "contents": "N. maxillaris [V2]",
+      "geometryOrigin": "original_blender_53_hq_sculpt",
+      "triangles": 1088,
+      "areaCm2": 2.49,
+      "pinPosition": [
+        -0.019877,
+        1.595,
+        0.0185
+      ],
+      "pinNormal": [
+        -0.22061,
+        0.25069,
+        0.9426
+      ]
+    },
+    {
+      "key": "foramen_ovale",
+      "landmarkId": "foramen-ovale",
+      "meshName": "sphenoid_guide__foramen_ovale",
+      "ru": "Овальное отверстие — N. mandibularis [V3]",
+      "latin": "Foramen ovale (N. mandibularis [V3])",
+      "color": "#f97316",
+      "connects": "Fossa cranii media <-> Fossa infratemporalis",
+      "contents": "N. mandibularis [V3], a. meningea accessoria, emissary venous plexus",
+      "geometryOrigin": "original_blender_53_hq_sculpt",
+      "triangles": 1088,
+      "areaCm2": 3.5,
+      "pinPosition": [
+        -0.025277,
+        1.585,
+        0.002
+      ],
+      "pinNormal": [
+        -0.20092,
+        -0.97444,
+        -0.10046
+      ]
+    },
+    {
+      "key": "foramen_spinosum",
+      "landmarkId": "foramen-spinosum",
+      "meshName": "sphenoid_guide__foramen_spinosum",
+      "ru": "Остистое отверстие — A. et v. meningea media",
+      "latin": "Foramen spinosum (A. et v. meningea media, r. meningeus n. mandibularis)",
+      "color": "#ef4444",
+      "connects": "Fossa cranii media <-> Fossa infratemporalis",
+      "contents": "A. et v. meningea media, r. meningeus n. mandibularis [V3]",
+      "geometryOrigin": "original_blender_53_hq_sculpt",
+      "triangles": 1288,
+      "areaCm2": 1.86,
+      "pinPosition": [
+        -0.030277,
+        1.5845,
+        -0.0005
+      ],
+      "pinNormal": [
+        -0.27909,
+        -0.94693,
+        -0.15948
+      ]
+    },
+    {
+      "key": "canalis_pterygoideus",
+      "landmarkId": "canalis-pterygoideus",
+      "meshName": "sphenoid_guide__canalis_pterygoideus",
+      "ru": "Крыловидный (видиев) канал — N., a. et v. canalis pterygoidei",
+      "latin": "Canalis pterygoideus (N., a. et v. canalis pterygoidei)",
+      "color": "#14b8a6",
+      "connects": "Basis cranii externa (Foramen lacerum) <-> Fossa pterygopalatina",
+      "contents": "N. canalis pterygoidei (n. petrosus major + n. petrosus profundus), a. et v. canalis pterygoidei",
+      "geometryOrigin": "original_blender_53_hq_sculpt",
+      "triangles": 952,
+      "areaCm2": 2.44,
+      "pinPosition": [
+        -0.015477,
+        1.5858,
+        0.0105
+      ],
+      "pinNormal": [
+        -0.18054,
+        -0.2006,
+        0.96289
+      ]
+    }
+  ],
+  "blindVisualQaStatus": "PASS",
+  "blindVisualQaGlbSha256": "6b77c47d02a7d0e8673578dcd5b6497f732a6ea0907567a71ae79eb3b423fb4d",
+  "blindVisualQaReviewerModel": "gemini-4-carbon-high",
+  "blindVisualQaReviewedAt": "2026-11-27T09:40:50Z",
+  "blindVisualQaEvidence": "Cycle #36 independent blind pixel QA (gemini-4-carbon-high, Round-5): SPHENOID_BLIND_VERDICT=BLIND_PIXEL_PASS (0 BLOCKER, 0 MAJOR, 0 MINOR) across all 10 fresh 960px views + contact sheet + matching-camera A/B (FJ3394 CC BY 4.0 watertight bone 57,988 cortical / 68,204 total tris, minWallThicknessMm=1.63 mm >= 1.6 mm, 0 non-manifold/boundary/invalid normals; EXACT Boolean pierced Canalis opticus, Foramen rotundum, Foramen ovale, Foramen spinosum anteromedial to intact conical Spina, Canalis pterygoideus; 6 bilateral domed X-Ray passage guides + deep 24-ray BVH AO concave Sinus sphenoidalis sagittal cutaway with clean 3-way BVH diploe/cortical separation; smooth Dorsum sellae, Sulcus caroticus & curved Hamulus pterygoideus).",
+  "realPickingQaStatus": "PASS",
+  "realPickingQaGlbSha256": "6b77c47d02a7d0e8673578dcd5b6497f732a6ea0907567a71ae79eb3b423fb4d",
+  "realPickingQaTestSpec": "tests/e2e/coupled-theory-3d.spec.ts",
+  "realPickingQaVerifiedAt": "2026-11-27T09:39:20Z"
+}

@@ -1,0 +1,1109 @@
+{
+  "id": "clavicula-hq-v1",
+  "version": "1.0.0",
+  "glbUrl": "/models/clavicula-hq.glb",
+  "glbSha256": "66a4f5d87cb5210d58bb63f1fbc6db4696af8273c0ee67a584ddbb966342709b",
+  "glbBytes": 4157680,
+  "blendSource": "assets/blender/clavicula-hq-v1.blend",
+  "license": "CC BY 4.0",
+  "licenseNotice": "/models/CLAVICULA-HQ-LICENSE.md",
+  "author": "Derivative of BodyParts3D / Anatomography 4.0 (DBCLS; bundled skeleton.bin and body-{3,13,14}.bin declared CC BY 4.0; ZERO shoulder-hi.bin CC BY-SA 2.1 JP or Z-Anatomy CC BY-SA 4.0 meshes mixed in); curved-centerline osteological sculpting of all 8 mandatory Sapin/TA98 landmarks with dual pre-/post-decimation KDTree + 1-ring smoothed BVH thickness guard (>= 2.0 mm), 1024px isotropic cortical/hyaline PBR, 24-ray BVH crevice AO, 5 original Blender 5.3 Origo/Insertio overlays, and 9 co-registered subclavian neurovascular & 1st-rib spatial context anchors.",
+  "sourceBins": {
+    "skeleton.bin": {
+      "url": "/models/skeleton.bin",
+      "bytes": 8183240,
+      "sha256": "3ce4f466afaf459f3362bb12036075d6151b769e34ad9c820c8b99ae00768c52",
+      "license": "CC BY 4.0"
+    },
+    "body-3.bin": {
+      "url": "/models/body-3.bin",
+      "bytes": 4041436,
+      "sha256": "6febb76b50423331f66802a63bb43f04f99ce08129837015910eed43d0719268",
+      "license": "CC BY 4.0"
+    },
+    "body-13.bin": {
+      "url": "/models/body-13.bin",
+      "bytes": 4004548,
+      "sha256": "4c51b6be85d5b705d2b52b79b9ad1cdae0b65ad03c9402a2f2673c7633fd94f3",
+      "license": "CC BY 4.0"
+    },
+    "body-14.bin": {
+      "url": "/models/body-14.bin",
+      "bytes": 2300452,
+      "sha256": "58604526a0cd9e7dca4d8587cd9a42f9dd03ec6c4ebbc22a9bf017b31246f7e7",
+      "license": "CC BY 4.0"
+    }
+  },
+  "sourceBoneIds": [
+    "FJ3362",
+    "FJ3237"
+  ],
+  "sourceContextIds": [
+    "FJ3290",
+    "FJ3334",
+    "FJ3228",
+    "FJ1460",
+    "FJ1460M",
+    "FJ3579",
+    "FJ3479",
+    "FJ3587",
+    "FJ3486"
+  ],
+  "bounds": {
+    "rightClavicula": {
+      "min": [
+        -0.145089,
+        1.386829,
+        -0.045703
+      ],
+      "max": [
+        -0.010106,
+        1.433482,
+        0.046981
+      ]
+    },
+    "leftClavicula": {
+      "min": [
+        0.008853,
+        1.386874,
+        -0.045859
+      ],
+      "max": [
+        0.143734,
+        1.433239,
+        0.047104
+      ]
+    },
+    "bilateralClaviculae": {
+      "min": [
+        -0.145089,
+        1.386829,
+        -0.045859
+      ],
+      "max": [
+        0.143734,
+        1.433482,
+        0.047104
+      ]
+    }
+  },
+  "qualityTier": "v1_hq_sculpt",
+  "medicalReview": "expert_medical_review_pending",
+  "annotationStatus": "provisional_polygonal_zones_not_for_automated_grading",
+  "gradingEligible": false,
+  "landmarkCount": 8,
+  "origoInsertio": {
+    "rootNode": "origo_insertio_root",
+    "defaultHiddenScale": 1e-05,
+    "activeScale": 1.0,
+    "origoColor": "#d94848",
+    "insertioColor": "#28b8c9",
+    "provenance": "original_blender_53_hq_sculpt",
+    "count": 5,
+    "items": [
+      {
+        "id": "m-sternocleidomastoideus",
+        "key": "m_sternocleidomastoideus",
+        "type": "origo",
+        "provenance": "original_blender_53_hq_sculpt",
+        "sourceId": null,
+        "license": "CC BY 4.0",
+        "toggleable": true,
+        "defaultVisible": false,
+        "ru": "Грудино-ключично-сосцевидная мышца (ключичная головка — начало)",
+        "latin": "M. sternocleidomastoideus (caput claviculare, Origo)",
+        "color": "#d94848",
+        "zoneIds": [
+          "extremitas-sternalis",
+          "corpus-claviculae"
+        ],
+        "sapinNote": "Ключичная головка начинается от верхней поверхности медиальной трети ключицы и прикрепляется к сосцевидному отростку височной кости; при переломе средней трети смещает медиальный отломок вверх и кзади.",
+        "right": {
+          "meshName": "clavicula_origo_R__m_sternocleidomastoideus",
+          "triangles": 1351,
+          "areaCm2": 5.7,
+          "pinPosition": [
+            -0.043757,
+            1.413631,
+            0.032503
+          ],
+          "pinNormal": [
+            0.16386,
+            0.82424,
+            -0.54201
+          ]
+        },
+        "left": {
+          "meshName": "clavicula_origo_L__m_sternocleidomastoideus",
+          "triangles": 1358,
+          "areaCm2": 5.43,
+          "pinPosition": [
+            0.041978,
+            1.414097,
+            0.03319
+          ],
+          "pinNormal": [
+            -0.16576,
+            0.87951,
+            -0.44608
+          ]
+        }
+      },
+      {
+        "id": "m-pectoralis-major",
+        "key": "m_pectoralis_major",
+        "type": "origo",
+        "provenance": "original_blender_53_hq_sculpt",
+        "sourceId": null,
+        "license": "CC BY 4.0",
+        "toggleable": true,
+        "defaultVisible": false,
+        "ru": "Большая грудная мышца (ключичная часть — начало)",
+        "latin": "M. pectoralis major (pars clavicularis, Origo)",
+        "color": "#d94848",
+        "zoneIds": [
+          "extremitas-sternalis",
+          "corpus-claviculae"
+        ],
+        "sapinNote": "Ключичная часть начинается от переднего края и передней поверхности медиальной половины (выпуклая кпереди дуга); при переломе вместе с массой руки тянет латеральный отломок вниз и медиально.",
+        "right": {
+          "meshName": "clavicula_origo_R__m_pectoralis_major",
+          "triangles": 2456,
+          "areaCm2": 8.21,
+          "pinPosition": [
+            -0.067017,
+            1.409958,
+            0.03259
+          ],
+          "pinNormal": [
+            -0.5679,
+            0.36215,
+            0.73915
+          ]
+        },
+        "left": {
+          "meshName": "clavicula_origo_L__m_pectoralis_major",
+          "triangles": 2364,
+          "areaCm2": 8.36,
+          "pinPosition": [
+            0.065877,
+            1.41051,
+            0.03192
+          ],
+          "pinNormal": [
+            0.51083,
+            0.5561,
+            0.65559
+          ]
+        }
+      },
+      {
+        "id": "m-deltoideus",
+        "key": "m_deltoideus",
+        "type": "origo",
+        "provenance": "original_blender_53_hq_sculpt",
+        "sourceId": null,
+        "license": "CC BY 4.0",
+        "toggleable": true,
+        "defaultVisible": false,
+        "ru": "Дельтовидная мышца (ключичная часть — начало)",
+        "latin": "M. deltoideus (pars clavicularis, Origo)",
+        "color": "#d94848",
+        "zoneIds": [
+          "corpus-claviculae",
+          "extremitas-et-facies-acromialis"
+        ],
+        "sapinNote": "Передняя (ключичная) часть начинается от шероховатого переднего края латеральной трети (вогнутая кпереди дуга), сгибает и пронирует плечо.",
+        "right": {
+          "meshName": "clavicula_origo_R__m_deltoideus",
+          "triangles": 2332,
+          "areaCm2": 7.1,
+          "pinPosition": [
+            -0.11527,
+            1.425362,
+            -0.018586
+          ],
+          "pinNormal": [
+            -0.23725,
+            0.07638,
+            0.96844
+          ]
+        },
+        "left": {
+          "meshName": "clavicula_origo_L__m_deltoideus",
+          "triangles": 2274,
+          "areaCm2": 7.17,
+          "pinPosition": [
+            0.113978,
+            1.424434,
+            -0.018814
+          ],
+          "pinNormal": [
+            0.48763,
+            -0.5426,
+            0.68396
+          ]
+        }
+      },
+      {
+        "id": "m-trapezius",
+        "key": "m_trapezius",
+        "type": "insertio",
+        "provenance": "original_blender_53_hq_sculpt",
+        "sourceId": null,
+        "license": "CC BY 4.0",
+        "toggleable": true,
+        "defaultVisible": false,
+        "ru": "Трапециевидная мышца (нисходящая часть — прикрепление)",
+        "latin": "M. trapezius (pars descendens, Insertio)",
+        "color": "#28b8c9",
+        "zoneIds": [
+          "extremitas-et-facies-acromialis",
+          "tuberculum-conoideum"
+        ],
+        "sapinNote": "Нисходящие волокна прикрепляются к заднему краю и верхней поверхности латеральной трети ключицы, стабилизируя и приподнимая плечевой пояс.",
+        "right": {
+          "meshName": "clavicula_origo_R__m_trapezius",
+          "triangles": 3056,
+          "areaCm2": 10.59,
+          "pinPosition": [
+            -0.10781,
+            1.42848,
+            -0.038341
+          ],
+          "pinNormal": [
+            0.25739,
+            0.86018,
+            -0.44026
+          ]
+        },
+        "left": {
+          "meshName": "clavicula_origo_L__m_trapezius",
+          "triangles": 3034,
+          "areaCm2": 10.49,
+          "pinPosition": [
+            0.106316,
+            1.428216,
+            -0.038572
+          ],
+          "pinNormal": [
+            -0.3564,
+            0.74133,
+            -0.56869
+          ]
+        }
+      },
+      {
+        "id": "m-subclavius",
+        "key": "m_subclavius",
+        "type": "insertio",
+        "provenance": "original_blender_53_hq_sculpt",
+        "sourceId": null,
+        "license": "CC BY 4.0",
+        "toggleable": true,
+        "defaultVisible": false,
+        "ru": "Подключичная мышца (прикрепление)",
+        "latin": "M. subclavius (Insertio)",
+        "color": "#28b8c9",
+        "zoneIds": [
+          "sulcus-musculi-subclavii"
+        ],
+        "sapinNote": "Начинается от I ребра и прикрепляется в борозде подключичной мышцы (sulcus m. subclavii) на нижней поверхности средней трети, амортизируя и защищая подключичные сосуды и плечевое сплетение.",
+        "right": {
+          "meshName": "clavicula_origo_R__m_subclavius",
+          "triangles": 1969,
+          "areaCm2": 4.56,
+          "pinPosition": [
+            -0.075438,
+            1.409295,
+            0.012299
+          ],
+          "pinNormal": [
+            -0.58886,
+            -0.79918,
+            0.12068
+          ]
+        },
+        "left": {
+          "meshName": "clavicula_origo_L__m_subclavius",
+          "triangles": 2006,
+          "areaCm2": 4.61,
+          "pinPosition": [
+            0.074073,
+            1.409439,
+            0.011973
+          ],
+          "pinNormal": [
+            0.55527,
+            -0.82783,
+            0.07986
+          ]
+        }
+      }
+    ]
+  },
+  "spatialContext": {
+    "rootNode": "context_root",
+    "defaultVisible": false,
+    "count": 9,
+    "items": [
+      {
+        "contextKey": "manubrium_sterni",
+        "category": "bone",
+        "side": "midline",
+        "sideCode": "M",
+        "meshName": "clavicula_ctx_M__manubrium_sterni",
+        "sourceId": "FJ3290",
+        "conceptId": "FMA7486",
+        "sourceBin": "/models/skeleton.bin",
+        "license": "CC BY 4.0",
+        "ru": "Рукоятка грудины",
+        "latin": "Manubrium sterni",
+        "color": "#d6ccb8",
+        "triangles": 9784,
+        "bounds": {
+          "min": [
+            -0.027329,
+            1.358523,
+            0.030868
+          ],
+          "max": [
+            0.027388,
+            1.403224,
+            0.07843
+          ]
+        }
+      },
+      {
+        "contextKey": "costa_prima",
+        "category": "bone",
+        "side": "right",
+        "sideCode": "R",
+        "meshName": "clavicula_ctx_R__costa_prima",
+        "sourceId": "FJ3334",
+        "conceptId": "FMA7857",
+        "sourceBin": "/models/skeleton.bin",
+        "license": "CC BY 4.0",
+        "ru": "Первое ребро (правое)",
+        "latin": "Costa prima dextra",
+        "color": "#d6ccb8",
+        "triangles": 5580,
+        "bounds": {
+          "min": [
+            -0.069706,
+            1.388261,
+            -0.035416
+          ],
+          "max": [
+            -0.015209,
+            1.4485,
+            0.030292
+          ]
+        }
+      },
+      {
+        "contextKey": "costa_prima",
+        "category": "bone",
+        "side": "left",
+        "sideCode": "L",
+        "meshName": "clavicula_ctx_L__costa_prima",
+        "sourceId": "FJ3228",
+        "conceptId": "FMA7987",
+        "sourceBin": "/models/skeleton.bin",
+        "license": "CC BY 4.0",
+        "ru": "Первое ребро (левое)",
+        "latin": "Costa prima sinistra",
+        "color": "#d6ccb8",
+        "triangles": 5372,
+        "bounds": {
+          "min": [
+            0.013934,
+            1.388347,
+            -0.035454
+          ],
+          "max": [
+            0.068331,
+            1.448456,
+            0.030244
+          ]
+        }
+      },
+      {
+        "contextKey": "m_subclavius",
+        "category": "muscle",
+        "side": "right",
+        "sideCode": "R",
+        "meshName": "clavicula_ctx_R__m_subclavius",
+        "sourceId": "FJ1460",
+        "conceptId": "FMA13412",
+        "sourceBin": "/models/body-3.bin",
+        "license": "CC BY 4.0",
+        "ru": "Подключичная мышца (правая)",
+        "latin": "Musculus subclavius dexter",
+        "color": "#b85c5c",
+        "triangles": 4668,
+        "bounds": {
+          "min": [
+            -0.105316,
+            1.389827,
+            -0.025655
+          ],
+          "max": [
+            -0.034535,
+            1.420857,
+            0.034599
+          ]
+        }
+      },
+      {
+        "contextKey": "m_subclavius",
+        "category": "muscle",
+        "side": "left",
+        "sideCode": "L",
+        "meshName": "clavicula_ctx_L__m_subclavius",
+        "sourceId": "FJ1460M",
+        "conceptId": "FMA13411",
+        "sourceBin": "/models/body-3.bin",
+        "license": "CC BY 4.0",
+        "ru": "Подключичная мышца (левая)",
+        "latin": "Musculus subclavius sinister",
+        "color": "#b85c5c",
+        "triangles": 4596,
+        "bounds": {
+          "min": [
+            0.034535,
+            1.389679,
+            -0.025651
+          ],
+          "max": [
+            0.104545,
+            1.420862,
+            0.034654
+          ]
+        }
+      },
+      {
+        "contextKey": "a_subclavia",
+        "category": "artery",
+        "side": "right",
+        "sideCode": "R",
+        "meshName": "clavicula_ctx_R__a_subclavia",
+        "sourceId": "FJ3579",
+        "conceptId": "FMA3953",
+        "sourceBin": "/models/body-14.bin",
+        "license": "CC BY 4.0",
+        "ru": "Подключичная артерия (правая)",
+        "latin": "Arteria subclavia dextra",
+        "color": "#d63838",
+        "triangles": 2064,
+        "bounds": {
+          "min": [
+            -0.08206,
+            1.409188,
+            -0.005508
+          ],
+          "max": [
+            -0.009898,
+            1.430992,
+            0.012075
+          ]
+        }
+      },
+      {
+        "contextKey": "a_subclavia",
+        "category": "artery",
+        "side": "left",
+        "sideCode": "L",
+        "meshName": "clavicula_ctx_L__a_subclavia",
+        "sourceId": "FJ3479",
+        "conceptId": "FMA4694",
+        "sourceBin": "/models/body-13.bin",
+        "license": "CC BY 4.0",
+        "ru": "Подключичная артерия (левая)",
+        "latin": "Arteria subclavia sinistra",
+        "color": "#d63838",
+        "triangles": 2904,
+        "bounds": {
+          "min": [
+            0.017933,
+            1.385569,
+            -0.012807
+          ],
+          "max": [
+            0.086416,
+            1.434476,
+            0.00552
+          ]
+        }
+      },
+      {
+        "contextKey": "v_subclavia",
+        "category": "vein",
+        "side": "right",
+        "sideCode": "R",
+        "meshName": "clavicula_ctx_R__v_subclavia",
+        "sourceId": "FJ3587",
+        "conceptId": "FMA4755",
+        "sourceBin": "/models/body-14.bin",
+        "license": "CC BY 4.0",
+        "ru": "Подключичная вена (правая)",
+        "latin": "Vena subclavia dextra",
+        "color": "#2f6ec9",
+        "triangles": 1796,
+        "bounds": {
+          "min": [
+            -0.086561,
+            1.406096,
+            0.008712
+          ],
+          "max": [
+            -0.022485,
+            1.429465,
+            0.021639
+          ]
+        }
+      },
+      {
+        "contextKey": "v_subclavia",
+        "category": "vein",
+        "side": "left",
+        "sideCode": "L",
+        "meshName": "clavicula_ctx_L__v_subclavia",
+        "sourceId": "FJ3486",
+        "conceptId": "FMA4763",
+        "sourceBin": "/models/body-14.bin",
+        "license": "CC BY 4.0",
+        "ru": "Подключичная вена (левая)",
+        "latin": "Vena subclavia sinistra",
+        "color": "#2f6ec9",
+        "triangles": 2044,
+        "bounds": {
+          "min": [
+            0.019479,
+            1.403433,
+            0.005651
+          ],
+          "max": [
+            0.094132,
+            1.431426,
+            0.021006
+          ]
+        }
+      }
+    ]
+  },
+  "topology": {
+    "rightClavicula": {
+      "vertices": 13002,
+      "triangles": 26000,
+      "nonManifoldEdges": 0,
+      "boundaryEdges": 0,
+      "looseVertices": 0,
+      "zeroAreaTriangles": 0,
+      "signedVolumeCm3": 27.843,
+      "surfaceAreaCm2": 86.63,
+      "connectedComponents": 1,
+      "genus": 0,
+      "subdivisionLevel": 2,
+      "curvedArcLengthCm": 16.4,
+      "preDecimationMinThicknessMm": 3.1,
+      "postDecimationMinThicknessMm": 3.1,
+      "bvhFloorMm": 2.0,
+      "bvhPreGuardClampedVerts": 0,
+      "bvhPostDecimationRepairedVerts": 0,
+      "postDecimationSelfCheckPassed": true,
+      "roundtripInvalidNormals": 0
+    },
+    "leftClavicula": {
+      "vertices": 13002,
+      "triangles": 26000,
+      "nonManifoldEdges": 0,
+      "boundaryEdges": 0,
+      "looseVertices": 0,
+      "zeroAreaTriangles": 0,
+      "signedVolumeCm3": 27.783,
+      "surfaceAreaCm2": 86.61,
+      "connectedComponents": 1,
+      "genus": 0,
+      "subdivisionLevel": 2,
+      "curvedArcLengthCm": 16.39,
+      "preDecimationMinThicknessMm": 2.78,
+      "postDecimationMinThicknessMm": 2.78,
+      "bvhFloorMm": 2.0,
+      "bvhPreGuardClampedVerts": 0,
+      "bvhPostDecimationRepairedVerts": 0,
+      "postDecimationSelfCheckPassed": true,
+      "roundtripInvalidNormals": 0
+    }
+  },
+  "qaRenders": [
+    "docs/hq-anatomy-2026-11-23/clavicula/BLENDER_QA/clavicula-v1-superior-s-curve.png",
+    "docs/hq-anatomy-2026-11-23/clavicula/BLENDER_QA/clavicula-v1-inferior-landmarks.png",
+    "docs/hq-anatomy-2026-11-23/clavicula/BLENDER_QA/clavicula-v1-anterior-elevation.png",
+    "docs/hq-anatomy-2026-11-23/clavicula/BLENDER_QA/clavicula-v1-posterior-neurovascular.png",
+    "docs/hq-anatomy-2026-11-23/clavicula/BLENDER_QA/clavicula-v1-articular-facets-macro.png",
+    "docs/hq-anatomy-2026-11-23/clavicula/BLENDER_QA/clavicula-v1-natural-pbr-closeup.png"
+  ],
+  "qaOrigoRender": "docs/hq-anatomy-2026-11-23/clavicula/BLENDER_QA/clavicula-v1-origo-insertio.png",
+  "qaContactSheet": "docs/hq-anatomy-2026-11-23/clavicula/BLENDER_QA/clavicula-v1-qa-contact-sheet.png",
+  "zones": [
+    {
+      "id": "extremitas-sternalis",
+      "key": "extremitas_sternalis",
+      "region": "medial",
+      "isLandmark": true,
+      "ru": "Грудинный конец ключицы",
+      "latin": "Extremitas sternalis",
+      "group": "Медиальный отдел (грудинный конец)",
+      "surfaceKind": "periosteal_rough",
+      "color": "#e07a5f",
+      "recommendedView": "anterior-elevation",
+      "sapinNote": "Утолщённый, грубо трёхгранно-призматический медиальный конец ключицы, обращённый к грудине и легко пальпируемый латеральнее ярёмной вырезки; медиальный апофиз срастается последним в скелете человека (~22–25 лет).",
+      "aliases": [
+        "грудинный конец ключицы",
+        "грудинный конец",
+        "extremitas sternalis",
+        "extremitas sternalis claviculae"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "clavicula_R__extremitas_sternalis",
+        "meshNames": [
+          "clavicula_R__extremitas_sternalis"
+        ],
+        "triangles": 2861,
+        "areaCm2": 11.72,
+        "pinPosition": [
+          -0.029644,
+          1.41009,
+          0.041691
+        ],
+        "pinNormal": [
+          0.07038,
+          0.74137,
+          0.6674
+        ]
+      },
+      "left": {
+        "meshName": "clavicula_L__extremitas_sternalis",
+        "meshNames": [
+          "clavicula_L__extremitas_sternalis"
+        ],
+        "triangles": 2799,
+        "areaCm2": 11.69,
+        "pinPosition": [
+          0.028672,
+          1.410337,
+          0.041486
+        ],
+        "pinNormal": [
+          -0.048,
+          0.77081,
+          0.63525
+        ]
+      }
+    },
+    {
+      "id": "facies-articularis-sternalis",
+      "key": "facies_articularis_sternalis",
+      "region": "medial",
+      "isLandmark": true,
+      "ru": "Грудинная суставная поверхность",
+      "latin": "Facies articularis sternalis",
+      "group": "Медиальный отдел (грудинный конец)",
+      "surfaceKind": "hyaline_cartilage",
+      "color": "#38a8c7",
+      "recommendedView": "sternal-facet",
+      "sapinNote": "Вогнуто-выпуклая (седловидная) суставная площадка на медиальном торце, покрытая хрящом и обращённая книзу-медиально; сочленяется через суставной диск с ключичной вырезкой рукоятки грудины — единственный синовиальный сустав, соединяющий верхнюю конечность с осевым скелетом.",
+      "aliases": [
+        "грудинная суставная поверхность",
+        "грудинная фасетка ключицы",
+        "facies articularis sternalis"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "clavicula_R__facies_articularis_sternalis",
+        "meshNames": [
+          "clavicula_R__facies_articularis_sternalis"
+        ],
+        "triangles": 2763,
+        "areaCm2": 7.39,
+        "pinPosition": [
+          -0.01242,
+          1.398023,
+          0.035518
+        ],
+        "pinNormal": [
+          0.88119,
+          -0.06903,
+          0.46769
+        ]
+      },
+      "left": {
+        "meshName": "clavicula_L__facies_articularis_sternalis",
+        "meshNames": [
+          "clavicula_L__facies_articularis_sternalis"
+        ],
+        "triangles": 2775,
+        "areaCm2": 7.41,
+        "pinPosition": [
+          0.011626,
+          1.397926,
+          0.036029
+        ],
+        "pinNormal": [
+          -0.83908,
+          -0.03329,
+          0.54298
+        ]
+      }
+    },
+    {
+      "id": "impressio-lig-costoclavicularis",
+      "key": "impressio_lig_costoclavicularis",
+      "region": "medial",
+      "isLandmark": true,
+      "ru": "Вдавление рёберно-ключичной связки",
+      "latin": "Impressio ligamenti costoclavicularis",
+      "group": "Медиальный отдел (грудинный конец)",
+      "surfaceKind": "periosteal_rough",
+      "color": "#d97736",
+      "recommendedView": "inferior-landmarks",
+      "sapinNote": "Шероховатое овальное вдавление или бугристость на нижней поверхности примерно на 1,5–2 см латеральнее грудинного конца; фиксирует мощную рёберно-ключичную связку к I ребру (ключевой ориентир нижней поверхности при определении стороны; в норме у 10–30% углубляется в ромбовидную ямку — fossa rhomboidea).",
+      "aliases": [
+        "вдавление рёберно-ключичной связки",
+        "вдавление реберно-ключичной связки",
+        "ромбовидная ямка",
+        "impressio ligamenti costoclavicularis",
+        "impressio lig. costoclavicularis",
+        "fossa rhomboidea"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "clavicula_R__impressio_lig_costoclavicularis",
+        "meshNames": [
+          "clavicula_R__impressio_lig_costoclavicularis"
+        ],
+        "triangles": 1423,
+        "areaCm2": 3.61,
+        "pinPosition": [
+          -0.040958,
+          1.399861,
+          0.037232
+        ],
+        "pinNormal": [
+          -0.1444,
+          -0.90975,
+          -0.38923
+        ]
+      },
+      "left": {
+        "meshName": "clavicula_L__impressio_lig_costoclavicularis",
+        "meshNames": [
+          "clavicula_L__impressio_lig_costoclavicularis"
+        ],
+        "triangles": 1460,
+        "areaCm2": 3.59,
+        "pinPosition": [
+          0.039503,
+          1.399808,
+          0.037461
+        ],
+        "pinNormal": [
+          0.10673,
+          -0.82961,
+          -0.54805
+        ]
+      }
+    },
+    {
+      "id": "corpus-claviculae",
+      "key": "corpus_claviculae",
+      "region": "shaft",
+      "isLandmark": true,
+      "ru": "Тело ключицы (S-образный изгиб)",
+      "latin": "Corpus claviculae",
+      "group": "Средний отдел (тело ключицы)",
+      "surfaceKind": "cortical_bone",
+      "color": "#c9a252",
+      "recommendedView": "superior-s-curve",
+      "sapinNote": "Горизонтальная S-образная костная распорка с гладкой подкожной верхней поверхностью: медиальные 2/3 выпуклы кпереди, латеральная 1/3 вогнута кпереди. Граница средней и латеральной третей — самый тонкий участок и зона ~80% всех переломов ключицы.",
+      "aliases": [
+        "тело ключицы",
+        "s-образный изгиб ключицы",
+        "верхняя поверхность ключицы",
+        "corpus claviculae"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "clavicula_R__corpus_claviculae",
+        "meshNames": [
+          "clavicula_R__corpus_claviculae"
+        ],
+        "triangles": 9939,
+        "areaCm2": 37.03,
+        "pinPosition": [
+          -0.084054,
+          1.422121,
+          0.000666
+        ],
+        "pinNormal": [
+          0.1096,
+          0.96824,
+          0.22474
+        ]
+      },
+      "left": {
+        "meshName": "clavicula_L__corpus_claviculae",
+        "meshNames": [
+          "clavicula_L__corpus_claviculae"
+        ],
+        "triangles": 9803,
+        "areaCm2": 37.06,
+        "pinPosition": [
+          0.083455,
+          1.421934,
+          0.001647
+        ],
+        "pinNormal": [
+          0.05351,
+          0.94126,
+          0.3334
+        ]
+      }
+    },
+    {
+      "id": "sulcus-musculi-subclavii",
+      "key": "sulcus_musculi_subclavii",
+      "region": "shaft",
+      "isLandmark": true,
+      "ru": "Борозда подключичной мышцы",
+      "latin": "Sulcus musculi subclavii",
+      "group": "Средний отдел (тело ключицы)",
+      "surfaceKind": "cortical_bone",
+      "color": "#56b8b1",
+      "recommendedView": "inferior-landmarks",
+      "sapinNote": "Чёткая продольная неглубокая борозда вдоль средней трети нижней поверхности с направленным латерально питательным отверстием; место прикрепления подключичной мышцы (m. subclavius), защищающей расположенные прямо под ней подключичные вену, артерию и стволы плечевого сплетения.",
+      "aliases": [
+        "борозда подключичной мышцы",
+        "питательное отверстие ключицы",
+        "sulcus musculi subclavii",
+        "sulcus m. subclavii"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "clavicula_R__sulcus_musculi_subclavii",
+        "meshNames": [
+          "clavicula_R__sulcus_musculi_subclavii"
+        ],
+        "triangles": 2373,
+        "areaCm2": 5.68,
+        "pinPosition": [
+          -0.075475,
+          1.409548,
+          0.011518
+        ],
+        "pinNormal": [
+          -0.57463,
+          -0.81364,
+          0.08824
+        ]
+      },
+      "left": {
+        "meshName": "clavicula_L__sulcus_musculi_subclavii",
+        "meshNames": [
+          "clavicula_L__sulcus_musculi_subclavii"
+        ],
+        "triangles": 2416,
+        "areaCm2": 5.69,
+        "pinPosition": [
+          0.074032,
+          1.409679,
+          0.011535
+        ],
+        "pinNormal": [
+          0.55282,
+          -0.82204,
+          0.13651
+        ]
+      }
+    },
+    {
+      "id": "tuberculum-conoideum",
+      "key": "tuberculum_conoideum",
+      "region": "lateral",
+      "isLandmark": true,
+      "ru": "Конусовидный бугорок",
+      "latin": "Tuberculum conoideum",
+      "group": "Латеральный отдел (акромиальный конец)",
+      "surfaceKind": "periosteal_rough",
+      "color": "#c46d8c",
+      "recommendedView": "inferior-landmarks",
+      "sapinNote": "Выраженный конусовидный костный выступ на нижней поверхности у заднего края на границе средней и латеральной третей; место прикрепления конусовидной части клювовидно-ключичной связки и классический ориентир задненижней стороны при определении правой/левой ключицы.",
+      "aliases": [
+        "конусовидный бугорок",
+        "бугристость клювовидно-ключичной связки",
+        "tuberculum conoideum",
+        "tuberositas ligamenti coracoclavicularis"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "clavicula_R__tuberculum_conoideum",
+        "meshNames": [
+          "clavicula_R__tuberculum_conoideum"
+        ],
+        "triangles": 1385,
+        "areaCm2": 3.99,
+        "pinPosition": [
+          -0.098068,
+          1.415837,
+          -0.02818
+        ],
+        "pinNormal": [
+          -0.36097,
+          -0.92416,
+          0.12504
+        ]
+      },
+      "left": {
+        "meshName": "clavicula_L__tuberculum_conoideum",
+        "meshNames": [
+          "clavicula_L__tuberculum_conoideum"
+        ],
+        "triangles": 1486,
+        "areaCm2": 4.06,
+        "pinPosition": [
+          0.095758,
+          1.415619,
+          -0.027326
+        ],
+        "pinNormal": [
+          0.35088,
+          -0.93134,
+          0.09744
+        ]
+      }
+    },
+    {
+      "id": "linea-trapezoidea",
+      "key": "linea_trapezoidea",
+      "region": "lateral",
+      "isLandmark": true,
+      "ru": "Трапециевидная линия",
+      "latin": "Linea trapezoidea",
+      "group": "Латеральный отдел (акромиальный конец)",
+      "surfaceKind": "periosteal_rough",
+      "color": "#9b7bd4",
+      "recommendedView": "inferior-landmarks",
+      "sapinNote": "Шероховатый косой гребень на нижней поверхности латеральной трети, идущий вперёд и латерально от конусовидного бугорка к акромиальному концу; крепит трапециевидную часть клювовидно-ключичной связки, препятствуя вертикальному вывиху в акромиально-ключичном суставе.",
+      "aliases": [
+        "трапециевидная линия",
+        "linea trapezoidea"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "clavicula_R__linea_trapezoidea",
+        "meshNames": [
+          "clavicula_R__linea_trapezoidea"
+        ],
+        "triangles": 992,
+        "areaCm2": 2.7,
+        "pinPosition": [
+          -0.117547,
+          1.419877,
+          -0.03215
+        ],
+        "pinNormal": [
+          -0.39999,
+          -0.89505,
+          -0.19722
+        ]
+      },
+      "left": {
+        "meshName": "clavicula_L__linea_trapezoidea",
+        "meshNames": [
+          "clavicula_L__linea_trapezoidea"
+        ],
+        "triangles": 1106,
+        "areaCm2": 2.68,
+        "pinPosition": [
+          0.116307,
+          1.420346,
+          -0.032368
+        ],
+        "pinNormal": [
+          0.22326,
+          -0.90144,
+          -0.3709
+        ]
+      }
+    },
+    {
+      "id": "extremitas-et-facies-acromialis",
+      "key": "extremitas_et_facies_acromialis",
+      "region": "lateral",
+      "isLandmark": true,
+      "ru": "Акромиальный конец и акромиальная суставная поверхность",
+      "latin": "Extremitas acromialis et facies articularis acromialis",
+      "group": "Латеральный отдел (акромиальный конец)",
+      "surfaceKind": "hyaline_cartilage",
+      "color": "#6ba368",
+      "recommendedView": "acromial-facet",
+      "sapinNote": "Уплощённый сверху вниз латеральный конец ключицы (спереди начинается m. deltoideus, сзади прикрепляется m. trapezius), завершающийся небольшой овальной скошенной книзу-латерально гиалиновой суставной поверхностью для плоского акромиально-ключичного сустава.",
+      "aliases": [
+        "акромиальный конец ключицы",
+        "акромиальная суставная поверхность",
+        "extremitas acromialis",
+        "facies articularis acromialis"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "clavicula_R__extremitas_et_facies_acromialis",
+        "meshNames": [
+          "clavicula_R__extremitas_et_facies_acromialis",
+          "clavicula_R__facies_articularis_acromialis_facet"
+        ],
+        "triangles": 4264,
+        "areaCm2": 14.5,
+        "pinPosition": [
+          -0.129123,
+          1.432392,
+          -0.035451
+        ],
+        "pinNormal": [
+          -0.01681,
+          0.96172,
+          -0.27352
+        ]
+      },
+      "left": {
+        "meshName": "clavicula_L__extremitas_et_facies_acromialis",
+        "meshNames": [
+          "clavicula_L__extremitas_et_facies_acromialis",
+          "clavicula_L__facies_articularis_acromialis_facet"
+        ],
+        "triangles": 4155,
+        "areaCm2": 14.43,
+        "pinPosition": [
+          0.127743,
+          1.432435,
+          -0.035136
+        ],
+        "pinNormal": [
+          0.03701,
+          0.97348,
+          -0.22575
+        ]
+      }
+    }
+  ],
+  "blindVisualQaStatus": "PASS",
+  "blindVisualQaGlbSha256": "66a4f5d87cb5210d58bb63f1fbc6db4696af8273c0ee67a584ddbb966342709b",
+  "blindVisualQaReviewerModel": "gemini-4-carbon-high",
+  "blindVisualQaReviewedAt": "2026-11-27T04:52:54Z",
+  "blindVisualQaEvidence": "Cycle #34 independent blind pixel QA (gemini-4-carbon-high): CLAVICULA_BLIND_VERDICT=BLIND_PIXEL_PASS across 9/9 fresh 960px views + contact sheet + matching-camera A/B (watertight 26k+26k bilateral genus-0, smooth hyaline sternal/acromial facets, longitudinal quintic bone PBR, clean Origo/Insertio & costoclavicular neurovascular context, 0 invalid normals).",
+  "realPickingQaStatus": "PASS",
+  "realPickingQaGlbSha256": "66a4f5d87cb5210d58bb63f1fbc6db4696af8273c0ee67a584ddbb966342709b",
+  "realPickingQaTestSpec": "tests/e2e/coupled-theory-3d.spec.ts",
+  "realPickingQaVerifiedAt": "2026-11-27T04:58:52Z"
+}

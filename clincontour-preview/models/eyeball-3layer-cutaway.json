@@ -3,8 +3,8 @@
   "version": "2.1.0",
   "qualityTier": "v2_hq_sculpt",
   "glbUrl": "/models/eyeball-3layer-cutaway.glb",
-  "glbSha256": "8a96445a0bbc3c6f2afe1761be6e53c2449635882a7c673490f33b03beb00f31",
-  "glbBytes": 5647576,
+  "glbSha256": "15addd37761f15887dcf7b84dcc5d23d538d71f0f213ce7b55d3356107e5ba2e",
+  "glbBytes": 5626732,
   "blendSource": "assets/blender/eyeball-3layer-cutaway-v2.blend",
   "license": "CC BY 4.0",
   "licenseNotice": "/models/EYEBALL-CUTAWAY-LICENSE.md",
@@ -22,13 +22,13 @@
   "structureCount": 18,
   "cutawayLidCount": 7,
   "totals": {
-    "vertices": 83874,
-    "triangles": 165805
+    "vertices": 83761,
+    "triangles": 165618
   },
   "roundtripVerification": {
     "meshes": 33,
-    "vertices": 104237,
-    "polygons": 165805,
+    "vertices": 103742,
+    "polygons": 165618,
     "materials": 26,
     "texturedMaterials": 20,
     "opaqueMaterialsChecked": 20,
@@ -133,7 +133,7 @@
         "eye__choroid__lid"
       ],
       "lidMeshName": "eye__choroid__lid",
-      "triangles": 14258,
+      "triangles": 14201,
       "pinPosition": [
         -0.026509,
         1.588763,
@@ -165,16 +165,16 @@
         "eye__corona_ciliaris"
       ],
       "lidMeshName": null,
-      "triangles": 7552,
+      "triangles": 7316,
       "pinPosition": [
-        -0.026729,
-        1.591214,
-        0.06076
+        -0.027068,
+        1.591648,
+        0.059666
       ],
       "pinNormal": [
-        -0.64237,
-        0.26155,
-        0.72038
+        -0.62176,
+        0.38084,
+        0.68438
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -198,16 +198,16 @@
         "eye__iris__lid"
       ],
       "lidMeshName": "eye__iris__lid",
-      "triangles": 7171,
+      "triangles": 7159,
       "pinPosition": [
-        -0.030085,
-        1.59441,
-        0.062119
+        -0.029747,
+        1.594873,
+        0.062096
       ],
       "pinNormal": [
-        -0.43115,
-        0.39309,
-        0.81215
+        -0.48304,
+        0.31941,
+        0.81526
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -231,7 +231,7 @@
         "eye__retina__lid"
       ],
       "lidMeshName": "eye__retina__lid",
-      "triangles": 19108,
+      "triangles": 19110,
       "pinPosition": [
         -0.025255,
         1.592681,
@@ -295,16 +295,16 @@
         "eye__zonula_ciliaris"
       ],
       "lidMeshName": null,
-      "triangles": 7200,
+      "triangles": 7080,
       "pinPosition": [
-        -0.030327,
-        1.590903,
+        -0.030328,
+        1.590911,
         0.05945
       ],
       "pinNormal": [
-        -0.31335,
-        0.03158,
-        0.94911
+        -0.31337,
+        0.03589,
+        0.94895
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -393,16 +393,16 @@
         "eye__optic_nerve"
       ],
       "lidMeshName": null,
-      "triangles": 2952,
+      "triangles": 3216,
       "pinPosition": [
-        -0.01626,
-        1.60779,
-        0.022527
+        -0.016853,
+        1.60759,
+        0.022711
       ],
       "pinNormal": [
-        -0.14397,
-        0.90268,
-        0.40551
+        -0.27714,
+        0.91537,
+        0.29205
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -659,16 +659,16 @@
       "geometryOrigin": "original_blender_53_hq_sculpt",
       "ru": "Диск зрительного нерва (сосочек)",
       "latin": "Discus nervi optici",
-      "triangles": 828,
+      "triangles": 1080,
       "pinPosition": [
-        -0.027551,
-        1.597154,
-        0.042266
+        -0.027576,
+        1.597184,
+        0.042318
       ],
       "pinNormal": [
-        -0.49142,
-        0.21128,
-        0.8449
+        -0.57687,
+        0.26836,
+        0.77149
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -679,16 +679,16 @@
       "geometryOrigin": "original_blender_53_hq_sculpt",
       "ru": "Центральная артерия сетчатки (ветви)",
       "latin": "Arteria centralis retinae",
-      "triangles": 9344,
+      "triangles": 9264,
       "pinPosition": [
-        -0.028009,
-        1.595852,
-        0.042447
+        -0.028306,
+        1.595812,
+        0.042317
       ],
       "pinNormal": [
-        -0.35567,
-        0.055,
-        0.93299
+        -0.54502,
+        0.13119,
+        0.8281
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -699,16 +699,16 @@
       "geometryOrigin": "original_blender_53_hq_sculpt",
       "ru": "Центральная вена сетчатки (ветви)",
       "latin": "Vena centralis retinae",
-      "triangles": 6448,
+      "triangles": 6400,
       "pinPosition": [
-        -0.027937,
-        1.595506,
-        0.042509
+        -0.028175,
+        1.595508,
+        0.042387
       ],
       "pinNormal": [
-        -0.35238,
-        0.08485,
-        0.932
+        -0.4204,
+        0.10911,
+        0.90076
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -719,16 +719,16 @@
       "geometryOrigin": "original_blender_53_hq_sculpt",
       "ru": "Венозный синус склеры (шлеммов канал)",
       "latin": "Sinus venosus sclerae",
-      "triangles": 2908,
+      "triangles": 2796,
       "pinPosition": [
-        -0.025865,
-        1.591896,
-        0.061737
+        -0.025898,
+        1.591626,
+        0.061828
       ],
       "pinNormal": [
-        -0.47572,
-        0.3651,
-        0.80025
+        -0.46666,
+        0.39853,
+        0.78956
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -739,16 +739,16 @@
       "geometryOrigin": "original_blender_53_hq_sculpt",
       "ru": "Лимб роговицы (роговично-склеральное соединение)",
       "latin": "Limbus corneae",
-      "triangles": 2882,
+      "triangles": 2870,
       "pinPosition": [
-        -0.026111,
-        1.591184,
-        0.062156
+        -0.025777,
+        1.591366,
+        0.062155
       ],
       "pinNormal": [
-        -0.40786,
-        0.38706,
-        0.82694
+        -0.43329,
+        0.37017,
+        0.82173
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -792,5 +792,14 @@
       ],
       "reviewStatus": "expert_medical_review_pending"
     }
-  ]
+  ],
+  "blindVisualQaStatus": "PASS",
+  "blindVisualQaGlbSha256": "15addd37761f15887dcf7b84dcc5d23d538d71f0f213ce7b55d3356107e5ba2e",
+  "blindVisualQaReviewerModel": "gemini-4-carbon-high",
+  "blindVisualQaReviewedAt": "2026-11-27T04:10:14Z",
+  "blindVisualQaEvidence": "Cycle #34 independent blind pixel QA (gemini-4-carbon-high): EYEBALL_BLIND_VERDICT=BLIND_PIXEL_PASS across 6/6 fresh 960px views + contact sheet + matching-camera A/B (V-corner dural collar claw 100% eliminated, 0 regressions).",
+  "realPickingQaStatus": "PASS",
+  "realPickingQaGlbSha256": "15addd37761f15887dcf7b84dcc5d23d538d71f0f213ce7b55d3356107e5ba2e",
+  "realPickingQaTestSpec": "tests/e2e/coupled-theory-3d.spec.ts",
+  "realPickingQaVerifiedAt": "2026-11-27T04:58:52Z"
 }

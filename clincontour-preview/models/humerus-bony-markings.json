@@ -1,9 +1,9 @@
 {
   "id": "humerus-bony-markings-v1",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "glbUrl": "/models/humerus-bony-markings.glb",
-  "glbSha256": "a7d79a2e856e8bef78a3fd05ef4e7406589f9bd8e4393a72fa107e1fbb9baca6",
-  "glbBytes": 3088308,
+  "glbSha256": "afe45dabe3570731ebbf3b127a19d69ddd9eeff95700c34f1895414e2e97073b",
+  "glbBytes": 3016448,
   "blendSource": "assets/blender/humerus-bony-markings-v1.blend",
   "license": "CC BY-SA 2.1 Japan",
   "licenseNotice": "/models/HUMERUS-BONY-MARKINGS-LICENSE.md",
@@ -31,11 +31,13 @@
       "boundaryEdges": 0,
       "looseVertices": 0,
       "zeroAreaTriangles": 0,
-      "signedVolumeCm3": 155.987,
-      "surfaceAreaCm2": 285.31,
+      "signedVolumeCm3": 155.839,
+      "surfaceAreaCm2": 285.42,
       "connectedComponents": 1,
       "subdivisionLevel": 2,
       "sculptedLandmarks": 18,
+      "minPostDecimateThicknessMm": 2.6,
+      "postDecimateReboundVerts": 28,
       "roundtripInvalidNormals": 0
     },
     "left": {
@@ -45,11 +47,13 @@
       "boundaryEdges": 0,
       "looseVertices": 0,
       "zeroAreaTriangles": 0,
-      "signedVolumeCm3": 155.979,
-      "surfaceAreaCm2": 285.09,
+      "signedVolumeCm3": 155.83,
+      "surfaceAreaCm2": 285.21,
       "connectedComponents": 1,
       "subdivisionLevel": 2,
       "sculptedLandmarks": 18,
+      "minPostDecimateThicknessMm": 2.61,
+      "postDecimateReboundVerts": 47,
       "roundtripInvalidNormals": 0
     }
   },
@@ -62,6 +66,15 @@
     "docs/hq-anatomy-2026-11-23/humerus/BLENDER_QA/humerus-natural-pbr-anterior.png"
   ],
   "qaContactSheet": "docs/hq-anatomy-2026-11-23/humerus/BLENDER_QA/humerus-qa-contact-sheet.png",
+  "blindVisualQaStatus": "PASS",
+  "blindVisualQaGlbSha256": "afe45dabe3570731ebbf3b127a19d69ddd9eeff95700c34f1895414e2e97073b",
+  "blindVisualQaReviewerModel": "gemini-4-carbon-high",
+  "blindVisualQaReviewedAt": "2026-11-27T00:37:29Z",
+  "blindVisualQaEvidence": "Cycle #32 independent cross-model blind pixel QA (gemini-4-carbon-high) verified all 6 fresh 960px Humerus HQ v1.1 Blender 5.3 renders + matching-camera A/B sheet: H1-H8 resolved (0 fossa_olecrani floor hole, Sapin medial olecranon pillar & anterior inter-fossa ridge restored, 0 4-way crosshairs, 0 proximal summit wedge, warm opalescent hyaline cartilage PBR + 3-channel roughness maps, smooth Taubin diaphysis & deltoid/radial-groove relief, 93% framing).",
+  "realPickingQaStatus": "PASS",
+  "realPickingQaGlbSha256": "afe45dabe3570731ebbf3b127a19d69ddd9eeff95700c34f1895414e2e97073b",
+  "realPickingQaTestSpec": "tests/e2e/coupled-theory-3d.spec.ts (Humerus HQ 390px & 1440px pins-OFF WebGL sulcus-intertubercularis raycast + 18 landmarks + WCAG 2.1 AA)",
+  "realPickingQaVerifiedAt": "2026-11-27T00:50:25Z",
   "zones": [
     {
       "id": "bone-corpus",
@@ -82,32 +95,32 @@
       "reviewStatus": "expert_medical_review_pending",
       "right": {
         "meshName": "humerus_R__bone_corpus",
-        "triangles": 11818,
-        "areaCm2": 136.66,
+        "triangles": 12714,
+        "areaCm2": 144.15,
         "pinPosition": [
-          -0.192575,
-          1.234693,
-          -0.063249
+          -0.192391,
+          1.229524,
+          -0.063586
         ],
         "pinNormal": [
-          0.72858,
-          -0.01739,
-          0.68474
+          0.78236,
+          -0.01304,
+          0.62269
         ]
       },
       "left": {
         "meshName": "humerus_L__bone_corpus",
-        "triangles": 12139,
-        "areaCm2": 137.09,
+        "triangles": 12914,
+        "areaCm2": 144.26,
         "pinPosition": [
-          0.192463,
-          1.234047,
-          -0.063008
+          0.193683,
+          1.230414,
+          -0.061844
         ],
         "pinNormal": [
-          -0.73573,
-          -0.02946,
-          0.67663
+          -0.71129,
+          -0.01396,
+          0.70276
         ]
       }
     },
@@ -130,8 +143,8 @@
       "reviewStatus": "expert_medical_review_pending",
       "right": {
         "meshName": "humerus_R__caput_humeri",
-        "triangles": 4906,
-        "areaCm2": 27.18,
+        "triangles": 4902,
+        "areaCm2": 27.21,
         "pinPosition": [
           -0.143212,
           1.401106,
@@ -145,8 +158,8 @@
       },
       "left": {
         "meshName": "humerus_L__caput_humeri",
-        "triangles": 4723,
-        "areaCm2": 27.23,
+        "triangles": 4714,
+        "areaCm2": 27.25,
         "pinPosition": [
           0.142938,
           1.401413,
@@ -177,23 +190,23 @@
       "reviewStatus": "expert_medical_review_pending",
       "right": {
         "meshName": "humerus_R__collum_anatomicum",
-        "triangles": 1748,
-        "areaCm2": 6.99,
+        "triangles": 1757,
+        "areaCm2": 7.04,
         "pinPosition": [
-          -0.156148,
-          1.385753,
-          -0.092722
+          -0.156157,
+          1.385974,
+          -0.092796
         ],
         "pinNormal": [
-          0.78403,
-          -0.1076,
-          -0.61132
+          0.78025,
+          -0.22319,
+          -0.58429
         ]
       },
       "left": {
         "meshName": "humerus_L__collum_anatomicum",
-        "triangles": 1778,
-        "areaCm2": 7.07,
+        "triangles": 1783,
+        "areaCm2": 7.1,
         "pinPosition": [
           0.166208,
           1.384684,
@@ -224,32 +237,32 @@
       "reviewStatus": "expert_medical_review_pending",
       "right": {
         "meshName": "humerus_R__collum_chirurgicum",
-        "triangles": 1282,
-        "areaCm2": 13.14,
+        "triangles": 1239,
+        "areaCm2": 12.2,
         "pinPosition": [
-          -0.172653,
-          1.365467,
-          -0.067819
+          -0.173512,
+          1.365207,
+          -0.067827
         ],
         "pinNormal": [
-          0.03375,
-          -0.04376,
-          0.99847
+          -0.03671,
+          -0.03642,
+          0.99866
         ]
       },
       "left": {
         "meshName": "humerus_L__collum_chirurgicum",
-        "triangles": 1318,
-        "areaCm2": 13.19,
+        "triangles": 1235,
+        "areaCm2": 12.15,
         "pinPosition": [
-          0.17285,
-          1.365659,
-          -0.067845
+          0.173049,
+          1.364879,
+          -0.067874
         ],
         "pinNormal": [
-          -0.01559,
-          -0.08065,
-          0.99662
+          -0.02478,
+          -0.00547,
+          0.99968
         ]
       }
     },
@@ -271,32 +284,32 @@
       "reviewStatus": "expert_medical_review_pending",
       "right": {
         "meshName": "humerus_R__tuberculum_majus",
-        "triangles": 3424,
-        "areaCm2": 17.82,
+        "triangles": 3483,
+        "areaCm2": 19.14,
         "pinPosition": [
-          -0.188458,
-          1.393284,
-          -0.076284
+          -0.188425,
+          1.393198,
+          -0.075402
         ],
         "pinNormal": [
-          -0.88184,
-          -0.4715,
-          0.0067
+          -0.85636,
+          -0.51597,
+          -0.02028
         ]
       },
       "left": {
         "meshName": "humerus_L__tuberculum_majus",
-        "triangles": 3205,
-        "areaCm2": 17.75,
+        "triangles": 3368,
+        "areaCm2": 19.33,
         "pinPosition": [
-          0.188857,
-          1.394311,
-          -0.076149
+          0.188512,
+          1.393204,
+          -0.075255
         ],
         "pinNormal": [
-          0.98907,
-          -0.1373,
-          0.05367
+          0.93885,
+          -0.34404,
+          0.01447
         ]
       }
     },
@@ -318,32 +331,32 @@
       "reviewStatus": "expert_medical_review_pending",
       "right": {
         "meshName": "humerus_R__tuberculum_minus",
-        "triangles": 2505,
-        "areaCm2": 6.85,
+        "triangles": 2290,
+        "areaCm2": 6.95,
         "pinPosition": [
-          -0.163742,
-          1.387284,
-          -0.099242
+          -0.163465,
+          1.387304,
+          -0.098809
         ],
         "pinNormal": [
-          0.18642,
-          0.30664,
-          -0.93339
+          0.68659,
+          0.11809,
+          -0.71739
         ]
       },
       "left": {
         "meshName": "humerus_L__tuberculum_minus",
-        "triangles": 2017,
-        "areaCm2": 6.58,
+        "triangles": 1905,
+        "areaCm2": 6.73,
         "pinPosition": [
-          0.168987,
-          1.388281,
-          -0.10063
+          0.16658,
+          1.386544,
+          -0.100459
         ],
         "pinNormal": [
-          0.66415,
-          -0.54256,
-          -0.51433
+          0.13888,
+          -0.18788,
+          -0.97232
         ]
       }
     },
@@ -366,32 +379,32 @@
       "reviewStatus": "expert_medical_review_pending",
       "right": {
         "meshName": "humerus_R__sulcus_intertubercularis",
-        "triangles": 1072,
-        "areaCm2": 6.42,
+        "triangles": 1632,
+        "areaCm2": 7.86,
         "pinPosition": [
-          -0.179811,
-          1.365934,
-          -0.087832
+          -0.178924,
+          1.371672,
+          -0.08852
         ],
         "pinNormal": [
-          0.13987,
-          -0.11558,
-          -0.9834
+          0.10891,
+          -0.22164,
+          -0.96903
         ]
       },
       "left": {
         "meshName": "humerus_L__sulcus_intertubercularis",
-        "triangles": 1165,
-        "areaCm2": 6.39,
+        "triangles": 1641,
+        "areaCm2": 7.86,
         "pinPosition": [
-          0.180048,
-          1.365283,
-          -0.087709
+          0.178829,
+          1.37198,
+          -0.088351
         ],
         "pinNormal": [
-          -0.21726,
-          -0.09193,
-          -0.97178
+          -0.02011,
+          -0.19951,
+          -0.97969
         ]
       }
     },
@@ -413,32 +426,32 @@
       "reviewStatus": "expert_medical_review_pending",
       "right": {
         "meshName": "humerus_R__crista_tuberculi_majoris",
-        "triangles": 654,
-        "areaCm2": 6.53,
+        "triangles": 568,
+        "areaCm2": 5.97,
         "pinPosition": [
-          -0.19252,
-          1.342185,
-          -0.086471
+          -0.192497,
+          1.340547,
+          -0.086838
         ],
         "pinNormal": [
-          -0.88359,
-          0.12744,
-          -0.45058
+          -0.78007,
+          0.10391,
+          -0.617
         ]
       },
       "left": {
         "meshName": "humerus_L__crista_tuberculi_majoris",
-        "triangles": 655,
-        "areaCm2": 6.1,
+        "triangles": 595,
+        "areaCm2": 5.7,
         "pinPosition": [
-          0.191746,
-          1.343171,
-          -0.087381
+          0.191581,
+          1.342143,
+          -0.087653
         ],
         "pinNormal": [
-          0.71284,
-          0.09653,
-          -0.69465
+          0.67264,
+          0.08681,
+          -0.73486
         ]
       }
     },
@@ -460,32 +473,32 @@
       "reviewStatus": "expert_medical_review_pending",
       "right": {
         "meshName": "humerus_R__crista_tuberculi_minoris",
-        "triangles": 519,
-        "areaCm2": 4.05,
+        "triangles": 466,
+        "areaCm2": 3.82,
         "pinPosition": [
-          -0.174618,
-          1.347263,
-          -0.088606
+          -0.175208,
+          1.344028,
+          -0.088514
         ],
         "pinNormal": [
-          0.4029,
-          -0.13934,
-          -0.90457
+          0.53612,
+          -0.13979,
+          -0.83249
         ]
       },
       "left": {
         "meshName": "humerus_L__crista_tuberculi_minoris",
-        "triangles": 603,
-        "areaCm2": 4.13,
+        "triangles": 546,
+        "areaCm2": 3.84,
         "pinPosition": [
-          0.17533,
-          1.346414,
-          -0.08865
+          0.175812,
+          1.344581,
+          -0.088677
         ],
         "pinNormal": [
-          -0.26498,
-          -0.0657,
-          -0.96201
+          -0.29353,
+          -0.01514,
+          -0.95583
         ]
       }
     },
@@ -507,32 +520,32 @@
       "reviewStatus": "expert_medical_review_pending",
       "right": {
         "meshName": "humerus_R__tuberositas_deltoidea",
-        "triangles": 1055,
-        "areaCm2": 7.66,
+        "triangles": 892,
+        "areaCm2": 5.72,
         "pinPosition": [
-          -0.205967,
-          1.276328,
-          -0.077677
+          -0.206126,
+          1.276345,
+          -0.077721
         ],
         "pinNormal": [
-          -0.97174,
-          0.22452,
-          -0.07289
+          -0.96774,
+          0.2484,
+          -0.04203
         ]
       },
       "left": {
         "meshName": "humerus_L__tuberositas_deltoidea",
-        "triangles": 1230,
-        "areaCm2": 7.72,
+        "triangles": 1024,
+        "areaCm2": 5.71,
         "pinPosition": [
-          0.205902,
-          1.27684,
-          -0.077582
+          0.206264,
+          1.275775,
+          -0.077239
         ],
         "pinNormal": [
-          0.97706,
-          0.19396,
-          0.08797
+          0.97225,
+          0.23394,
+          -0.00159
         ]
       }
     },
@@ -555,32 +568,32 @@
       "reviewStatus": "expert_medical_review_pending",
       "right": {
         "meshName": "humerus_R__sulcus_nervi_radialis",
-        "triangles": 656,
-        "areaCm2": 6.48,
+        "triangles": 669,
+        "areaCm2": 6.11,
         "pinPosition": [
-          -0.19733,
-          1.252057,
-          -0.061521
+          -0.197594,
+          1.251576,
+          -0.061589
         ],
         "pinNormal": [
-          0.24331,
-          0.04654,
-          0.96883
+          0.22674,
+          0.03955,
+          0.97315
         ]
       },
       "left": {
         "meshName": "humerus_L__sulcus_nervi_radialis",
-        "triangles": 720,
-        "areaCm2": 6.45,
+        "triangles": 724,
+        "areaCm2": 6.1,
         "pinPosition": [
-          0.197057,
-          1.252532,
-          -0.061764
+          0.197594,
+          1.2515,
+          -0.06172
         ],
         "pinNormal": [
-          -0.23207,
-          0.0652,
-          0.97051
+          -0.24722,
+          0.0582,
+          0.96721
         ]
       }
     },
@@ -603,32 +616,32 @@
       "reviewStatus": "expert_medical_review_pending",
       "right": {
         "meshName": "humerus_R__capitulum_humeri",
-        "triangles": 1162,
-        "areaCm2": 4.1,
+        "triangles": 1043,
+        "areaCm2": 3.64,
         "pinPosition": [
-          -0.222773,
-          1.117136,
-          -0.075019
+          -0.221995,
+          1.116553,
+          -0.07515
         ],
         "pinNormal": [
-          -0.56805,
-          -0.66391,
-          -0.48635
+          -0.57982,
+          -0.65568,
+          -0.48363
         ]
       },
       "left": {
         "meshName": "humerus_L__capitulum_humeri",
-        "triangles": 1230,
-        "areaCm2": 4.21,
+        "triangles": 1101,
+        "areaCm2": 3.64,
         "pinPosition": [
-          0.222706,
-          1.11699,
-          -0.074556
+          0.222244,
+          1.116496,
+          -0.074352
         ],
         "pinNormal": [
-          0.57098,
-          -0.67042,
-          -0.47383
+          0.6068,
+          -0.67266,
+          -0.42347
         ]
       }
     },
@@ -651,32 +664,32 @@
       "reviewStatus": "expert_medical_review_pending",
       "right": {
         "meshName": "humerus_R__trochlea_humeri",
-        "triangles": 3004,
-        "areaCm2": 10.76,
+        "triangles": 2861,
+        "areaCm2": 10.27,
         "pinPosition": [
           -0.204775,
           1.111301,
           -0.073405
         ],
         "pinNormal": [
-          -0.71753,
-          -0.69615,
-          -0.02291
+          -0.7175,
+          -0.69618,
+          -0.02309
         ]
       },
       "left": {
         "meshName": "humerus_L__trochlea_humeri",
-        "triangles": 3214,
-        "areaCm2": 10.7,
+        "triangles": 3079,
+        "areaCm2": 10.13,
         "pinPosition": [
-          0.204631,
-          1.111091,
-          -0.073627
+          0.19525,
+          1.113403,
+          -0.073172
         ],
         "pinNormal": [
-          0.63228,
-          -0.7394,
-          0.23132
+          -0.91399,
+          -0.40389,
+          0.03869
         ]
       }
     },
@@ -699,32 +712,32 @@
       "reviewStatus": "expert_medical_review_pending",
       "right": {
         "meshName": "humerus_R__epicondylus_medialis",
-        "triangles": 1495,
-        "areaCm2": 5.86,
+        "triangles": 1800,
+        "areaCm2": 6.27,
         "pinPosition": [
-          -0.181123,
-          1.132206,
-          -0.074683
+          -0.180259,
+          1.125345,
+          -0.074759
         ],
         "pinNormal": [
-          0.40141,
-          0.52084,
-          -0.75339
+          0.58226,
+          -0.42416,
+          -0.69359
         ]
       },
       "left": {
         "meshName": "humerus_L__epicondylus_medialis",
-        "triangles": 1458,
-        "areaCm2": 5.81,
+        "triangles": 1748,
+        "areaCm2": 6.3,
         "pinPosition": [
-          0.181305,
-          1.132766,
-          -0.074447
+          0.181138,
+          1.125527,
+          -0.075581
         ],
         "pinNormal": [
-          -0.43132,
-          0.58091,
-          -0.69029
+          -0.49314,
+          -0.39555,
+          -0.77482
         ]
       }
     },
@@ -736,7 +749,7 @@
       "latin": "Sulcus nervi ulnaris",
       "group": "Дистальный эпифиз (надмыщелки)",
       "surfaceKind": "cortical_bone",
-      "color": "#9b7bd4",
+      "color": "#b85cc8",
       "recommendedView": "distal_posterior",
       "sapinNote": "Выраженная вертикальная борозда на задней поверхности основания медиального надмыщелка, в которой поверхностно залегает локтевой нерв (n. ulnaris).",
       "aliases": [
@@ -746,32 +759,32 @@
       "reviewStatus": "expert_medical_review_pending",
       "right": {
         "meshName": "humerus_R__sulcus_nervi_ulnaris",
-        "triangles": 373,
-        "areaCm2": 2.34,
+        "triangles": 274,
+        "areaCm2": 1.96,
         "pinPosition": [
-          -0.189473,
-          1.129715,
-          -0.064761
+          -0.189835,
+          1.12933,
+          -0.064826
         ],
         "pinNormal": [
-          -0.04174,
-          -0.12019,
-          0.99187
+          -0.0482,
+          -0.12833,
+          0.99056
         ]
       },
       "left": {
         "meshName": "humerus_L__sulcus_nervi_ulnaris",
-        "triangles": 295,
-        "areaCm2": 2.33,
+        "triangles": 213,
+        "areaCm2": 1.91,
         "pinPosition": [
-          0.190381,
-          1.129579,
-          -0.064853
+          0.189631,
+          1.128707,
+          -0.064928
         ],
         "pinNormal": [
-          -0.02438,
-          -0.08701,
-          0.99591
+          0.01201,
+          -0.08036,
+          0.99669
         ]
       }
     },
@@ -794,32 +807,32 @@
       "reviewStatus": "expert_medical_review_pending",
       "right": {
         "meshName": "humerus_R__epicondylus_lateralis",
-        "triangles": 1910,
-        "areaCm2": 8.41,
+        "triangles": 1979,
+        "areaCm2": 8.64,
         "pinPosition": [
-          -0.239623,
-          1.131046,
-          -0.068547
+          -0.239514,
+          1.130677,
+          -0.069009
         ],
         "pinNormal": [
-          -0.93765,
-          0.05333,
-          -0.34347
+          -0.9623,
+          0.09343,
+          -0.25545
         ]
       },
       "left": {
         "meshName": "humerus_L__epicondylus_lateralis",
-        "triangles": 1931,
-        "areaCm2": 8.39,
+        "triangles": 2012,
+        "areaCm2": 8.78,
         "pinPosition": [
-          0.239716,
-          1.130882,
-          -0.068137
+          0.23969,
+          1.129933,
+          -0.068373
         ],
         "pinNormal": [
-          0.95955,
-          0.06918,
-          -0.27289
+          0.97156,
+          0.04363,
+          -0.23272
         ]
       }
     },
@@ -841,32 +854,32 @@
       "reviewStatus": "expert_medical_review_pending",
       "right": {
         "meshName": "humerus_R__fossa_coronoidea",
-        "triangles": 1257,
-        "areaCm2": 4.07,
+        "triangles": 876,
+        "areaCm2": 2.52,
         "pinPosition": [
-          -0.202438,
-          1.13183,
-          -0.074989
+          -0.202891,
+          1.132661,
+          -0.073835
         ],
         "pinNormal": [
-          -0.59064,
-          0.54503,
-          -0.59505
+          -0.72881,
+          0.38824,
+          -0.56402
         ]
       },
       "left": {
         "meshName": "humerus_L__fossa_coronoidea",
-        "triangles": 1208,
-        "areaCm2": 4.1,
+        "triangles": 886,
+        "areaCm2": 2.5,
         "pinPosition": [
-          0.202702,
-          1.131867,
-          -0.074827
+          0.202572,
+          1.132918,
+          -0.074131
         ],
         "pinNormal": [
-          0.51232,
-          0.60692,
-          -0.6076
+          0.701,
+          0.34917,
+          -0.62183
         ]
       }
     },
@@ -888,32 +901,32 @@
       "reviewStatus": "expert_medical_review_pending",
       "right": {
         "meshName": "humerus_R__fossa_radialis",
-        "triangles": 776,
-        "areaCm2": 3.16,
+        "triangles": 498,
+        "areaCm2": 1.83,
         "pinPosition": [
-          -0.220423,
-          1.132604,
-          -0.072758
+          -0.220911,
+          1.132485,
+          -0.072506
         ],
         "pinNormal": [
-          -0.49356,
-          0.49539,
-          -0.71483
+          -0.48935,
+          0.4991,
+          -0.71515
         ]
       },
       "left": {
         "meshName": "humerus_L__fossa_radialis",
-        "triangles": 669,
-        "areaCm2": 3.1,
+        "triangles": 404,
+        "areaCm2": 1.8,
         "pinPosition": [
-          0.220476,
-          1.132955,
-          -0.072577
+          0.220811,
+          1.132478,
+          -0.07272
         ],
         "pinNormal": [
-          0.46727,
-          0.49551,
-          -0.73221
+          0.41866,
+          0.5497,
+          -0.72288
         ]
       }
     },
@@ -925,7 +938,7 @@
       "latin": "Fossa olecrani",
       "group": "Дистальный эпифиз (ямки)",
       "surfaceKind": "cortical_bone",
-      "color": "#7b68be",
+      "color": "#4e66be",
       "recommendedView": "distal_posterior",
       "sapinNote": "Глубокое обширное углубление на задней поверхности дистального эпифиза над блоком; при разгибании локтевого сустава вмещает локтевой отросток (olecranon).",
       "aliases": [
@@ -936,32 +949,32 @@
       "reviewStatus": "expert_medical_review_pending",
       "right": {
         "meshName": "humerus_R__fossa_olecrani",
-        "triangles": 1384,
-        "areaCm2": 6.82,
+        "triangles": 1057,
+        "areaCm2": 4.13,
         "pinPosition": [
-          -0.210929,
-          1.135185,
-          -0.067405
+          -0.210591,
+          1.135997,
+          -0.067508
         ],
         "pinNormal": [
-          0.18185,
-          0.00745,
-          0.9833
+          0.16193,
+          0.09687,
+          0.98204
         ]
       },
       "left": {
         "meshName": "humerus_L__fossa_olecrani",
-        "triangles": 1442,
-        "areaCm2": 6.75,
+        "triangles": 1108,
+        "areaCm2": 4.11,
         "pinPosition": [
-          0.210076,
-          1.135084,
-          -0.06748
+          0.210715,
+          1.135683,
+          -0.067467
         ],
         "pinNormal": [
-          -0.07533,
-          0.08892,
-          0.99319
+          -0.17743,
+          0.09763,
+          0.97928
         ]
       }
     }

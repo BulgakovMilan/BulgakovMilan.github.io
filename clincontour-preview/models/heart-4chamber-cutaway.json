@@ -3,8 +3,8 @@
   "version": "2.1.0",
   "qualityTier": "v2_hq_sculpt",
   "glbUrl": "/models/heart-4chamber-cutaway.glb",
-  "glbSha256": "8d5d89a171865cb2a8b0e2a978b97517b08bbb57ce1023edb592965e085e964c",
-  "glbBytes": 7490772,
+  "glbSha256": "080533c0afcb7d7b816bb23e9fb88c09b6305d47e415ebca0c120ad819a9f23e",
+  "glbBytes": 7483564,
   "blendSource": "assets/blender/heart-4chamber-cutaway-v2.blend",
   "license": "CC BY 4.0",
   "licenseNotice": "/models/HEART-CUTAWAY-LICENSE.md",
@@ -39,18 +39,18 @@
   "structureCount": 33,
   "cutawayLidCount": 9,
   "totals": {
-    "vertices": 96984,
-    "triangles": 179828
+    "vertices": 95233,
+    "triangles": 179582
   },
   "bvhCavityClearanceAudit": {
     "cavity-left-ventricle": {
-      "checkedVerts": 2720,
-      "vertsAdjusted": 84,
-      "minClearanceMm": 2.14,
+      "checkedVerts": 2637,
+      "vertsAdjusted": 3,
+      "minClearanceMm": 2.157,
       "breaches": 0,
       "localFlippedFaces": 0,
       "endoExcludedFaces": 7218,
-      "signedVolumeCm3": 96.58
+      "signedVolumeCm3": 86.32
     },
     "cavity-right-ventricle": {
       "checkedVerts": 2893,
@@ -62,28 +62,28 @@
       "signedVolumeCm3": 115.67
     },
     "cavity-right-atrium": {
-      "checkedVerts": 2718,
-      "vertsAdjusted": 953,
-      "minClearanceMm": 2.14,
+      "checkedVerts": 2663,
+      "vertsAdjusted": 4,
+      "minClearanceMm": 2.142,
       "breaches": 0,
       "localFlippedFaces": 0,
       "endoExcludedFaces": 3498,
-      "signedVolumeCm3": 73.29
+      "signedVolumeCm3": 65.54
     },
     "cavity-left-atrium": {
-      "checkedVerts": 2208,
-      "vertsAdjusted": 320,
-      "minClearanceMm": 2.104,
+      "checkedVerts": 2215,
+      "vertsAdjusted": 147,
+      "minClearanceMm": 2.141,
       "breaches": 0,
       "localFlippedFaces": 0,
-      "endoExcludedFaces": 3869,
-      "signedVolumeCm3": 45.18
+      "endoExcludedFaces": 3868,
+      "signedVolumeCm3": 45.43
     }
   },
   "roundtripVerification": {
     "meshes": 44,
-    "vertices": 132870,
-    "polygons": 179828,
+    "vertices": 132727,
+    "polygons": 179582,
     "materials": 34,
     "texturedMaterials": 34,
     "opaqueMaterialsChecked": 34,
@@ -124,17 +124,17 @@
         "heart__wall_ventricle__lid"
       ],
       "lidMeshName": "heart__wall_ventricle__lid",
-      "triangles": 7333,
-      "surfaceAreaCm2": 239.93,
+      "triangles": 7177,
+      "surfaceAreaCm2": 236.42,
       "pinPosition": [
-        0.041416,
-        1.298277,
-        -0.005132
+        0.041167,
+        1.296983,
+        -0.005504
       ],
       "pinNormal": [
-        -0.3312,
-        -0.19953,
-        0.92222
+        -0.33059,
+        -0.20361,
+        0.92155
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -160,17 +160,17 @@
         "heart__wall_right_atrium__lid"
       ],
       "lidMeshName": "heart__wall_right_atrium__lid",
-      "triangles": 6299,
-      "surfaceAreaCm2": 181.47,
+      "triangles": 3782,
+      "surfaceAreaCm2": 110.94,
       "pinPosition": [
-        -0.013602,
-        1.310305,
-        -0.000909
+        -0.012053,
+        1.308034,
+        -0.00075
       ],
       "pinNormal": [
-        -0.24973,
-        -0.1066,
-        0.96243
+        -0.25544,
+        -0.10373,
+        0.96124
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -196,7 +196,7 @@
       ],
       "lidMeshName": null,
       "triangles": 8834,
-      "surfaceAreaCm2": 225.23,
+      "surfaceAreaCm2": 225.09,
       "pinPosition": [
         0.021286,
         1.317654,
@@ -231,17 +231,17 @@
         "heart__cavity_left_ventricle__lid"
       ],
       "lidMeshName": "heart__cavity_left_ventricle__lid",
-      "triangles": 2464,
-      "surfaceAreaCm2": 69.67,
+      "triangles": 2497,
+      "surfaceAreaCm2": 67.04,
       "pinPosition": [
-        0.04159,
-        1.305795,
-        -0.003963
+        0.038546,
+        1.310385,
+        -0.002291
       ],
       "pinNormal": [
-        0.79854,
-        0.17989,
-        -0.57444
+        0.59749,
+        0.79917,
+        -0.06581
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -303,16 +303,16 @@
       ],
       "lidMeshName": null,
       "triangles": 2498,
-      "surfaceAreaCm2": 82.28,
+      "surfaceAreaCm2": 82.37,
       "pinPosition": [
-        0.018493,
-        1.321449,
-        -0.025603
+        0.018785,
+        1.321539,
+        -0.025567
       ],
       "pinNormal": [
-        0.0058,
-        0.24765,
-        -0.96883
+        0.02253,
+        0.25717,
+        -0.9661
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -338,17 +338,17 @@
         "heart__cavity_right_atrium__lid"
       ],
       "lidMeshName": "heart__cavity_right_atrium__lid",
-      "triangles": 2113,
-      "surfaceAreaCm2": 77.17,
+      "triangles": 1509,
+      "surfaceAreaCm2": 48.3,
       "pinPosition": [
-        -0.033094,
-        1.307531,
-        0.015421
+        -0.032662,
+        1.307795,
+        0.007193
       ],
       "pinNormal": [
-        -0.96605,
-        0.05541,
-        0.25235
+        -0.98296,
+        -0.00461,
+        -0.18375
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -794,7 +794,7 @@
       ],
       "lidMeshName": null,
       "triangles": 2454,
-      "surfaceAreaCm2": 29.94,
+      "surfaceAreaCm2": 29.49,
       "pinPosition": [
         0.057,
         1.281529,
@@ -932,16 +932,16 @@
       ],
       "lidMeshName": null,
       "triangles": 6304,
-      "surfaceAreaCm2": 38.72,
+      "surfaceAreaCm2": 37.94,
       "pinPosition": [
-        0.021051,
-        1.274078,
-        0.012742
+        0.021743,
+        1.27476,
+        0.011824
       ],
       "pinNormal": [
-        0.66923,
-        0.35763,
-        0.65133
+        0.86266,
+        -0.12782,
+        0.48937
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -964,17 +964,17 @@
         "heart__chordae_tendineae"
       ],
       "lidMeshName": null,
-      "triangles": 3806,
-      "surfaceAreaCm2": 2.36,
+      "triangles": 3364,
+      "surfaceAreaCm2": 1.83,
       "pinPosition": [
-        0.032915,
-        1.285738,
-        0.025843
+        0.034708,
+        1.284087,
+        0.01996
       ],
       "pinNormal": [
-        -0.06066,
-        -0.10155,
-        0.99298
+        0.86556,
+        -0.12714,
+        0.48439
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -999,17 +999,17 @@
         "heart__septum_interventriculare"
       ],
       "lidMeshName": null,
-      "triangles": 416,
-      "surfaceAreaCm2": 35.97,
+      "triangles": 400,
+      "surfaceAreaCm2": 34.72,
       "pinPosition": [
-        0.017794,
-        1.29223,
-        0.02987
+        0.018306,
+        1.293812,
+        0.030995
       ],
       "pinNormal": [
-        -0.75365,
-        -0.21641,
-        0.62062
+        -0.74042,
+        -0.2079,
+        0.63918
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -1032,17 +1032,17 @@
         "heart__fossa_ovalis"
       ],
       "lidMeshName": null,
-      "triangles": 1184,
-      "surfaceAreaCm2": 5.95,
+      "triangles": 1408,
+      "surfaceAreaCm2": 6.92,
       "pinPosition": [
-        -0.002162,
-        1.310462,
-        0.00337
+        -0.002339,
+        1.309137,
+        0.004543
       ],
       "pinNormal": [
-        -0.64085,
-        -0.01505,
-        0.76752
+        -0.58684,
+        0.01694,
+        0.80952
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -1065,17 +1065,17 @@
         "heart__crista_terminalis_pectinati"
       ],
       "lidMeshName": null,
-      "triangles": 1896,
-      "surfaceAreaCm2": 8.14,
+      "triangles": 2688,
+      "surfaceAreaCm2": 11.33,
       "pinPosition": [
-        -0.032255,
-        1.310305,
-        0.017282
+        -0.023859,
+        1.304737,
+        0.001785
       ],
       "pinNormal": [
-        0.00949,
-        0.03397,
-        0.99938
+        -0.44255,
+        0.08407,
+        0.89279
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -1136,9 +1136,9 @@
         0.010952
       ],
       "pinNormal": [
-        0.41315,
-        -0.75441,
-        0.51008
+        0.41336,
+        -0.75424,
+        0.51015
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -1194,8 +1194,8 @@
         "heart__right_coronary_artery__lid"
       ],
       "lidMeshName": "heart__right_coronary_artery__lid",
-      "triangles": 4336,
-      "surfaceAreaCm2": 9.15,
+      "triangles": 4222,
+      "surfaceAreaCm2": 8.98,
       "pinPosition": [
         0.022483,
         1.257764,
@@ -1274,17 +1274,17 @@
         "heart__coronary_sinus__lid"
       ],
       "lidMeshName": "heart__coronary_sinus__lid",
-      "triangles": 5998,
-      "surfaceAreaCm2": 26.13,
+      "triangles": 5917,
+      "surfaceAreaCm2": 22.9,
       "pinPosition": [
-        0.017126,
-        1.280767,
-        -0.008124
+        0.025644,
+        1.282484,
+        -0.013524
       ],
       "pinNormal": [
-        -0.55717,
-        0.61561,
-        -0.5573
+        -0.49902,
+        0.01024,
+        -0.86653
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -1314,17 +1314,17 @@
         "heart__aorta_pulmonary_roots__lid"
       ],
       "lidMeshName": "heart__aorta_pulmonary_roots__lid",
-      "triangles": 23228,
-      "surfaceAreaCm2": 475.47,
+      "triangles": 18477,
+      "surfaceAreaCm2": 495.57,
       "pinPosition": [
-        0.018809,
-        1.357381,
-        0.00758
+        0.018951,
+        1.355546,
+        0.009631
       ],
       "pinNormal": [
-        0.89091,
-        0.37738,
-        0.2527
+        0.8846,
+        0.39406,
+        0.2494
       ],
       "reviewStatus": "expert_medical_review_pending"
     },
@@ -1357,8 +1357,8 @@
         "heart__venae_cavae_pulmonales"
       ],
       "lidMeshName": null,
-      "triangles": 6904,
-      "surfaceAreaCm2": 101.4,
+      "triangles": 10522,
+      "surfaceAreaCm2": 104.32,
       "pinPosition": [
         -0.014988,
         1.316786,
@@ -1371,5 +1371,14 @@
       ],
       "reviewStatus": "expert_medical_review_pending"
     }
-  ]
+  ],
+  "blindVisualQaStatus": "PASS",
+  "blindVisualQaGlbSha256": "080533c0afcb7d7b816bb23e9fb88c09b6305d47e415ebca0c120ad819a9f23e",
+  "blindVisualQaReviewerModel": "gemini-4-carbon-high",
+  "blindVisualQaReviewedAt": "2026-11-27T04:19:34Z",
+  "blindVisualQaEvidence": "Cycle #34 independent blind pixel QA (gemini-4-carbon-high): HEART_BLIND_VERDICT=BLIND_PIXEL_PASS across 6/6 fresh 960px views + contact sheet + matching-camera A/B (posterolateral Crista terminalis + 11 sweeping Musculi pectinati, 0 cobalt-blue FJ2655 AV-cleft peek, posterior coronary sinus 100% intact).",
+  "realPickingQaStatus": "PASS",
+  "realPickingQaGlbSha256": "080533c0afcb7d7b816bb23e9fb88c09b6305d47e415ebca0c120ad819a9f23e",
+  "realPickingQaTestSpec": "tests/e2e/coupled-theory-3d.spec.ts",
+  "realPickingQaVerifiedAt": "2026-11-27T04:58:52Z"
 }

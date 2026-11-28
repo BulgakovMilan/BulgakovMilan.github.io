@@ -1,0 +1,1496 @@
+{
+  "id": "pelvis-bony-markings-v1",
+  "version": "1.0.0",
+  "glbUrl": "/models/pelvis-bony-markings.glb",
+  "glbSha256": "c3674a1df205a22255665705b779aff69d69a9f9513b54558e33ae89f601df97",
+  "glbBytes": 4115352,
+  "blendSource": "assets/blender/pelvis-bony-markings-v1.blend",
+  "license": "CC BY 4.0",
+  "licenseNotice": "/models/PELVIS-BONY-MARKINGS-LICENSE.md",
+  "upstreamLicenseAuditNote": "Bundled public/models/skeleton.bin declares CC BY 4.0; upstream DBCLS BodyParts3D originally publishes under CC BY-SA 2.1 Japan — verify upstream relicensing chain before commercial monetization.",
+  "author": "Clean-room Blender 5.3 derivative of BodyParts3D 4.0 (FJ3152 Right / FJ3288 Left hip bone + FJ3393 Sacrum context) with strict dual-ray BVH >= 2.0 mm guarded sculpting of 22 Sapin/TA98 landmarks, 1024px periodic quintic Haversian cortical bone, glossy hyaline acetabular cartilage & fibrocartilage 3-channel PBR, and 24-ray BVH vertex AO for ClinContour (03-Anatomy).",
+  "sourceBin": "/models/skeleton.bin",
+  "sourceBinSha256": "3ce4f466afaf459f3362bb12036075d6151b769e34ad9c820c8b99ae00768c52",
+  "sourceBoneIds": {
+    "right": "FJ3152",
+    "left": "FJ3288",
+    "sacrum": "FJ3393"
+  },
+  "sourceConceptIds": {
+    "right": "FMA16586",
+    "left": "FMA16587",
+    "sacrum": "FMA16202"
+  },
+  "specimenSexDisclosure": "BodyParts3D 4.0 derives from the adult male TARO reference specimen (android inlet, ~70-75 deg subpubic angle, ~10.1 cm conjugata anatomica); Sapin obstetric pelvimetry tables present female clinical norms alongside measured male specimen dimensions.",
+  "bounds": {
+    "right": {
+      "min": [
+        -0.144613,
+        0.829599,
+        -0.099762
+      ],
+      "max": [
+        -0.002676,
+        1.036079,
+        0.040243
+      ]
+    },
+    "left": {
+      "min": [
+        0.00258,
+        0.82966,
+        -0.099442
+      ],
+      "max": [
+        0.144245,
+        1.035851,
+        0.039891
+      ]
+    }
+  },
+  "sacrumContext": {
+    "meshName": "pelvis_sacrum",
+    "sourceBoneId": "FJ3393",
+    "sourceConceptId": "FMA16202",
+    "triangles": 25588,
+    "bounds": {
+      "min": [
+        -0.059307,
+        0.861192,
+        -0.107049
+      ],
+      "max": [
+        0.057971,
+        1.005015,
+        -0.018853
+      ]
+    },
+    "promontoriumPosition": [
+      -0.000557,
+      0.974029,
+      -0.018853
+    ]
+  },
+  "obstetricDiameterGuides": [
+    {
+      "id": "distantia_spinarum",
+      "category": "external_pelvimetry",
+      "measuredCm": 26.15,
+      "start": [
+        -0.130449,
+        0.97344,
+        0.039968
+      ],
+      "end": [
+        0.131,
+        0.974062,
+        0.039625
+      ],
+      "arcedForClearance": false,
+      "boneClipCount": 0
+    },
+    {
+      "id": "distantia_cristarum",
+      "category": "external_pelvimetry",
+      "measuredCm": 28.89,
+      "start": [
+        -0.144613,
+        1.002512,
+        0.001266
+      ],
+      "end": [
+        0.144245,
+        1.001883,
+        0.001165
+      ],
+      "arcedForClearance": true,
+      "boneClipCount": 0
+    },
+    {
+      "id": "distantia_trochanterica",
+      "category": "external_pelvimetry",
+      "measuredCm": 30.02,
+      "start": [
+        -0.149964,
+        0.860601,
+        -0.023132
+      ],
+      "end": [
+        0.150237,
+        0.862114,
+        -0.023911
+      ],
+      "arcedForClearance": false,
+      "boneClipCount": 0
+    },
+    {
+      "id": "conjugata_externa",
+      "category": "external_pelvimetry",
+      "measuredCm": 16.96,
+      "start": [
+        0.0,
+        0.883846,
+        0.035006
+      ],
+      "end": [
+        -0.000446,
+        1.006842,
+        -0.081755
+      ],
+      "arcedForClearance": true,
+      "boneClipCount": 0
+    },
+    {
+      "id": "conjugata_anatomica",
+      "category": "pelvic_inlet",
+      "measuredCm": 10.5,
+      "start": [
+        -0.000557,
+        0.974029,
+        -0.018853
+      ],
+      "end": [
+        0.0,
+        0.883846,
+        0.035006
+      ],
+      "arcedForClearance": false,
+      "boneClipCount": 0
+    },
+    {
+      "id": "conjugata_vera",
+      "category": "pelvic_inlet",
+      "measuredCm": 10.04,
+      "start": [
+        -0.000557,
+        0.974029,
+        -0.018853
+      ],
+      "end": [
+        0.0,
+        0.883276,
+        0.024084
+      ],
+      "arcedForClearance": false,
+      "boneClipCount": 0
+    },
+    {
+      "id": "conjugata_diagonalis",
+      "category": "pelvic_inlet",
+      "measuredCm": 12.62,
+      "start": [
+        -0.000557,
+        0.974029,
+        -0.018853
+      ],
+      "end": [
+        0.0,
+        0.849939,
+        0.004342
+      ],
+      "arcedForClearance": false,
+      "boneClipCount": 0
+    },
+    {
+      "id": "diameter_transversa",
+      "category": "pelvic_inlet",
+      "measuredCm": 13.16,
+      "start": [
+        -0.06577,
+        0.929579,
+        -0.017063
+      ],
+      "end": [
+        0.065835,
+        0.929209,
+        -0.016952
+      ],
+      "arcedForClearance": false,
+      "boneClipCount": 0
+    },
+    {
+      "id": "diameter_obliqua",
+      "category": "pelvic_inlet",
+      "measuredCm": 12.08,
+      "start": [
+        -0.05273,
+        0.948483,
+        -0.036245
+      ],
+      "end": [
+        0.043879,
+        0.896137,
+        0.014063
+      ],
+      "arcedForClearance": false,
+      "boneClipCount": 0
+    },
+    {
+      "id": "diameter_interspinosa",
+      "category": "midpelvis_outlet",
+      "measuredCm": 8.85,
+      "start": [
+        -0.04406,
+        0.896217,
+        -0.065401
+      ],
+      "end": [
+        0.044449,
+        0.896165,
+        -0.066144
+      ],
+      "arcedForClearance": false,
+      "boneClipCount": 0
+    },
+    {
+      "id": "distantia_intertuberosa",
+      "category": "midpelvis_outlet",
+      "measuredCm": 6.5,
+      "start": [
+        -0.032501,
+        0.841737,
+        -0.040459
+      ],
+      "end": [
+        0.032467,
+        0.841468,
+        -0.040652
+      ],
+      "arcedForClearance": false,
+      "boneClipCount": 0
+    },
+    {
+      "id": "conjugata_recta",
+      "category": "midpelvis_outlet",
+      "measuredCm": 7.54,
+      "start": [
+        0.0,
+        0.849939,
+        0.004342
+      ],
+      "end": [
+        -0.000628,
+        0.835192,
+        -0.069644
+      ],
+      "arcedForClearance": false,
+      "boneClipCount": 0
+    }
+  ],
+  "qualityTier": "v1_hq_sculpt",
+  "medicalReview": "expert_medical_review_pending",
+  "annotationStatus": "provisional_polygonal_zones_not_for_automated_grading",
+  "gradingEligible": false,
+  "landmarkCount": 22,
+  "topology": {
+    "right": {
+      "vertices": 23999,
+      "triangles": 47998,
+      "nonManifoldEdges": 0,
+      "boundaryEdges": 0,
+      "looseVertices": 0,
+      "zeroAreaTriangles": 0,
+      "signedVolumeCm3": 322.354,
+      "surfaceAreaCm2": 566.84,
+      "connectedComponents": 1,
+      "genus": 1,
+      "subdivisionLevel": 2,
+      "sculptedLandmarks": 22,
+      "minCarvedWallThicknessMm": 3.65,
+      "bvhGuardClampedVerts": 1010,
+      "postDecimateReboundVerts": 0,
+      "roundtripInvalidNormals": 0,
+      "roundtripInvalidPolygonNormals": 0
+    },
+    "left": {
+      "vertices": 24000,
+      "triangles": 48000,
+      "nonManifoldEdges": 0,
+      "boundaryEdges": 0,
+      "looseVertices": 0,
+      "zeroAreaTriangles": 0,
+      "signedVolumeCm3": 317.77,
+      "surfaceAreaCm2": 564.46,
+      "connectedComponents": 1,
+      "genus": 1,
+      "subdivisionLevel": 2,
+      "sculptedLandmarks": 22,
+      "minCarvedWallThicknessMm": 3.25,
+      "bvhGuardClampedVerts": 904,
+      "postDecimateReboundVerts": 0,
+      "roundtripInvalidNormals": 0,
+      "roundtripInvalidPolygonNormals": 0
+    }
+  },
+  "qaRenders": [
+    "docs/hq-anatomy-2026-11-23/pelvis/BLENDER_QA/pelvis-v1-anterior-ring.png",
+    "docs/hq-anatomy-2026-11-23/pelvis/BLENDER_QA/pelvis-v1-lateral-acetabulum.png",
+    "docs/hq-anatomy-2026-11-23/pelvis/BLENDER_QA/pelvis-v1-medial-os-coxae.png",
+    "docs/hq-anatomy-2026-11-23/pelvis/BLENDER_QA/pelvis-v1-superior-inlet-conjugates.png",
+    "docs/hq-anatomy-2026-11-23/pelvis/BLENDER_QA/pelvis-v1-posterior-sciatic.png",
+    "docs/hq-anatomy-2026-11-23/pelvis/BLENDER_QA/pelvis-v1-natural-pbr-closeup.png",
+    "docs/hq-anatomy-2026-11-23/pelvis/BLENDER_QA/pelvis-v1-pelvic-brim-symphysis-closeup.png",
+    "docs/hq-anatomy-2026-11-23/pelvis/BLENDER_QA/pelvis-v1-xray-obstetric-diameters.png"
+  ],
+  "qaContactSheet": "docs/hq-anatomy-2026-11-23/pelvis/BLENDER_QA/pelvis-qa-contact-sheet.png",
+  "qaBeforeAfterSheet": "docs/hq-anatomy-2026-11-23/pelvis/BLENDER_QA/pelvis-v1-before-after-matching.png",
+  "blindVisualQaStatus": "PASS",
+  "blindVisualQaGlbSha256": "c3674a1df205a22255665705b779aff69d69a9f9513b54558e33ae89f601df97",
+  "blindVisualQaReviewerModel": "gemini-4-carbon-high",
+  "blindVisualQaReviewedAt": "2026-11-27T12:41:59Z",
+  "blindVisualQaEvidence": "Cycle #38 independent blind pixel QA (gemini-4-carbon-high, Round-2): PELVIS_ROUND2_BLIND_VERDICT=BLIND_PIXEL_PASS (0 BLOCKER, 0 MAJOR, 1 MINOR non-blocking) across all 11 fresh PNGs (8x 960px studio views + 3x2 contact sheet + matching-camera A/B sheets; bilateral FJ3152/FJ3288 + FJ3393 Sacrum CC BY 4.0 watertight genus-1 shells 47,998/48,000 + 25,588 sacrum tris, minCarvedWallThicknessMm=3.65/3.25 mm >= 2.0 mm, 0 non-manifold/boundary/degenerate/invalid normals; smooth anterior-inferior acetabular wall with 0 creases/dimples, true open C-shaped horseshoe Facies lunata in warm creamy alabaster hyaline PBR opening into Fossa & Incisura acetabuli, natural broad Facies glutea arches, organic ear-shaped Facies auricularis & tight Facies symphysialis, exact medial Linea arcuata obstetric pelvimetry anchors [12/12 boneClipCount=0], silky unified BLENDED X-Ray ring, centered pelvic brim close-up).",
+  "realPickingQaStatus": "PASS",
+  "realPickingQaGlbSha256": "c3674a1df205a22255665705b779aff69d69a9f9513b54558e33ae89f601df97",
+  "realPickingQaTestSpec": "tests/e2e/coupled-theory-3d.spec.ts",
+  "realPickingQaVerifiedAt": "2026-11-27T12:32:50Z",
+  "zones": [
+    {
+      "id": "bone-corpus",
+      "key": "bone_corpus",
+      "isLandmark": false,
+      "ru": "Кортикальная поверхность тазовой кости",
+      "latin": "Os coxae",
+      "bonePart": "os_coxae",
+      "group": "Основа тазовой кости",
+      "surfaceKind": "cortical_bone",
+      "color": "#d8cfbe",
+      "recommendedView": "anterior",
+      "sapinNote": "Нейтральная кортикальная поверхность тел и ветвей сросшихся подвздошной, седалищной и лобковой костей между выделенными анатомическими ориентирами.",
+      "aliases": [
+        "тазовая кость",
+        "безымянная кость",
+        "os coxae"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__bone_corpus",
+        "triangles": 9207,
+        "areaCm2": 97.38,
+        "pinPosition": [
+          -0.053591,
+          0.888996,
+          -0.021436
+        ],
+        "pinNormal": [
+          0.99455,
+          0.03216,
+          -0.09914
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__bone_corpus",
+        "triangles": 8769,
+        "areaCm2": 94.12,
+        "pinPosition": [
+          0.053214,
+          0.890271,
+          -0.019013
+        ],
+        "pinNormal": [
+          -0.99495,
+          0.01616,
+          -0.09911
+        ]
+      }
+    },
+    {
+      "id": "crista-iliaca",
+      "key": "crista_iliaca",
+      "isLandmark": true,
+      "ru": "Подвздошный гребень",
+      "latin": "Crista iliaca",
+      "bonePart": "os_ilium",
+      "group": "Подвздошная кость (Os ilium)",
+      "surfaceKind": "periosteal_rough",
+      "color": "#e29b38",
+      "recommendedView": "anterior",
+      "sapinNote": "Толстый S-образно изогнутый верхний край крыла подвздошной кости (уровень позвонка L4) с наружной губой, промежуточной линией, внутренней губой и подвздошным бугорком.",
+      "aliases": [
+        "подвздошный гребень",
+        "гребень подвздошной кости",
+        "crista iliaca",
+        "labium externum",
+        "labium internum",
+        "linea intermedia",
+        "tuberculum iliacum"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__crista_iliaca",
+        "triangles": 4223,
+        "areaCm2": 37.72,
+        "pinPosition": [
+          -0.106661,
+          1.032051,
+          -0.030736
+        ],
+        "pinNormal": [
+          0.51305,
+          0.5416,
+          0.66592
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__crista_iliaca",
+        "triangles": 4714,
+        "areaCm2": 39.19,
+        "pinPosition": [
+          0.102896,
+          1.030428,
+          -0.033431
+        ],
+        "pinNormal": [
+          -0.5833,
+          0.31608,
+          0.74823
+        ]
+      }
+    },
+    {
+      "id": "spina-iliaca-anterior-superior",
+      "key": "spina_iliaca_anterior_superior",
+      "isLandmark": true,
+      "ru": "Верхняя передняя подвздошная ость (SIAS)",
+      "latin": "Spina iliaca anterior superior",
+      "bonePart": "os_ilium",
+      "group": "Подвздошная кость (Os ilium)",
+      "surfaceKind": "periosteal_rough",
+      "color": "#d95f43",
+      "recommendedView": "anterior",
+      "sapinNote": "Выраженный подкожно пальпируемый передневерхний выступ подвздошного гребня; место прикрепления паховой связки и портняжной мышцы; ориентир distantia spinarum.",
+      "aliases": [
+        "верхняя передняя подвздошная ость",
+        "передневерхняя подвздошная ость",
+        "sias",
+        "asis",
+        "spina iliaca anterior superior"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__spina_iliaca_anterior_superior",
+        "triangles": 1273,
+        "areaCm2": 9.02,
+        "pinPosition": [
+          -0.134259,
+          0.97286,
+          0.036985
+        ],
+        "pinNormal": [
+          -0.88429,
+          -0.11179,
+          0.45337
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__spina_iliaca_anterior_superior",
+        "triangles": 1221,
+        "areaCm2": 8.97,
+        "pinPosition": [
+          0.134757,
+          0.973779,
+          0.036047
+        ],
+        "pinNormal": [
+          0.90411,
+          -0.08172,
+          0.41942
+        ]
+      }
+    },
+    {
+      "id": "spina-iliaca-anterior-inferior",
+      "key": "spina_iliaca_anterior_inferior",
+      "isLandmark": true,
+      "ru": "Нижняя передняя подвздошная ость (SIAI)",
+      "latin": "Spina iliaca anterior inferior",
+      "bonePart": "os_ilium",
+      "group": "Подвздошная кость (Os ilium)",
+      "surfaceKind": "periosteal_rough",
+      "color": "#d97b3e",
+      "recommendedView": "anterior",
+      "sapinNote": "Округлый выступ непосредственно над верхним краем вертлужной впадины; место начала прямой мышцы бедра (m. rectus femoris) и подвздошно-бедренной связки.",
+      "aliases": [
+        "нижняя передняя подвздошная ость",
+        "передненижняя подвздошная ость",
+        "siai",
+        "aiis",
+        "spina iliaca anterior inferior"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__spina_iliaca_anterior_inferior",
+        "triangles": 735,
+        "areaCm2": 6.67,
+        "pinPosition": [
+          -0.107036,
+          0.933886,
+          0.014428
+        ],
+        "pinNormal": [
+          -0.05313,
+          -0.00277,
+          0.99858
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__spina_iliaca_anterior_inferior",
+        "triangles": 695,
+        "areaCm2": 6.52,
+        "pinPosition": [
+          0.106552,
+          0.934508,
+          0.014744
+        ],
+        "pinNormal": [
+          -0.09833,
+          0.08945,
+          0.99113
+        ]
+      }
+    },
+    {
+      "id": "spina-iliaca-posterior-superior",
+      "key": "spina_iliaca_posterior_superior",
+      "isLandmark": true,
+      "ru": "Верхняя задняя подвздошная ость (SIPS)",
+      "latin": "Spina iliaca posterior superior",
+      "bonePart": "os_ilium",
+      "group": "Подвздошная кость (Os ilium)",
+      "surfaceKind": "periosteal_rough",
+      "color": "#c98b3e",
+      "recommendedView": "posterior",
+      "sapinNote": "Задний выступ окончания подвздошного гребня на уровне S2; ориентир крестцово-подвздошного сустава и поясничной ямочки.",
+      "aliases": [
+        "верхняя задняя подвздошная ость",
+        "задневерхняя подвздошная ость",
+        "sips",
+        "psis",
+        "spina iliaca posterior superior"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__spina_iliaca_posterior_superior",
+        "triangles": 1037,
+        "areaCm2": 8.75,
+        "pinPosition": [
+          -0.046344,
+          0.989359,
+          -0.099138
+        ],
+        "pinNormal": [
+          0.02835,
+          0.35285,
+          -0.93525
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__spina_iliaca_posterior_superior",
+        "triangles": 869,
+        "areaCm2": 8.5,
+        "pinPosition": [
+          0.047218,
+          0.989249,
+          -0.098922
+        ],
+        "pinNormal": [
+          0.19328,
+          0.25661,
+          -0.94699
+        ]
+      }
+    },
+    {
+      "id": "spina-iliaca-posterior-inferior",
+      "key": "spina_iliaca_posterior_inferior",
+      "isLandmark": true,
+      "ru": "Нижняя задняя подвздошная ость (SIPI)",
+      "latin": "Spina iliaca posterior inferior",
+      "bonePart": "os_ilium",
+      "group": "Подвздошная кость (Os ilium)",
+      "surfaceKind": "periosteal_rough",
+      "color": "#b8764c",
+      "recommendedView": "posterior",
+      "sapinNote": "Задненижний выступ крыла подвздошной кости, ограничивающий сверху и сзади большую седалищную вырезку.",
+      "aliases": [
+        "нижняя задняя подвздошная ость",
+        "задненижняя подвздошная ость",
+        "sipi",
+        "piis",
+        "spina iliaca posterior inferior"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__spina_iliaca_posterior_inferior",
+        "triangles": 469,
+        "areaCm2": 3.2,
+        "pinPosition": [
+          -0.049288,
+          0.959305,
+          -0.083602
+        ],
+        "pinNormal": [
+          -0.02815,
+          -0.57393,
+          -0.81842
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__spina_iliaca_posterior_inferior",
+        "triangles": 670,
+        "areaCm2": 6.14,
+        "pinPosition": [
+          0.051461,
+          0.953849,
+          -0.080848
+        ],
+        "pinNormal": [
+          0.19302,
+          -0.50764,
+          -0.83967
+        ]
+      }
+    },
+    {
+      "id": "fossa-iliaca",
+      "key": "fossa_iliaca",
+      "isLandmark": true,
+      "ru": "Подвздошная ямка",
+      "latin": "Fossa iliaca",
+      "bonePart": "os_ilium",
+      "group": "Подвздошная кость (Os ilium)",
+      "surfaceKind": "cortical_bone",
+      "color": "#5fa2c2",
+      "recommendedView": "medial_internal",
+      "sapinNote": "Гладкая вогнутая внутренняя поверхность крыла подвздошной кости; место начала подвздошной мышцы (m. iliacus) и боковая стенка большого таза (pelvis major).",
+      "aliases": [
+        "подвздошная ямка",
+        "крыло подвздошной кости",
+        "fossa iliaca"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__fossa_iliaca",
+        "triangles": 4449,
+        "areaCm2": 92.21,
+        "pinPosition": [
+          -0.099406,
+          0.976502,
+          -0.025925
+        ],
+        "pinNormal": [
+          0.58314,
+          0.37309,
+          0.72163
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__fossa_iliaca",
+        "triangles": 4730,
+        "areaCm2": 91.29,
+        "pinPosition": [
+          0.100487,
+          0.977398,
+          -0.025287
+        ],
+        "pinNormal": [
+          -0.63646,
+          0.35188,
+          0.68637
+        ]
+      }
+    },
+    {
+      "id": "facies-glutea",
+      "key": "facies_glutea",
+      "isLandmark": true,
+      "ru": "Ягодичная поверхность и ягодичные линии",
+      "latin": "Facies glutea",
+      "bonePart": "os_ilium",
+      "group": "Подвздошная кость (Os ilium)",
+      "surfaceKind": "cortical_bone",
+      "color": "#77ab8a",
+      "recommendedView": "lateral_acetabulum",
+      "sapinNote": "Наружная волнистая поверхность крыла подвздошной кости с тремя дугообразными ягодичными линиями (posterior, anterior, inferior), разделяющими поля начала ягодичных мышц.",
+      "aliases": [
+        "ягодичная поверхность",
+        "ягодичные линии",
+        "facies glutea",
+        "linea glutea anterior",
+        "linea glutea posterior",
+        "linea glutea inferior"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__facies_glutea",
+        "triangles": 6901,
+        "areaCm2": 125.76,
+        "pinPosition": [
+          -0.099804,
+          0.976632,
+          -0.031703
+        ],
+        "pinNormal": [
+          -0.57523,
+          -0.23774,
+          -0.78268
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__facies_glutea",
+        "triangles": 6834,
+        "areaCm2": 125.24,
+        "pinPosition": [
+          0.100026,
+          0.976285,
+          -0.031679
+        ],
+        "pinNormal": [
+          0.58825,
+          -0.17187,
+          -0.7902
+        ]
+      }
+    },
+    {
+      "id": "linea-arcuata",
+      "key": "linea_arcuata",
+      "isLandmark": true,
+      "ru": "Дугообразная линия",
+      "latin": "Linea arcuata",
+      "bonePart": "os_ilium",
+      "group": "Подвздошная кость (Os ilium)",
+      "surfaceKind": "cortical_bone",
+      "color": "#3f9cb8",
+      "recommendedView": "medial_internal",
+      "sapinNote": "Гладкий косой костный валик внутренней поверхности подвздошной кости, образующий боковой сегмент пограничной линии (linea terminalis) между большим и малым тазом.",
+      "aliases": [
+        "дугообразная линия",
+        "пограничная линия",
+        "linea arcuata",
+        "linea terminalis"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__linea_arcuata",
+        "triangles": 775,
+        "areaCm2": 10.28,
+        "pinPosition": [
+          -0.063053,
+          0.92675,
+          -0.020396
+        ],
+        "pinNormal": [
+          0.90635,
+          0.42245,
+          0.00789
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__linea_arcuata",
+        "triangles": 756,
+        "areaCm2": 10.45,
+        "pinPosition": [
+          0.063165,
+          0.926721,
+          -0.020762
+        ],
+        "pinNormal": [
+          -0.86583,
+          0.47502,
+          0.15714
+        ]
+      }
+    },
+    {
+      "id": "facies-auricularis",
+      "key": "facies_auricularis",
+      "isLandmark": true,
+      "ru": "Ушковидная поверхность",
+      "latin": "Facies auricularis",
+      "bonePart": "os_ilium",
+      "group": "Подвздошная кость (Os ilium)",
+      "surfaceKind": "fibrocartilage",
+      "color": "#4a89c7",
+      "recommendedView": "medial_internal",
+      "sapinNote": "Ушковидная (L-образная) суставная поверхность на медиальной стороне подвздошной кости для малоподвижного крестцово-подвздошного сустава (articulatio sacroiliaca).",
+      "aliases": [
+        "ушковидная поверхность",
+        "крестцово-подвздошная поверхность",
+        "facies auricularis"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__facies_auricularis",
+        "triangles": 1237,
+        "areaCm2": 11.03,
+        "pinPosition": [
+          -0.045715,
+          0.959692,
+          -0.052682
+        ],
+        "pinNormal": [
+          0.76716,
+          0.32958,
+          0.55031
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__facies_auricularis",
+        "triangles": 1103,
+        "areaCm2": 9.93,
+        "pinPosition": [
+          0.048696,
+          0.960485,
+          -0.054808
+        ],
+        "pinNormal": [
+          -0.83971,
+          0.20012,
+          0.50482
+        ]
+      }
+    },
+    {
+      "id": "tuberositas-iliaca",
+      "key": "tuberositas_iliaca",
+      "isLandmark": true,
+      "ru": "Подвздошная бугристость",
+      "latin": "Tuberositas iliaca",
+      "bonePart": "os_ilium",
+      "group": "Подвздошная кость (Os ilium)",
+      "surfaceKind": "periosteal_rough",
+      "color": "#c79a4b",
+      "recommendedView": "medial_internal",
+      "sapinNote": "Глубоко шероховатое поле кзади и кверху от ушковидной поверхности; место прикрепления межкостных и задних крестцово-подвздошных связок.",
+      "aliases": [
+        "подвздошная бугристость",
+        "tuberositas iliaca"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__tuberositas_iliaca",
+        "triangles": 1662,
+        "areaCm2": 16.44,
+        "pinPosition": [
+          -0.046736,
+          0.989256,
+          -0.071274
+        ],
+        "pinNormal": [
+          0.77478,
+          0.3412,
+          0.53225
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__tuberositas_iliaca",
+        "triangles": 1660,
+        "areaCm2": 15.08,
+        "pinPosition": [
+          0.045212,
+          0.987207,
+          -0.072076
+        ],
+        "pinNormal": [
+          -0.74541,
+          0.35556,
+          0.56386
+        ]
+      }
+    },
+    {
+      "id": "facies-lunata-acetabuli",
+      "key": "facies_lunata_acetabuli",
+      "isLandmark": true,
+      "ru": "Полулунная поверхность вертлужной впадины",
+      "latin": "Facies lunata acetabuli",
+      "bonePart": "acetabulum_triradiate",
+      "group": "Вертлужная впадина (слияние 3 костей)",
+      "surfaceKind": "hyaline_cartilage",
+      "color": "#2fa5c9",
+      "recommendedView": "lateral_acetabulum",
+      "sapinNote": "Подковообразная гладкая суставная поверхность вертлужной впадины (зона синостоза трёх тазовых костей), покрытая блестящим гиалиновым хрящом для сочленения с головкой бедренной кости.",
+      "aliases": [
+        "полулунная поверхность",
+        "полулунная поверхность вертлужной впадины",
+        "вертлужная впадина",
+        "facies lunata",
+        "facies lunata acetabuli",
+        "acetabulum",
+        "limbus acetabuli"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__facies_lunata_acetabuli",
+        "triangles": 1608,
+        "areaCm2": 20.0,
+        "pinPosition": [
+          -0.081861,
+          0.913803,
+          -0.020156
+        ],
+        "pinNormal": [
+          -0.28196,
+          -0.95936,
+          -0.01174
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__facies_lunata_acetabuli",
+        "triangles": 1529,
+        "areaCm2": 19.56,
+        "pinPosition": [
+          0.076513,
+          0.91097,
+          -0.014738
+        ],
+        "pinNormal": [
+          0.3867,
+          -0.90079,
+          -0.19757
+        ]
+      }
+    },
+    {
+      "id": "fossa-acetabuli",
+      "key": "fossa_acetabuli",
+      "isLandmark": true,
+      "ru": "Ямка вертлужной впадины",
+      "latin": "Fossa acetabuli",
+      "bonePart": "acetabulum_triradiate",
+      "group": "Вертлужная впадина (слияние 3 костей)",
+      "surfaceKind": "cortical_bone",
+      "color": "#5278b8",
+      "recommendedView": "lateral_acetabulum",
+      "sapinNote": "Углублённое нехрящевое шероховатое центральное дно вертлужной впадины, заполненное жировой подушкой и вмещающее связку головки бедренной кости.",
+      "aliases": [
+        "ямка вертлужной впадины",
+        "дно вертлужной впадины",
+        "fossa acetabuli"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__fossa_acetabuli",
+        "triangles": 785,
+        "areaCm2": 6.91,
+        "pinPosition": [
+          -0.07035,
+          0.906169,
+          -0.026964
+        ],
+        "pinNormal": [
+          -0.44413,
+          -0.76179,
+          0.47161
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__fossa_acetabuli",
+        "triangles": 808,
+        "areaCm2": 6.94,
+        "pinPosition": [
+          0.071084,
+          0.906013,
+          -0.026991
+        ],
+        "pinNormal": [
+          0.48557,
+          -0.74104,
+          0.46378
+        ]
+      }
+    },
+    {
+      "id": "incisura-acetabuli",
+      "key": "incisura_acetabuli",
+      "isLandmark": true,
+      "ru": "Вырезка вертлужной впадины",
+      "latin": "Incisura acetabuli",
+      "bonePart": "acetabulum_triradiate",
+      "group": "Вертлужная впадина (слияние 3 костей)",
+      "surfaceKind": "cortical_bone",
+      "color": "#7a6cc2",
+      "recommendedView": "lateral_acetabulum",
+      "sapinNote": "Нижний дефект края вертлужной впадины между рогами полулунной поверхности, замыкаемый поперечной связкой вертлужной впадины (lig. transversum acetabuli).",
+      "aliases": [
+        "вырезка вертлужной впадины",
+        "incisura acetabuli"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__incisura_acetabuli",
+        "triangles": 847,
+        "areaCm2": 6.22,
+        "pinPosition": [
+          -0.063264,
+          0.884345,
+          -0.02863
+        ],
+        "pinNormal": [
+          -0.52855,
+          0.34566,
+          0.77534
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__incisura_acetabuli",
+        "triangles": 786,
+        "areaCm2": 5.96,
+        "pinPosition": [
+          0.064363,
+          0.884686,
+          -0.029532
+        ],
+        "pinNormal": [
+          0.5984,
+          0.34131,
+          0.72486
+        ]
+      }
+    },
+    {
+      "id": "incisura-ischiadica-major",
+      "key": "incisura_ischiadica_major",
+      "isLandmark": true,
+      "ru": "Большая седалищная вырезка",
+      "latin": "Incisura ischiadica major",
+      "bonePart": "os_ischii",
+      "group": "Седалищная кость (Os ischii)",
+      "surfaceKind": "cortical_bone",
+      "color": "#cf5d7d",
+      "recommendedView": "posterior",
+      "sapinNote": "Глубокая широкая задняя вырезка между SIPI и седалищной остью; крестцово-остистой связкой замыкается в большое седалищное отверстие (m. piriformis, седалищный нерв, ягодичные и половые сосуды).",
+      "aliases": [
+        "большая седалищная вырезка",
+        "большое седалищное отверстие",
+        "incisura ischiadica major",
+        "foramen ischiadicum majus"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__incisura_ischiadica_major",
+        "triangles": 1717,
+        "areaCm2": 13.87,
+        "pinPosition": [
+          -0.064404,
+          0.927472,
+          -0.050434
+        ],
+        "pinNormal": [
+          0.10133,
+          0.462,
+          -0.88107
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__incisura_ischiadica_major",
+        "triangles": 1749,
+        "areaCm2": 13.66,
+        "pinPosition": [
+          0.063242,
+          0.926966,
+          -0.050411
+        ],
+        "pinNormal": [
+          -0.24346,
+          0.4792,
+          -0.84326
+        ]
+      }
+    },
+    {
+      "id": "spina-ischiadica",
+      "key": "spina_ischiadica",
+      "isLandmark": true,
+      "ru": "Седалищная ость",
+      "latin": "Spina ischiadica",
+      "bonePart": "os_ischii",
+      "group": "Седалищная кость (Os ischii)",
+      "surfaceKind": "periosteal_rough",
+      "color": "#e06d53",
+      "recommendedView": "posterior",
+      "sapinNote": "Острый треугольный заднемедиальный выступ между большой и малой седалищными вырезками; место крепления lig. sacrospinale и акушерский ориентир плоскости «0» стояния головки плода.",
+      "aliases": [
+        "седалищная ость",
+        "spina ischiadica",
+        "межостный размер"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__spina_ischiadica",
+        "triangles": 636,
+        "areaCm2": 3.7,
+        "pinPosition": [
+          -0.045817,
+          0.894947,
+          -0.064643
+        ],
+        "pinNormal": [
+          0.38452,
+          0.10576,
+          -0.91704
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__spina_ischiadica",
+        "triangles": 675,
+        "areaCm2": 3.73,
+        "pinPosition": [
+          0.04536,
+          0.895872,
+          -0.063516
+        ],
+        "pinNormal": [
+          -0.79128,
+          0.33063,
+          -0.51435
+        ]
+      }
+    },
+    {
+      "id": "incisura-ischiadica-minor",
+      "key": "incisura_ischiadica_minor",
+      "isLandmark": true,
+      "ru": "Малая седалищная вырезка",
+      "latin": "Incisura ischiadica minor",
+      "bonePart": "os_ischii",
+      "group": "Седалищная кость (Os ischii)",
+      "surfaceKind": "cortical_bone",
+      "color": "#b46eb8",
+      "recommendedView": "posterior",
+      "sapinNote": "Гладкая вырезка ниже седалищной ости над седалищным бугром; образует малое седалищное отверстие для сухожилия внутренней запирательной мышцы и полового сосудисто-нервного пучка.",
+      "aliases": [
+        "малая седалищная вырезка",
+        "малое седалищное отверстие",
+        "incisura ischiadica minor",
+        "foramen ischiadicum minus"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__incisura_ischiadica_minor",
+        "triangles": 702,
+        "areaCm2": 5.52,
+        "pinPosition": [
+          -0.062063,
+          0.883463,
+          -0.062102
+        ],
+        "pinNormal": [
+          -0.01521,
+          0.31479,
+          -0.94904
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__incisura_ischiadica_minor",
+        "triangles": 695,
+        "areaCm2": 5.69,
+        "pinPosition": [
+          0.062101,
+          0.883478,
+          -0.061972
+        ],
+        "pinNormal": [
+          -0.03469,
+          0.33657,
+          -0.94102
+        ]
+      }
+    },
+    {
+      "id": "tuber-ischiadicum",
+      "key": "tuber_ischiadicum",
+      "isLandmark": true,
+      "ru": "Седалищный бугор",
+      "latin": "Tuber ischiadicum",
+      "bonePart": "os_ischii",
+      "group": "Седалищная кость (Os ischii)",
+      "surfaceKind": "periosteal_rough",
+      "color": "#d48a3b",
+      "recommendedView": "posterior",
+      "sapinNote": "Массивное шероховатое нижнезаднее утолщение седалищной кости — опора при сидении, начало задней группы мышц бедра и крестцово-бугорной связки; ориентир distantia intertuberosa.",
+      "aliases": [
+        "седалищный бугор",
+        "tuber ischiadicum"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__tuber_ischiadicum",
+        "triangles": 4365,
+        "areaCm2": 46.9,
+        "pinPosition": [
+          -0.062044,
+          0.845523,
+          -0.044541
+        ],
+        "pinNormal": [
+          -0.31017,
+          -0.49119,
+          0.81396
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__tuber_ischiadicum",
+        "triangles": 4352,
+        "areaCm2": 47.42,
+        "pinPosition": [
+          0.060881,
+          0.845797,
+          -0.044025
+        ],
+        "pinNormal": [
+          0.26336,
+          -0.49364,
+          0.82883
+        ]
+      }
+    },
+    {
+      "id": "foramen-obturatum",
+      "key": "foramen_obturatum",
+      "isLandmark": true,
+      "ru": "Запирательное отверстие",
+      "latin": "Foramen obturatum",
+      "bonePart": "obturator_ischiopubic",
+      "group": "Лобковая кость и запирательное кольцо",
+      "surfaceKind": "cortical_bone",
+      "color": "#4da89b",
+      "recommendedView": "anterior",
+      "sapinNote": "Крупное овально-треугольное отверстие, ограниченное ветвями лобковой и седалищной костей и закрытое в прижизненном состоянии запирательной мембраной.",
+      "aliases": [
+        "запирательное отверстие",
+        "foramen obturatum"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__foramen_obturatum",
+        "triangles": 1641,
+        "areaCm2": 14.11,
+        "pinPosition": [
+          -0.026383,
+          0.859704,
+          -0.004023
+        ],
+        "pinNormal": [
+          -0.76011,
+          0.4951,
+          -0.42085
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__foramen_obturatum",
+        "triangles": 1645,
+        "areaCm2": 14.26,
+        "pinPosition": [
+          0.027023,
+          0.859711,
+          -0.004093
+        ],
+        "pinNormal": [
+          0.81442,
+          0.40439,
+          -0.41617
+        ]
+      }
+    },
+    {
+      "id": "sulcus-obturatorius",
+      "key": "sulcus_obturatorius",
+      "isLandmark": true,
+      "ru": "Запирательная борозда",
+      "latin": "Sulcus obturatorius",
+      "bonePart": "os_pubis",
+      "group": "Лобковая кость и запирательное кольцо",
+      "surfaceKind": "cortical_bone",
+      "color": "#3f94bf",
+      "recommendedView": "medial_internal",
+      "sapinNote": "Косая борозда на нижней поверхности верхней ветви лобковой кости, формирующая запирательный канал для a., v. et n. obturatorius.",
+      "aliases": [
+        "запирательная борозда",
+        "запирательный канал",
+        "sulcus obturatorius",
+        "canalis obturatorius"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__sulcus_obturatorius",
+        "triangles": 1402,
+        "areaCm2": 11.79,
+        "pinPosition": [
+          -0.05121,
+          0.884486,
+          0.0004
+        ],
+        "pinNormal": [
+          0.79385,
+          -0.55436,
+          -0.24998
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__sulcus_obturatorius",
+        "triangles": 1567,
+        "areaCm2": 12.29,
+        "pinPosition": [
+          0.051963,
+          0.884302,
+          -0.000331
+        ],
+        "pinNormal": [
+          -0.59738,
+          -0.4946,
+          -0.63127
+        ]
+      }
+    },
+    {
+      "id": "pecten-ossis-pubis",
+      "key": "pecten_ossis_pubis",
+      "isLandmark": true,
+      "ru": "Гребень лобковой кости",
+      "latin": "Pecten ossis pubis",
+      "bonePart": "os_pubis",
+      "group": "Лобковая кость и запирательное кольцо",
+      "surfaceKind": "periosteal_rough",
+      "color": "#8cb559",
+      "recommendedView": "superior_inlet",
+      "sapinNote": "Острый косой гребень вдоль верхней ветви лобковой кости от подвздошно-лобкового возвышения к лобковому бугорку; передний сегмент linea terminalis и начало m. pectineus.",
+      "aliases": [
+        "гребень лобковой кости",
+        "лобковый гребень",
+        "pecten ossis pubis",
+        "eminentia iliopubica"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__pecten_ossis_pubis",
+        "triangles": 1127,
+        "areaCm2": 11.57,
+        "pinPosition": [
+          -0.042621,
+          0.895399,
+          0.013413
+        ],
+        "pinNormal": [
+          0.61704,
+          0.76629,
+          0.17908
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__pecten_ossis_pubis",
+        "triangles": 951,
+        "areaCm2": 11.74,
+        "pinPosition": [
+          0.042619,
+          0.895658,
+          0.012243
+        ],
+        "pinNormal": [
+          -0.67118,
+          0.73658,
+          0.08344
+        ]
+      }
+    },
+    {
+      "id": "tuberculum-pubicum",
+      "key": "tuberculum_pubicum",
+      "isLandmark": true,
+      "ru": "Лобковый бугорок",
+      "latin": "Tuberculum pubicum",
+      "bonePart": "os_pubis",
+      "group": "Лобковая кость и запирательное кольцо",
+      "surfaceKind": "periosteal_rough",
+      "color": "#d4b243",
+      "recommendedView": "anterior",
+      "sapinNote": "Пальпируемый переднемедиальный костный бугорок у медиального конца гребня лобковой кости; медиальная точка прикрепления паховой связки.",
+      "aliases": [
+        "лобковый бугорок",
+        "tuberculum pubicum",
+        "crista pubica"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__tuberculum_pubicum",
+        "triangles": 436,
+        "areaCm2": 2.57,
+        "pinPosition": [
+          -0.019049,
+          0.882783,
+          0.035808
+        ],
+        "pinNormal": [
+          -0.31696,
+          0.83321,
+          0.4531
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__tuberculum_pubicum",
+        "triangles": 434,
+        "areaCm2": 2.6,
+        "pinPosition": [
+          0.019164,
+          0.882124,
+          0.036833
+        ],
+        "pinNormal": [
+          0.36814,
+          0.7318,
+          0.57354
+        ]
+      }
+    },
+    {
+      "id": "facies-symphysialis",
+      "key": "facies_symphysialis",
+      "isLandmark": true,
+      "ru": "Симфизиальная поверхность",
+      "latin": "Facies symphysialis",
+      "bonePart": "os_pubis",
+      "group": "Лобковая кость и запирательное кольцо",
+      "surfaceKind": "fibrocartilage",
+      "color": "#679ed6",
+      "recommendedView": "medial_internal",
+      "sapinNote": "Овальная ребристая медиальная поверхность тела лобковой кости, образующая с противоположной костью волокнисто-хрящевой лобковый симфиз (symphysis pubica).",
+      "aliases": [
+        "симфизиальная поверхность",
+        "лобковый симфиз",
+        "facies symphysialis",
+        "symphysis pubica"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "pelvis_R__facies_symphysialis",
+        "triangles": 764,
+        "areaCm2": 5.17,
+        "pinPosition": [
+          -0.004085,
+          0.869797,
+          0.019356
+        ],
+        "pinNormal": [
+          0.91202,
+          -0.33681,
+          0.23403
+        ]
+      },
+      "left": {
+        "meshName": "pelvis_L__facies_symphysialis",
+        "triangles": 788,
+        "areaCm2": 5.12,
+        "pinPosition": [
+          0.004609,
+          0.869426,
+          0.019969
+        ],
+        "pinNormal": [
+          -0.90878,
+          -0.32443,
+          0.26241
+        ]
+      }
+    }
+  ]
+}
