@@ -4,7 +4,7 @@
 5:"/clincontour-preview/_next/static/chunks/16ooz5qv01w9k.js"
 6:I[39756,["$3","$4","$5"],"default"]
 7:I[37457,["$3","$4","$5"],"default"]
-10:"/clincontour-preview/_next/static/chunks/2nf_typ1-r0gk.js"
+10:"/clincontour-preview/_next/static/chunks/0_9t4tuim0n-x.js"
 11:"/clincontour-preview/_next/static/chunks/3grnhb7ul-j4q.js"
 12:"/clincontour-preview/_next/static/chunks/3tbv2n3vi2i-l.js"
 13:"/clincontour-preview/_next/static/chunks/3tw74ujcm08zt.js"
@@ -36,13 +36,13 @@ f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$"
 d:[["children",{"s":{"n":"id","t":"d","k":"sphenoid-bone","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
 a:[["children",{"s":"topic","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
 1:[["children",{"s":"studio","h":64,"d":{"r":["$","$2","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/clincontour-preview/_next/static/chunks/2ieip0hw8w0lm.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/clincontour-preview/_next/static/chunks/2ms5j8_3_sa43.css","precedence":"next"}]],["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"}]]
-0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L37",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L39",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$3a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ФФМ / Практика — учебный тренажёр"}],["$","meta","1",{"name":"description","content":"Независимая образовательная платформа: теория, анатомический атлас и тренировки."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@3b","v":null,"s":"$9"}},"a":"$@3c","u":"$@3d","b":"eI43coLr_9xDgCFsek-LX"}
+0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L37",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L39",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$3a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ФФМ / Практика — учебный тренажёр"}],["$","meta","1",{"name":"description","content":"Независимая образовательная платформа: теория, анатомический атлас и тренировки."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@3b","v":null,"s":"$9"}},"a":"$@3c","u":"$@3d","b":"ZA9wdls-sIHasBcD4btuA"}
 3e:I[22016,["$3","$4","$5","$10","$11","$12","$13","$14","$15","$16","$17","$18","$19","$1a","$1b","$1c","$1d","$1e","$1f"],""]
 3f:I[97367,["$3","$4","$5"],"OutletBoundary"]
 :HL["/clincontour-preview/_next/static/chunks/0lol70_av0cg8.css","style"]
 22:[["$","$L3e",null,{"href":"/studio","children":"← Программа"}],null,["$","$L3e",null,{"href":"/studio/learn/sphenoid-bone","title":"Открыть HQ-занятие по Сапину: Клиновидная кость: четыре части, турецкое седло и шесть отверстий основания черепа","children":"Теория ↔ 3D (HQ)"}],["$","$L3e",null,{"href":"/studio/atlas","children":"Весь атлас"}],["$","$L3e",null,{"href":"/studio/joints","children":"Суставы и связки"}],["$","$L3e",null,{"href":"/studio/topic/occipital-bone","children":["← Назад: ","Затылочная кость"]}],["$","$L3e",null,{"href":"/studio/topic/ethmoid-bone","children":["Далее: ","Решётчатая кость"," →"]}],["$","$L3e",null,{"href":"/studio/about","children":"Источники и помощь"}]]
 23:["$","link","0",{"rel":"stylesheet","href":"/clincontour-preview/_next/static/chunks/0lol70_av0cg8.css","precedence":"next"}]
-24:["$","script","script-0",{"src":"/clincontour-preview/_next/static/chunks/2nf_typ1-r0gk.js","async":true}]
+24:["$","script","script-0",{"src":"/clincontour-preview/_next/static/chunks/0_9t4tuim0n-x.js","async":true}]
 25:["$","script","script-1",{"src":"/clincontour-preview/_next/static/chunks/3grnhb7ul-j4q.js","async":true}]
 26:["$","script","script-2",{"src":"/clincontour-preview/_next/static/chunks/3tbv2n3vi2i-l.js","async":true}]
 27:["$","script","script-3",{"src":"/clincontour-preview/_next/static/chunks/3tw74ujcm08zt.js","async":true}]
