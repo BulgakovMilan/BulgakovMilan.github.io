@@ -9,7 +9,7 @@ f:"static/chunks/6827-0f108162aa9b72cf.js"
 12:"static/chunks/3776-2b390478e21188fe.js"
 13:"static/chunks/829-a4eeed61b40a7cfe.js"
 14:"static/chunks/6567-dbdc438cefc2952e.js"
-15:"static/chunks/app/topic/%5Bid%5D/%5Bmode%5D/page-e0343e4ef98a3cf4.js"
+15:"static/chunks/app/topic/%5Bid%5D/%5Bmode%5D/page-b113b9e870eca847.js"
 16:I[36567,["998","$d","5318","$e","6827","$f","4380","$10","3065","$11","3776","$12","829","$13","6567","$14","812","$15"],"Quiz"]
 1a:"ViewportBoundary"
 1b:I[65894,[],"$1a"]
@@ -43,7 +43,7 @@ f:"static/chunks/6827-0f108162aa9b72cf.js"
 a:[["children",{"s":{"n":"mode","t":"d","k":"quiz","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
 8:[["children",{"s":{"n":"id","t":"d","k":"muscle-triceps-brachii","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"topic","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"КлинКонтур — учебная платформа для студентов МГУ"}],["$","meta","1",{"name":"description","content":"Независимая студенческая учебная платформа: медицинская латынь (Lingua Medica), анатомия 3D (в разработке) и закрытый справочник."}],["$","link","2",{"rel":"icon","href":"/clincontour/icon.svg?93b03bd292f1f8b2","type":"image/svg+xml","sizes":"any"}],["$","$L1f","3",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"u":"$@21","b":"u72FZbBeqh1YdczxUO8LR"}
+0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"КлинКонтур — учебная платформа для студентов МГУ"}],["$","meta","1",{"name":"description","content":"Независимая студенческая учебная платформа: медицинская латынь (Lingua Medica), анатомия 3D (в разработке) и закрытый справочник."}],["$","link","2",{"rel":"icon","href":"/clincontour/icon.svg?93b03bd292f1f8b2","type":"image/svg+xml","sizes":"any"}],["$","$L1f","3",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"u":"$@21","b":"LI0KCttGgQDUfjhOIjh-R"}
 22:I[65894,[],"OutletBoundary"]
 18:["$","$L22",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
 21:true

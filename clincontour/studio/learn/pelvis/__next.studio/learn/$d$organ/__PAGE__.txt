@@ -16,9 +16,9 @@ f:"static/chunks/7c73f30d-c8987e42fa398327.js"
 19:"static/chunks/5920-e3a87c2192766cbb.js"
 1a:"static/chunks/5019-af051a03bd9ea27b.js"
 1b:"static/chunks/2494-2181762b9e12b486.js"
-1c:"static/chunks/2221-2f0684bc4643a573.js"
+1c:"static/chunks/2221-d3b0ab76a0fca5f6.js"
 1d:"static/chunks/5399-ba1908cfc205e22a.js"
-1e:"static/chunks/app/studio/learn/%5Borgan%5D/page-9ca8a20e7479a4a2.js"
+1e:"static/chunks/app/studio/learn/%5Borgan%5D/page-d6ff48ab763ac420.js"
 1f:"StaticAwareHqCoupledSession"
 20:I[29644,["4010","$d","3207","$e","9026","$f","998","$10","5318","$11","1927","$12","5994","$13","2667","$14","4380","$15","3065","$16","9424","$17","7463","$18","5920","$19","5019","$1a","2494","$1b","2221","$1c","5399","$1d","2790","$1e"],"$1f"]
 2a:"ViewportBoundary"
@@ -36,22 +36,22 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 a:[["children",{"s":{"n":"organ","t":"d","k":"pelvis","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$9","s":"$6"},"c":"$Qc"}]]
 7:[["children",{"s":"learn","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
 1:[["children",{"s":"studio","h":64,"d":{"r":["$","$2","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/clincontour/_next/static/css/647919e3bc713890.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/clincontour/_next/static/css/d78dd8fb7caf350c.css","precedence":"next"}]],["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"}]]
-0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L2b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Тазовая кость и таз в целом: три сросшиеся кости, вертлужная впадина, вырезки и акушерские размеры — Теория и 3D (HQ) · КлинКонтур"}],["$","meta","1",{"name":"description","content":"Парная тазовая кость образована синостозом подвздошной, седалищной и лобковой костей в области вертлужной впадины (15–17 лет). Урок разбирает 22 обязательных ориентира по Сапину и TA98, седалищные и запирательное отверстия, границу большого и малого таза (linea terminalis) и классические наружные и внутренние акушерские размеры таза."}],["$","link","2",{"rel":"icon","href":"/clincontour/icon.svg?93b03bd292f1f8b2","type":"image/svg+xml","sizes":"any"}],["$","$L2f","3",{}]]}]}],null]}],null]}],"p":"$@30","v":null,"s":"$6"}},"u":"$@31","b":"u72FZbBeqh1YdczxUO8LR"}
+0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L2b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Тазовая кость и таз в целом: три сросшиеся кости, вертлужная впадина, вырезки и акушерские размеры — Теория и 3D (HQ) · КлинКонтур"}],["$","meta","1",{"name":"description","content":"Парная тазовая кость образована синостозом подвздошной, седалищной и лобковой костей в области вертлужной впадины (15–17 лет). Урок разбирает 22 обязательных ориентира по Сапину и TA98, седалищные и запирательное отверстия, границу большого и малого таза (linea terminalis) и классические наружные и внутренние акушерские размеры таза."}],["$","link","2",{"rel":"icon","href":"/clincontour/icon.svg?93b03bd292f1f8b2","type":"image/svg+xml","sizes":"any"}],["$","$L2f","3",{}]]}]}],null]}],null]}],"p":"$@30","v":null,"s":"$6"}},"u":"$@31","b":"LI0KCttGgQDUfjhOIjh-R"}
 32:I[65894,[],"OutletBoundary"]
 :HL["/clincontour/_next/static/css/1818b75117705cac.css","style"]
 :HL["/clincontour/_next/static/css/049282dd167fbe0c.css","style"]
-:HL["/clincontour/_next/static/css/84fe157f232b4630.css","style"]
+:HL["/clincontour/_next/static/css/4ff25f2d4d7ac474.css","style"]
 :HL["/clincontour/_next/static/css/df95e95d4e0e9e1f.css","style"]
 :HL["/clincontour/_next/static/css/8fbc2e941f235c5b.css","style"]
-:HL["/clincontour/_next/static/css/c32dd34c8e88acc2.css","style"]
-:HL["/clincontour/_next/static/css/63d834aeb861e0fc.css","style"]
+:HL["/clincontour/_next/static/css/68950d8b67e79fa3.css","style"]
+:HL["/clincontour/_next/static/css/f036e9a4374a8a33.css","style"]
 21:["$","link","0",{"rel":"stylesheet","href":"/clincontour/_next/static/css/1818b75117705cac.css","precedence":"next"}]
 22:["$","link","1",{"rel":"stylesheet","href":"/clincontour/_next/static/css/049282dd167fbe0c.css","precedence":"next"}]
-23:["$","link","2",{"rel":"stylesheet","href":"/clincontour/_next/static/css/84fe157f232b4630.css","precedence":"next"}]
+23:["$","link","2",{"rel":"stylesheet","href":"/clincontour/_next/static/css/4ff25f2d4d7ac474.css","precedence":"next"}]
 24:["$","link","3",{"rel":"stylesheet","href":"/clincontour/_next/static/css/df95e95d4e0e9e1f.css","precedence":"next"}]
 25:["$","link","4",{"rel":"stylesheet","href":"/clincontour/_next/static/css/8fbc2e941f235c5b.css","precedence":"next"}]
-26:["$","link","5",{"rel":"stylesheet","href":"/clincontour/_next/static/css/c32dd34c8e88acc2.css","precedence":"next"}]
-27:["$","link","6",{"rel":"stylesheet","href":"/clincontour/_next/static/css/63d834aeb861e0fc.css","precedence":"next"}]
+26:["$","link","5",{"rel":"stylesheet","href":"/clincontour/_next/static/css/68950d8b67e79fa3.css","precedence":"next"}]
+27:["$","link","6",{"rel":"stylesheet","href":"/clincontour/_next/static/css/f036e9a4374a8a33.css","precedence":"next"}]
 28:["$","$L32",null,{"children":["$","$2e",null,{"name":"Next.MetadataOutlet","children":"$@33"}]}]
 31:true
 6:300
