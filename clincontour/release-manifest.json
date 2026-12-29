@@ -1,15 +1,15 @@
 {
     "product":  "ClinContour Unified MSU Learning Platform",
     "directive":  "DOT-CLINCONTOUR-OWNER-ATLAS-UX-20261229-194401",
-    "publishedAtMsk":  "2026-12-29T20:31:30+03:00",
+    "publishedAtMsk":  "2026-12-29T23:19:52+03:00",
     "sourceRepo":  "03-Anatomy-Unified-Platform (feat/msu-unified-platform-20261229)",
-    "sourceSha":  "1e2128aed164f44810ea12fa58f141f0f9533ae4",
-    "previousSourceSha":  "d0217d40a398a1c63c94ff99573f8c2649897d29",
-    "previousLivePagesSha":  "355193d7692d350a14c00cc18cbd5f54f5b532c4",
-    "preUnifiedRollbackSha":  "540822e9",
+    "sourceSha":  "05dbc82dd5e99ea60de19dc1fc415d1ca2faa241",
+    "previousSourceSha":  "1e2128aed164f44810ea12fa58f141f0f9533ae4",
+    "previousLivePagesSha":  "b073e280f4dfbf7571d38ba922cf0bdeea4f2bbb",
+    "preUnifiedRollbackSha":  "540822e942fb4e84a2bb236bc172ad6ef2d50b1c",
     "basePath":  "/clincontour",
     "standaloneLinguaMedicaUrl":  "https://bulgakovmilan.github.io/lingua-medica/",
     "standaloneLinguaMedicaModified":  false,
     "handbookFailClosed":  true,
-    "visualAuditGate":  "PASS (failures=0, manual read_file high-res verified across 320/360/393/768/820/1024/1440px, light+dark, WebGL heart+digestive+joints)"
+    "visualAuditGate":  "PASS (05dbc82; failures=0, consoleErrors=0, failedRequests=0, 15/15 systems ready, manual high-res visual audit across 320/393/667x375/820x1180/1024x768/1180x820/1440x900 light+dark, joints+skeleton+heart/brain/kidney/eyeball HUD insets)"
 }
