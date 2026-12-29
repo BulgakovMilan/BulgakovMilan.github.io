@@ -3,16 +3,16 @@
 3:"$Sreact.fragment"
 5:"static/chunks/998-88b5f2bb99f626cf.js"
 6:"static/chunks/5318-96ef48bd882a9852.js"
-7:"static/chunks/5994-bd606fd176f9e64b.js"
-8:"static/chunks/app/layout-608e26e8912b8ec4.js"
+7:"static/chunks/4340-6dbf4ac3c0f39825.js"
+8:"static/chunks/app/layout-340e45e8eb46c59c.js"
 9:"ProgressProvider"
-a:I[89179,["998","$5","5318","$6","5994","$7","7177","$8"],"$9"]
-b:I[35292,["998","$5","5318","$6","5994","$7","7177","$8"],"Header"]
+a:I[89179,["998","$5","5318","$6","4340","$7","7177","$8"],"$9"]
+b:I[35292,["998","$5","5318","$6","4340","$7","7177","$8"],"Header"]
 18:I[72085,[],"default",1]
-:HL["/clincontour/_next/static/css/cf08bc53b73eac2e.css","style"]
+:HL["/clincontour/_next/static/css/6d7c73d92a41c001.css","style"]
 :HL["/clincontour/_next/static/css/c1f48def76c93f95.css","style"]
 :HL["/clincontour/_next/static/css/f5859df621b9fb5e.css","style"]
-:HL["/clincontour/_next/static/css/5297dae36e5a8ac1.css","style"]
+:HL["/clincontour/_next/static/css/2a42dfa642f15a43.css","style"]
 :HL["/clincontour/_next/static/css/647919e3bc713890.css","style"]
 :HL["/clincontour/_next/static/css/d78dd8fb7caf350c.css","style"]
 :HL["/clincontour/_next/static/css/1818b75117705cac.css","style"]
@@ -21,9 +21,9 @@ b:I[35292,["998","$5","5318","$6","5994","$7","7177","$8"],"Header"]
 13:[["children",{"s":{"n":"id","t":"d","k":"scapula","s":[]},"h":512,"d":{"r":"$L14","p":false,"v":"$12"},"c":"$Q15"}]]
 10:[["children",{"s":"topic","h":512,"d":{"r":"$L11","p":false,"v":"$12"},"c":"$Q13"}]]
 e:[["children",{"s":"studio","h":512,"d":{"r":"$Lf","p":false,"v":null},"c":"$Q10"}]]
-0:{"P":null,"c":["","studio","topic","scapula",""],"q":"","i":false,"t":{"t":{"s":"","h":532,"d":{"r":["$","$L2",null,{"loading":[["$","div","l",{"className":"container","role":"status","children":[["$","div",null,{"className":"skeleton"}],["$","p",null,{"children":"Загружаем материалы…"}]]}],[],null],"children":["$","$3","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/clincontour/_next/static/css/cf08bc53b73eac2e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/clincontour/_next/static/css/c1f48def76c93f95.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/clincontour/_next/static/css/f5859df621b9fb5e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/clincontour/_next/static/css/5297dae36e5a8ac1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-theme":"light","suppressHydrationWarning":true,"data-static-preview":"true","data-source-sha":"d0217d41b347b9ae3a1c74ed8295c553290ebeff","children":[["$","head",null,{"children":[["$","meta",null,{"name":"theme-color","content":"#7F1D2C"}],["$","meta",null,{"name":"robots","content":"noindex,nofollow"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$4"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem('ffm-theme');if(t!=='dark'&&t!=='light'){var lr=localStorage.getItem('latin_aphorisms_v2');if(lr){var ls=JSON.parse(lr);if(ls&&(ls.theme==='dark'||ls.theme==='light'))t=ls.theme;}}document.documentElement.dataset.theme=t==='dark'?'dark':'light';}catch(e){document.documentElement.dataset.theme='light';}"}}]]}],["$","body",null,{"children":["$","$La",null,{"children":[["$","$Lb",null,{"hqAvailabilityMap":{"femur":"live_3d","temporal-bone":"live_3d","sphenoid-bone":"live_3d","pelvis":"live_3d","cervical-spine":"live_3d","radius-ulna":"live_3d","stomach":"queued_blender_build","cranium-basis":"queued_blender_build","tibia-fibula-pes":"queued_blender_build","thoracic-lumbar-sacrum":"queued_blender_build","respiratory":"queued_blender_build","clavicula":"live_3d","manus-ossa":"live_3d","viscerocranium":"queued_blender_build","costae-sternum":"queued_blender_build","knee-joint":"queued_blender_build","shoulder-myology":"queued_blender_build","vessels-aorta-portal":"queued_blender_build","cranial-peripheral-nerves":"queued_blender_build","endocrine-lymphatic":"queued_blender_build","reproductive-pelvis":"queued_blender_build","spinal-cord":"live_3d","liver-biliary":"queued_blender_build","ear-vestibulocochlear":"queued_blender_build"}}],"$Lc","$Ld"]}]}]]}]]}]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":"$L17","p":false,"v":null}},"m":"$undefined","G":["$18",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"LI0KCttGgQDUfjhOIjh-R"}
+0:{"P":null,"c":["","studio","topic","scapula",""],"q":"","i":false,"t":{"t":{"s":"","h":532,"d":{"r":["$","$L2",null,{"loading":[["$","div","l",{"className":"container","role":"status","children":[["$","div",null,{"className":"skeleton"}],["$","p",null,{"children":"Загружаем материалы…"}]]}],[],null],"children":["$","$3","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/clincontour/_next/static/css/6d7c73d92a41c001.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/clincontour/_next/static/css/c1f48def76c93f95.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/clincontour/_next/static/css/f5859df621b9fb5e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/clincontour/_next/static/css/2a42dfa642f15a43.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-theme":"light","suppressHydrationWarning":true,"data-static-preview":"true","data-source-sha":"1e2128aed164f44810ea12fa58f141f0f9533ae4","children":[["$","head",null,{"children":[["$","meta",null,{"name":"theme-color","content":"#7F1D2C"}],["$","meta",null,{"name":"robots","content":"noindex,nofollow"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$4"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem('ffm-theme');if(t!=='dark'&&t!=='light'){var lr=localStorage.getItem('latin_aphorisms_v2');if(lr){var ls=JSON.parse(lr);if(ls&&(ls.theme==='dark'||ls.theme==='light'))t=ls.theme;}}document.documentElement.dataset.theme=t==='dark'?'dark':'light';}catch(e){document.documentElement.dataset.theme='light';}"}}]]}],["$","body",null,{"children":["$","$La",null,{"children":[["$","$Lb",null,{"hqAvailabilityMap":{"femur":"live_3d","temporal-bone":"live_3d","sphenoid-bone":"live_3d","pelvis":"live_3d","cervical-spine":"live_3d","radius-ulna":"live_3d","stomach":"queued_blender_build","cranium-basis":"queued_blender_build","tibia-fibula-pes":"queued_blender_build","thoracic-lumbar-sacrum":"queued_blender_build","respiratory":"queued_blender_build","clavicula":"live_3d","manus-ossa":"live_3d","viscerocranium":"queued_blender_build","costae-sternum":"queued_blender_build","knee-joint":"queued_blender_build","shoulder-myology":"queued_blender_build","vessels-aorta-portal":"queued_blender_build","cranial-peripheral-nerves":"queued_blender_build","endocrine-lymphatic":"queued_blender_build","reproductive-pelvis":"queued_blender_build","spinal-cord":"live_3d","liver-biliary":"queued_blender_build","ear-vestibulocochlear":"queued_blender_build"}}],"$Lc","$Ld"]}]}]]}]]}]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":"$L17","p":false,"v":null}},"m":"$undefined","G":["$18",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"LBs63RSlf8wvCGNJX36Gr"}
 19:I[48815,[],""]
-1a:"static/chunks/app/error-f19acadb9f30e5a8.js"
+1a:"static/chunks/app/error-2e51f89cf5f52857.js"
 1b:I[32099,["8039","$1a"],"default"]
 1c:I[85139,[],""]
 1d:"static/chunks/17ef38eb-adb9540587da2952.js"
@@ -32,12 +32,12 @@ e:[["children",{"s":"studio","h":512,"d":{"r":"$Lf","p":false,"v":null},"c":"$Q1
 20:"static/chunks/9424-f6cdd03450b0106f.js"
 21:"static/chunks/7463-806a4da48d7447d3.js"
 22:"static/chunks/5019-af051a03bd9ea27b.js"
-23:"static/chunks/3776-2b390478e21188fe.js"
-24:"static/chunks/3709-5cb94686584147c4.js"
-25:"static/chunks/565-fc0167d1e581ac2a.js"
-26:"static/chunks/app/studio/topic/%5Bid%5D/page-2ba936243a6f4dd2.js"
-27:I[70998,["4010","$1d","998","$5","5318","$6","4380","$1e","3065","$1f","9424","$20","7463","$21","5019","$22","3776","$23","3709","$24","565","$25","7805","$26"],""]
-28:I[35292,["998","$5","5318","$6","5994","$7","7177","$8"],"Footer"]
+23:"static/chunks/6909-4cd7732c75db96fd.js"
+24:"static/chunks/111-288d4d203cfe1340.js"
+25:"static/chunks/6870-f3461fd9fcdb44e7.js"
+26:"static/chunks/app/studio/topic/%5Bid%5D/page-dc1bea5ac9c3e58d.js"
+27:I[70998,["4010","$1d","998","$5","5318","$6","4380","$1e","3065","$1f","9424","$20","7463","$21","5019","$22","6909","$23","111","$24","6870","$25","7805","$26"],""]
+28:I[35292,["998","$5","5318","$6","4340","$7","7177","$8"],"Footer"]
 2a:I[65894,[],"OutletBoundary"]
 2b:"$Sreact.suspense"
 2d:"ViewportBoundary"
@@ -52,7 +52,7 @@ f:["$","$3","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/clinc
 16:["$","$3","c",{"children":["$L29",[["$","link","0",{"rel":"stylesheet","href":"/clincontour/_next/static/css/1818b75117705cac.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L2a",null,{"children":["$","$2b",null,{"name":"Next.MetadataOutlet","children":"$@2c"}]}]]}]
 17:["$","$3","h",{"children":[null,["$","$L2e",null,{"children":"$L2f"}],["$","$L31",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2b",null,{"name":"Next.Metadata","children":"$L32"}]}],null]}],null]}]
 33:"StaticAwareStudioTopicWorkspace"
-34:I[77811,["4010","$1d","998","$5","5318","$6","4380","$1e","3065","$1f","9424","$20","7463","$21","5019","$22","3776","$23","3709","$24","565","$25","7805","$26"],"$33"]
+34:I[77811,["4010","$1d","998","$5","5318","$6","4380","$1e","3065","$1f","9424","$20","7463","$21","5019","$22","6909","$23","111","$24","6870","$25","7805","$26"],"$33"]
 12:C
 35:Ta24,Лопатка, scapula, — парная плоская кость треугольной формы, которая вместе с ключицей образует пояс верхней конечности. Она расположена на заднебоковой поверхности грудной клетки примерно на уровне второго–седьмого рёбер.
 

@@ -3,16 +3,16 @@
 3:"$Sreact.fragment"
 5:"static/chunks/998-88b5f2bb99f626cf.js"
 6:"static/chunks/5318-96ef48bd882a9852.js"
-7:"static/chunks/5994-bd606fd176f9e64b.js"
-8:"static/chunks/app/layout-608e26e8912b8ec4.js"
+7:"static/chunks/4340-6dbf4ac3c0f39825.js"
+8:"static/chunks/app/layout-340e45e8eb46c59c.js"
 9:"ProgressProvider"
-a:I[89179,["998","$5","5318","$6","5994","$7","7177","$8"],"$9"]
-b:I[35292,["998","$5","5318","$6","5994","$7","7177","$8"],"Header"]
+a:I[89179,["998","$5","5318","$6","4340","$7","7177","$8"],"$9"]
+b:I[35292,["998","$5","5318","$6","4340","$7","7177","$8"],"Header"]
 18:I[72085,[],"default",1]
-:HL["/clincontour/_next/static/css/cf08bc53b73eac2e.css","style"]
+:HL["/clincontour/_next/static/css/6d7c73d92a41c001.css","style"]
 :HL["/clincontour/_next/static/css/c1f48def76c93f95.css","style"]
 :HL["/clincontour/_next/static/css/f5859df621b9fb5e.css","style"]
-:HL["/clincontour/_next/static/css/5297dae36e5a8ac1.css","style"]
+:HL["/clincontour/_next/static/css/2a42dfa642f15a43.css","style"]
 :HL["/clincontour/_next/static/css/647919e3bc713890.css","style"]
 :HL["/clincontour/_next/static/css/d78dd8fb7caf350c.css","style"]
 :HL["/clincontour/_next/static/css/1818b75117705cac.css","style"]
@@ -27,48 +27,49 @@ b:I[35292,["998","$5","5318","$6","5994","$7","7177","$8"],"Header"]
 13:[["children",{"s":{"n":"organ","t":"d","k":"reproductive-pelvis","s":[]},"h":512,"d":{"r":"$L14","p":false,"v":"$12"},"c":"$Q15"}]]
 10:[["children",{"s":"learn","h":512,"d":{"r":"$L11","p":false,"v":"$12"},"c":"$Q13"}]]
 e:[["children",{"s":"studio","h":512,"d":{"r":"$Lf","p":false,"v":null},"c":"$Q10"}]]
-0:{"P":null,"c":["","studio","learn","reproductive-pelvis",""],"q":"","i":false,"t":{"t":{"s":"","h":532,"d":{"r":["$","$L2",null,{"loading":[["$","div","l",{"className":"container","role":"status","children":[["$","div",null,{"className":"skeleton"}],["$","p",null,{"children":"Загружаем материалы…"}]]}],[],null],"children":["$","$3","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/clincontour/_next/static/css/cf08bc53b73eac2e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/clincontour/_next/static/css/c1f48def76c93f95.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/clincontour/_next/static/css/f5859df621b9fb5e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/clincontour/_next/static/css/5297dae36e5a8ac1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-theme":"light","suppressHydrationWarning":true,"data-static-preview":"true","data-source-sha":"d0217d41b347b9ae3a1c74ed8295c553290ebeff","children":[["$","head",null,{"children":[["$","meta",null,{"name":"theme-color","content":"#7F1D2C"}],["$","meta",null,{"name":"robots","content":"noindex,nofollow"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$4"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem('ffm-theme');if(t!=='dark'&&t!=='light'){var lr=localStorage.getItem('latin_aphorisms_v2');if(lr){var ls=JSON.parse(lr);if(ls&&(ls.theme==='dark'||ls.theme==='light'))t=ls.theme;}}document.documentElement.dataset.theme=t==='dark'?'dark':'light';}catch(e){document.documentElement.dataset.theme='light';}"}}]]}],["$","body",null,{"children":["$","$La",null,{"children":[["$","$Lb",null,{"hqAvailabilityMap":{"femur":"live_3d","temporal-bone":"live_3d","sphenoid-bone":"live_3d","pelvis":"live_3d","cervical-spine":"live_3d","radius-ulna":"live_3d","stomach":"queued_blender_build","cranium-basis":"queued_blender_build","tibia-fibula-pes":"queued_blender_build","thoracic-lumbar-sacrum":"queued_blender_build","respiratory":"queued_blender_build","clavicula":"live_3d","manus-ossa":"live_3d","viscerocranium":"queued_blender_build","costae-sternum":"queued_blender_build","knee-joint":"queued_blender_build","shoulder-myology":"queued_blender_build","vessels-aorta-portal":"queued_blender_build","cranial-peripheral-nerves":"queued_blender_build","endocrine-lymphatic":"queued_blender_build","reproductive-pelvis":"queued_blender_build","spinal-cord":"live_3d","liver-biliary":"queued_blender_build","ear-vestibulocochlear":"queued_blender_build"}}],"$Lc","$Ld"]}]}]]}]]}]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":"$L17","p":false,"v":null}},"m":"$undefined","G":["$18",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"LI0KCttGgQDUfjhOIjh-R"}
+0:{"P":null,"c":["","studio","learn","reproductive-pelvis",""],"q":"","i":false,"t":{"t":{"s":"","h":532,"d":{"r":["$","$L2",null,{"loading":[["$","div","l",{"className":"container","role":"status","children":[["$","div",null,{"className":"skeleton"}],["$","p",null,{"children":"Загружаем материалы…"}]]}],[],null],"children":["$","$3","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/clincontour/_next/static/css/6d7c73d92a41c001.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/clincontour/_next/static/css/c1f48def76c93f95.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/clincontour/_next/static/css/f5859df621b9fb5e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/clincontour/_next/static/css/2a42dfa642f15a43.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-theme":"light","suppressHydrationWarning":true,"data-static-preview":"true","data-source-sha":"1e2128aed164f44810ea12fa58f141f0f9533ae4","children":[["$","head",null,{"children":[["$","meta",null,{"name":"theme-color","content":"#7F1D2C"}],["$","meta",null,{"name":"robots","content":"noindex,nofollow"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$4"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem('ffm-theme');if(t!=='dark'&&t!=='light'){var lr=localStorage.getItem('latin_aphorisms_v2');if(lr){var ls=JSON.parse(lr);if(ls&&(ls.theme==='dark'||ls.theme==='light'))t=ls.theme;}}document.documentElement.dataset.theme=t==='dark'?'dark':'light';}catch(e){document.documentElement.dataset.theme='light';}"}}]]}],["$","body",null,{"children":["$","$La",null,{"children":[["$","$Lb",null,{"hqAvailabilityMap":{"femur":"live_3d","temporal-bone":"live_3d","sphenoid-bone":"live_3d","pelvis":"live_3d","cervical-spine":"live_3d","radius-ulna":"live_3d","stomach":"queued_blender_build","cranium-basis":"queued_blender_build","tibia-fibula-pes":"queued_blender_build","thoracic-lumbar-sacrum":"queued_blender_build","respiratory":"queued_blender_build","clavicula":"live_3d","manus-ossa":"live_3d","viscerocranium":"queued_blender_build","costae-sternum":"queued_blender_build","knee-joint":"queued_blender_build","shoulder-myology":"queued_blender_build","vessels-aorta-portal":"queued_blender_build","cranial-peripheral-nerves":"queued_blender_build","endocrine-lymphatic":"queued_blender_build","reproductive-pelvis":"queued_blender_build","spinal-cord":"live_3d","liver-biliary":"queued_blender_build","ear-vestibulocochlear":"queued_blender_build"}}],"$Lc","$Ld"]}]}]]}]]}]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":"$L17","p":false,"v":null}},"m":"$undefined","G":["$18",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"LBs63RSlf8wvCGNJX36Gr"}
 19:I[48815,[],""]
-1a:"static/chunks/app/error-f19acadb9f30e5a8.js"
+1a:"static/chunks/app/error-2e51f89cf5f52857.js"
 1b:I[32099,["8039","$1a"],"default"]
 1c:I[85139,[],""]
-1d:"static/chunks/4380-95d305576db145e6.js"
-1e:"static/chunks/3065-035edd248bd99e89.js"
-1f:"static/chunks/7463-806a4da48d7447d3.js"
-20:"static/chunks/5019-af051a03bd9ea27b.js"
-21:"static/chunks/2494-2181762b9e12b486.js"
-22:"static/chunks/2221-d3b0ab76a0fca5f6.js"
-23:"static/chunks/1820-1ebe905170374543.js"
-24:"static/chunks/app/studio/learn/page-4997faec12c09c00.js"
-25:I[70998,["998","$5","5318","$6","5994","$7","4380","$1d","3065","$1e","7463","$1f","5019","$20","2494","$21","2221","$22","1820","$23","4520","$24"],""]
-26:I[35292,["998","$5","5318","$6","5994","$7","7177","$8"],"Footer"]
-28:I[65894,[],"OutletBoundary"]
-29:"$Sreact.suspense"
-2b:"ViewportBoundary"
-2c:I[65894,[],"$2b"]
-2e:"MetadataBoundary"
-2f:I[65894,[],"$2e"]
-c:["$","main",null,{"id":"main","tabIndex":-1,"children":["$","$L19",null,{"parallelRouterKey":"children","error":"$1b","errorStyles":[],"errorScripts":null,"template":["$","$L1c",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"container empty","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":"Материал не найден"}],["$","p",null,{"children":"Возможно, он ещё не опубликован."}],["$","$L25",null,{"href":"/disciplines","className":"button","children":"К дисциплинам"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]
-d:["$","$L26",null,{"readOnly":true}]
+1d:"static/chunks/2148-48ed81817c387654.js"
+1e:"static/chunks/4380-95d305576db145e6.js"
+1f:"static/chunks/3065-035edd248bd99e89.js"
+20:"static/chunks/7463-806a4da48d7447d3.js"
+21:"static/chunks/5019-af051a03bd9ea27b.js"
+22:"static/chunks/2221-51e66579338cba37.js"
+23:"static/chunks/2494-2181762b9e12b486.js"
+24:"static/chunks/8738-a90af8878da5b0b2.js"
+25:"static/chunks/app/studio/learn/page-d63491b06e21af05.js"
+26:I[70998,["998","$5","5318","$6","2148","$1d","4380","$1e","3065","$1f","7463","$20","5019","$21","2221","$22","2494","$23","8738","$24","4520","$25"],""]
+27:I[35292,["998","$5","5318","$6","4340","$7","7177","$8"],"Footer"]
+29:I[65894,[],"OutletBoundary"]
+2a:"$Sreact.suspense"
+2c:"ViewportBoundary"
+2d:I[65894,[],"$2c"]
+2f:"MetadataBoundary"
+30:I[65894,[],"$2f"]
+c:["$","main",null,{"id":"main","tabIndex":-1,"children":["$","$L19",null,{"parallelRouterKey":"children","error":"$1b","errorStyles":[],"errorScripts":null,"template":["$","$L1c",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"container empty","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":"Материал не найден"}],["$","p",null,{"children":"Возможно, он ещё не опубликован."}],["$","$L26",null,{"href":"/disciplines","className":"button","children":"К дисциплинам"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]
+d:["$","$L27",null,{"readOnly":true}]
 f:["$","$3","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/clincontour/_next/static/css/647919e3bc713890.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/clincontour/_next/static/css/d78dd8fb7caf350c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L19",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L1c",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 11:["$","$3","c",{"children":[null,["$","$L19",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L1c",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 14:["$","$3","c",{"children":[null,["$","$L19",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L1c",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-16:["$","$3","c",{"children":["$L27",[["$","link","0",{"rel":"stylesheet","href":"/clincontour/_next/static/css/1818b75117705cac.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/clincontour/_next/static/css/049282dd167fbe0c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/clincontour/_next/static/css/4ff25f2d4d7ac474.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/clincontour/_next/static/css/df95e95d4e0e9e1f.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","4",{"rel":"stylesheet","href":"/clincontour/_next/static/css/8fbc2e941f235c5b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","5",{"rel":"stylesheet","href":"/clincontour/_next/static/css/68950d8b67e79fa3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","6",{"rel":"stylesheet","href":"/clincontour/_next/static/css/f036e9a4374a8a33.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L28",null,{"children":["$","$29",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]]}]
-17:["$","$3","h",{"children":[null,["$","$L2c",null,{"children":"$L2d"}],["$","$L2f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$29",null,{"name":"Next.Metadata","children":"$L30"}]}],null]}],null]}]
-31:"static/chunks/17ef38eb-adb9540587da2952.js"
-32:"static/chunks/3fadc737-28ea572cedf9cc88.js"
-33:"static/chunks/7c73f30d-c8987e42fa398327.js"
-34:"static/chunks/1927-eb0090ef1848bb91.js"
-35:"static/chunks/2667-0e9ccf65896ffca2.js"
-36:"static/chunks/9424-f6cdd03450b0106f.js"
-37:"static/chunks/5920-e3a87c2192766cbb.js"
-38:"static/chunks/5399-ba1908cfc205e22a.js"
-39:"static/chunks/app/studio/learn/%5Borgan%5D/page-d6ff48ab763ac420.js"
-3a:"StaticAwareHqCoupledSession"
-3b:I[29644,["4010","$31","3207","$32","9026","$33","998","$5","5318","$6","1927","$34","5994","$7","2667","$35","4380","$1d","3065","$1e","9424","$36","7463","$1f","5920","$37","5019","$20","2494","$21","2221","$22","5399","$38","2790","$39"],"$3a"]
+16:["$","$3","c",{"children":["$L28",[["$","link","0",{"rel":"stylesheet","href":"/clincontour/_next/static/css/1818b75117705cac.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/clincontour/_next/static/css/049282dd167fbe0c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/clincontour/_next/static/css/4ff25f2d4d7ac474.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/clincontour/_next/static/css/df95e95d4e0e9e1f.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","4",{"rel":"stylesheet","href":"/clincontour/_next/static/css/8fbc2e941f235c5b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","5",{"rel":"stylesheet","href":"/clincontour/_next/static/css/68950d8b67e79fa3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","6",{"rel":"stylesheet","href":"/clincontour/_next/static/css/f036e9a4374a8a33.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L29",null,{"children":["$","$2a",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]]}]
+17:["$","$3","h",{"children":[null,["$","$L2d",null,{"children":"$L2e"}],["$","$L30",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2a",null,{"name":"Next.Metadata","children":"$L31"}]}],null]}],null]}]
+32:"static/chunks/17ef38eb-adb9540587da2952.js"
+33:"static/chunks/3fadc737-28ea572cedf9cc88.js"
+34:"static/chunks/7c73f30d-c8987e42fa398327.js"
+35:"static/chunks/1927-eb0090ef1848bb91.js"
+36:"static/chunks/4589-d6bcdde9272d9536.js"
+37:"static/chunks/9424-f6cdd03450b0106f.js"
+38:"static/chunks/5920-e3a87c2192766cbb.js"
+39:"static/chunks/5399-ba1908cfc205e22a.js"
+3a:"static/chunks/app/studio/learn/%5Borgan%5D/page-a76e0267c796bcf0.js"
+3b:"StaticAwareHqCoupledSession"
+3c:I[37473,["4010","$32","3207","$33","9026","$34","998","$5","5318","$6","1927","$35","2148","$1d","4589","$36","4380","$1e","3065","$1f","9424","$37","7463","$20","5920","$38","5019","$21","2221","$22","2494","$23","5399","$39","2790","$3a"],"$3b"]
 12:C
-27:["$","$L3b",null,{"slug":"reproductive-pelvis","runtime":{"slug":"reproductive-pelvis","availability":"queued_blender_build","manifest":null,"structures":[],"sha256Verified":false,"glbBytes":0,"reason":"3D-модель подготовлена в Blender 5.3 и ожидает сборки GLB в окне HEAVY_OK."},"serverResolved":{"initialMode":"theory","initialStructureId":null,"initialCorridorId":null,"initialPathwayId":null,"initialQuizSubMode":"landmarks"},"hqAvailabilityMap":"$0:t:t:d:r:props:children:props:children:1:props:children:1:props:children:props:children:0:props:hqAvailabilityMap","readOnly":true}]
-2d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-3c:I[39907,[],"IconMark"]
-2a:null
-30:[["$","title","0",{"children":"Мужская и женская половые системы, тазовое дно и промежность — Конспект по Сапину · КлинКонтур"}],["$","meta","1",{"name":"description","content":"Комплексный разбор 22 анатомо-клинических структур в мужском и женском режимах: яичко с 7 оболочками мошонки, придаток, семявыносящий проток, зоны простаты (ДГПЖ против рака), 3 отдела и 3 сужения мужской уретры; матка в антефлексии/антеверсии с 3 слоями стенки, маточные трубы и яичники, дугласово пространство (кульдоцентез), перекрест маточной артерии над мочеточником («вода под мостом») и мышцы тазового дна с лобково-прямокишечной петлёй."}],["$","link","2",{"rel":"icon","href":"/clincontour/icon.svg?93b03bd292f1f8b2","type":"image/svg+xml","sizes":"any"}],["$","$L3c","3",{}]]
+28:["$","$L3c",null,{"slug":"reproductive-pelvis","runtime":{"slug":"reproductive-pelvis","availability":"queued_blender_build","manifest":null,"structures":[],"sha256Verified":false,"glbBytes":0,"reason":"3D-модель подготовлена в Blender 5.3 и ожидает сборки GLB в окне HEAVY_OK."},"serverResolved":{"initialMode":"theory","initialStructureId":null,"initialCorridorId":null,"initialPathwayId":null,"initialQuizSubMode":"landmarks"},"hqAvailabilityMap":"$0:t:t:d:r:props:children:props:children:1:props:children:1:props:children:props:children:0:props:hqAvailabilityMap","readOnly":true}]
+2e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+3d:I[39907,[],"IconMark"]
+2b:null
+31:[["$","title","0",{"children":"Мужская и женская половые системы, тазовое дно и промежность — Конспект по Сапину · КлинКонтур"}],["$","meta","1",{"name":"description","content":"Комплексный разбор 22 анатомо-клинических структур в мужском и женском режимах: яичко с 7 оболочками мошонки, придаток, семявыносящий проток, зоны простаты (ДГПЖ против рака), 3 отдела и 3 сужения мужской уретры; матка в антефлексии/антеверсии с 3 слоями стенки, маточные трубы и яичники, дугласово пространство (кульдоцентез), перекрест маточной артерии над мочеточником («вода под мостом») и мышцы тазового дна с лобково-прямокишечной петлёй."}],["$","link","2",{"rel":"icon","href":"/clincontour/icon.svg?93b03bd292f1f8b2","type":"image/svg+xml","sizes":"any"}],["$","$L3d","3",{}]]

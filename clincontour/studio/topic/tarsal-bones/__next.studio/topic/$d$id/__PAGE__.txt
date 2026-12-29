@@ -9,12 +9,12 @@ f:"static/chunks/5318-96ef48bd882a9852.js"
 12:"static/chunks/9424-f6cdd03450b0106f.js"
 13:"static/chunks/7463-806a4da48d7447d3.js"
 14:"static/chunks/5019-af051a03bd9ea27b.js"
-15:"static/chunks/3776-2b390478e21188fe.js"
-16:"static/chunks/3709-5cb94686584147c4.js"
-17:"static/chunks/565-fc0167d1e581ac2a.js"
-18:"static/chunks/app/studio/topic/%5Bid%5D/page-2ba936243a6f4dd2.js"
+15:"static/chunks/6909-4cd7732c75db96fd.js"
+16:"static/chunks/111-288d4d203cfe1340.js"
+17:"static/chunks/6870-f3461fd9fcdb44e7.js"
+18:"static/chunks/app/studio/topic/%5Bid%5D/page-dc1bea5ac9c3e58d.js"
 19:"StaticAwareStudioTopicWorkspace"
-1a:I[77811,["4010","$d","998","$e","5318","$f","4380","$10","3065","$11","9424","$12","7463","$13","5019","$14","3776","$15","3709","$16","565","$17","7805","$18"],"$19"]
+1a:I[77811,["4010","$d","998","$e","5318","$f","4380","$10","3065","$11","9424","$12","7463","$13","5019","$14","6909","$15","111","$16","6870","$17","7805","$18"],"$19"]
 1f:"ViewportBoundary"
 20:I[65894,[],"$1f"]
 21:"MetadataBoundary"
@@ -30,8 +30,8 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 a:[["children",{"s":{"n":"id","t":"d","k":"tarsal-bones","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$9","s":"$6"},"c":"$Qc"}]]
 7:[["children",{"s":"topic","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
 1:[["children",{"s":"studio","h":64,"d":{"r":["$","$2","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/clincontour/_next/static/css/647919e3bc713890.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/clincontour/_next/static/css/d78dd8fb7caf350c.css","precedence":"next"}]],["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"}]]
-0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"КлинКонтур — учебная платформа для студентов МГУ"}],["$","meta","1",{"name":"description","content":"Независимая студенческая учебная платформа: медицинская латынь (Lingua Medica), анатомия 3D (в разработке) и закрытый справочник."}],["$","link","2",{"rel":"icon","href":"/clincontour/icon.svg?93b03bd292f1f8b2","type":"image/svg+xml","sizes":"any"}],["$","$L24","3",{}]]}]}],null]}],null]}],"p":"$@25","v":null,"s":"$6"}},"u":"$@26","b":"LI0KCttGgQDUfjhOIjh-R"}
-27:I[70998,["4010","$d","998","$e","5318","$f","4380","$10","3065","$11","9424","$12","7463","$13","5019","$14","3776","$15","3709","$16","565","$17","7805","$18"],""]
+0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"КлинКонтур — учебная платформа для студентов МГУ"}],["$","meta","1",{"name":"description","content":"Независимая студенческая учебная платформа: медицинская латынь (Lingua Medica), анатомия 3D (в разработке) и закрытый справочник."}],["$","link","2",{"rel":"icon","href":"/clincontour/icon.svg?93b03bd292f1f8b2","type":"image/svg+xml","sizes":"any"}],["$","$L24","3",{}]]}]}],null]}],null]}],"p":"$@25","v":null,"s":"$6"}},"u":"$@26","b":"LBs63RSlf8wvCGNJX36Gr"}
+27:I[70998,["4010","$d","998","$e","5318","$f","4380","$10","3065","$11","9424","$12","7463","$13","5019","$14","6909","$15","111","$16","6870","$17","7805","$18"],""]
 28:I[65894,[],"OutletBoundary"]
 :HL["/clincontour/_next/static/css/1818b75117705cac.css","style"]
 1b:[["$","$L27",null,{"href":"/studio","children":"← Программа"}],null,["$","$L27",null,{"href":"/studio/learn/tibia-fibula-pes","title":"Открыть HQ-занятие по Сапину: Кости голени и стопы: остеология, вилка голеностопа и биомеханика сводов стопы","children":"Теория ↔ 3D (HQ)"}],["$","$L27",null,{"href":"/studio/atlas","children":"Весь атлас"}],["$","$L27",null,{"href":"/studio/joints","children":"Суставы и связки"}],["$","$L27",null,{"href":"/studio/topic/fibula","children":["← Назад: ","Малоберцовая кость"]}],["$","$L27",null,{"href":"/studio/topic/talus","children":["Далее: ","Таранная кость"," →"]}],["$","$L27",null,{"href":"/studio/about","children":"Источники и помощь"}]]

@@ -7,20 +7,20 @@ f:"static/chunks/7c73f30d-c8987e42fa398327.js"
 10:"static/chunks/998-88b5f2bb99f626cf.js"
 11:"static/chunks/5318-96ef48bd882a9852.js"
 12:"static/chunks/1927-eb0090ef1848bb91.js"
-13:"static/chunks/5994-bd606fd176f9e64b.js"
-14:"static/chunks/2667-0e9ccf65896ffca2.js"
+13:"static/chunks/2148-48ed81817c387654.js"
+14:"static/chunks/4589-d6bcdde9272d9536.js"
 15:"static/chunks/4380-95d305576db145e6.js"
 16:"static/chunks/3065-035edd248bd99e89.js"
 17:"static/chunks/9424-f6cdd03450b0106f.js"
 18:"static/chunks/7463-806a4da48d7447d3.js"
 19:"static/chunks/5920-e3a87c2192766cbb.js"
 1a:"static/chunks/5019-af051a03bd9ea27b.js"
-1b:"static/chunks/2494-2181762b9e12b486.js"
-1c:"static/chunks/2221-d3b0ab76a0fca5f6.js"
+1b:"static/chunks/2221-51e66579338cba37.js"
+1c:"static/chunks/2494-2181762b9e12b486.js"
 1d:"static/chunks/5399-ba1908cfc205e22a.js"
-1e:"static/chunks/app/studio/learn/%5Borgan%5D/page-d6ff48ab763ac420.js"
+1e:"static/chunks/app/studio/learn/%5Borgan%5D/page-a76e0267c796bcf0.js"
 1f:"StaticAwareHqCoupledSession"
-20:I[29644,["4010","$d","3207","$e","9026","$f","998","$10","5318","$11","1927","$12","5994","$13","2667","$14","4380","$15","3065","$16","9424","$17","7463","$18","5920","$19","5019","$1a","2494","$1b","2221","$1c","5399","$1d","2790","$1e"],"$1f"]
+20:I[37473,["4010","$d","3207","$e","9026","$f","998","$10","5318","$11","1927","$12","2148","$13","4589","$14","4380","$15","3065","$16","9424","$17","7463","$18","5920","$19","5019","$1a","2221","$1b","2494","$1c","5399","$1d","2790","$1e"],"$1f"]
 21:I[65894,[],"OutletBoundary"]
 22:"$Sreact.suspense"
 25:"ViewportBoundary"
@@ -44,7 +44,7 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 a:[["children",{"s":{"n":"organ","t":"d","k":"shoulder-myology","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$9","s":"$6"},"c":"$Qc"}]]
 7:[["children",{"s":"learn","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
 1:[["children",{"s":"studio","h":64,"d":{"r":["$","$2","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/clincontour/_next/static/css/647919e3bc713890.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/clincontour/_next/static/css/d78dd8fb7caf350c.css","precedence":"next"}]],["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"}]]
-0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L26",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L28",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Миология плечевого пояса и плеча: дельтовидная, вращательная манжета, бицепс, трицепс и карта прикреплений Origo/Insertio — Конспект по Сапину · КлинКонтур"}],["$","meta","1",{"name":"description","content":"Послойный разбор мышц плечевого пояса и плеча с картой костных площадок Origo/Insertio: три части дельтовидной мышцы, четыре мышцы вращательной манжеты (3 площадки большого бугорка против малого бугорка), субакромиальный свод с синовиальной сумкой и суставной губой, внутрисуставное сухожилие длинной головки бицепса в межбугорковом влагалище и три головки трицепса вокруг борозды лучевого нерва."}],["$","link","2",{"rel":"icon","href":"/clincontour/icon.svg?93b03bd292f1f8b2","type":"image/svg+xml","sizes":"any"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$6"}},"u":"$@2b","b":"LI0KCttGgQDUfjhOIjh-R"}
+0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L26",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L28",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Миология плечевого пояса и плеча: дельтовидная, вращательная манжета, бицепс, трицепс и карта прикреплений Origo/Insertio — Конспект по Сапину · КлинКонтур"}],["$","meta","1",{"name":"description","content":"Послойный разбор мышц плечевого пояса и плеча с картой костных площадок Origo/Insertio: три части дельтовидной мышцы, четыре мышцы вращательной манжеты (3 площадки большого бугорка против малого бугорка), субакромиальный свод с синовиальной сумкой и суставной губой, внутрисуставное сухожилие длинной головки бицепса в межбугорковом влагалище и три головки трицепса вокруг борозды лучевого нерва."}],["$","link","2",{"rel":"icon","href":"/clincontour/icon.svg?93b03bd292f1f8b2","type":"image/svg+xml","sizes":"any"}],["$","$L29","3",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$6"}},"u":"$@2b","b":"LBs63RSlf8wvCGNJX36Gr"}
 23:null
 2b:true
 6:300

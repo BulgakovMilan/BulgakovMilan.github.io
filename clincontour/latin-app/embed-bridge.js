@@ -193,11 +193,14 @@
   }
 
   window.addEventListener('message', function (event) {
-    if (event.origin !== window.location.origin) return;
+    if (window.parent === window || event.source !== window.parent ||
+        event.origin !== window.location.origin) return;
     var data = event.data;
     if (!data || typeof data !== 'object') return;
     if (data.type === 'clincontour:theme') {
       applyThemeFromParent(data.theme);
+    } else if (data.type === 'clincontour:navigate' && typeof data.query === 'string') {
+      applyDeepLinks(new URLSearchParams(data.query));
     }
   });
 
@@ -209,15 +212,26 @@
     attributeFilter: ['data-theme']
   });
 
-  function applyDeepLinks() {
+  function initialize() {
     mountSubjectLabel();
     syncBottomBarPlacement();
 
     var parentTheme = readParentTheme();
     if (parentTheme) applyThemeFromParent(parentTheme);
 
+    applyDeepLinks(params);
+    var nav = document.getElementById('primary-nav');
+    if (nav) {
+      // setTab also runs from quick search, exercise actions and keyboard shortcuts.
+      new MutationObserver(notifyParent).observe(nav, {
+        subtree: true, attributes: true, attributeFilter: ['aria-current']
+      });
+    }
+  }
+
+  function applyDeepLinks(params) {
     var targetTab = params.get('tab');
-    if (targetTab) {
+    if (['learn', 'practice', 'exam', 'gaudeamus', 'phonetics'].includes(targetTab)) {
       var tabBtn = document.querySelector('#primary-nav button[data-tab="' + targetTab + '"]');
       if (tabBtn && !tabBtn.classList.contains('is-active')) {
         tabBtn.click();
@@ -225,7 +239,7 @@
     }
 
     var targetSem = params.get('sem');
-    if (targetSem) {
+    if (['all', 'sem1', 'sem2'].includes(targetSem)) {
       var semBtn = document.querySelector('#semester-pills button[data-sem="' + targetSem + '"]');
       if (semBtn && !semBtn.classList.contains('is-active')) {
         semBtn.click();
@@ -242,7 +256,7 @@
     }
 
     var targetId = params.get('id');
-    if (targetId && /^\d+$/.test(targetId)) {
+    if (/^[1-9]\d{0,2}$/.test(targetId) && Number(targetId) <= 216) {
       var searchInput = document.getElementById('learn-search');
       if (searchInput) {
         searchInput.value = '#' + targetId;
@@ -258,20 +272,14 @@
   document.addEventListener('click', function (event) {
     var el = event.target && event.target.closest ? event.target.closest('button') : null;
     if (!el) return;
-    if (el.matches('.lm-nav-tab, .lm-head-act, #fc-mark-mastered, #fc-mark-review, #btn-toggle-theme')) {
+    if (el.matches('.lm-head-act, #fc-mark-mastered, #fc-mark-review, #btn-toggle-theme')) {
       setTimeout(notifyParent, 60);
     }
   });
 
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', function () {
-      mountSubjectLabel();
-      syncBottomBarPlacement();
-      setTimeout(applyDeepLinks, 50);
-    });
+    document.addEventListener('DOMContentLoaded', initialize);
   } else {
-    mountSubjectLabel();
-    syncBottomBarPlacement();
-    setTimeout(applyDeepLinks, 50);
+    initialize();
   }
 })();

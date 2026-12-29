@@ -3,14 +3,14 @@
 4:I[85139,[],""]
 b:"static/chunks/998-88b5f2bb99f626cf.js"
 c:"static/chunks/5318-96ef48bd882a9852.js"
-d:"static/chunks/6827-0f108162aa9b72cf.js"
+d:"static/chunks/2148-48ed81817c387654.js"
 e:"static/chunks/4380-95d305576db145e6.js"
 f:"static/chunks/3065-035edd248bd99e89.js"
-10:"static/chunks/3776-2b390478e21188fe.js"
+10:"static/chunks/6909-4cd7732c75db96fd.js"
 11:"static/chunks/829-a4eeed61b40a7cfe.js"
-12:"static/chunks/6567-dbdc438cefc2952e.js"
-13:"static/chunks/app/topic/%5Bid%5D/page-3e64d517c0fa7384.js"
-14:I[36567,["998","$b","5318","$c","6827","$d","4380","$e","3065","$f","3776","$10","829","$11","6567","$12","96","$13"],"TopicOverview"]
+12:"static/chunks/6567-c5727f315dc04013.js"
+13:"static/chunks/app/topic/%5Bid%5D/page-f3698ea01b61c34c.js"
+14:I[36567,["998","$b","5318","$c","2148","$d","4380","$e","3065","$f","6909","$10","829","$11","6567","$12","96","$13"],"TopicOverview"]
 15:I[65894,[],"OutletBoundary"]
 16:"$Sreact.suspense"
 19:"ViewportBoundary"
@@ -24,7 +24,7 @@ f:"static/chunks/3065-035edd248bd99e89.js"
 a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L14",null,{"topic":{"id":"hip-joint","sectionId":"arthrology","title":"Тазобедренный сустав","latin":"articulatio coxae","summary":"Тазобедренный сустав образован головкой бедренной кости и вертлужной впадиной.","published":true,"minutes":10,"theory":"## 1. Определение и расположение\nТазобедренный сустав образован головкой бедренной кости и вертлужной впадиной.\n\n## 2. Что обязательно показать на препарате и 3D-модели\nШаровидный чашеобразный сустав; изучите вертлужную губу, капсулу, подвздошно-бедренную, лобково-бедренную и седалищно-бедренную связки.\n\n## 3. Соединения и функциональное значение\nОбеспечивает движения вокруг трёх осей при высокой устойчивости и опорной функции.\n\n## 4. Порядок устного ответа\nСначала назовите структуру на русском и латинском языках, затем её положение, основные поверхности и ориентиры и связи с соседними образованиями. После прочтения проверьте выбранные кости в 3D-атласе; закончите готовым ответом преподавателю.\n\n## Статус проверки\nУчебный конспект — демонстрационная версия. Не считается официальным билетом МГУ; глубину и формулировки необходимо уточнить по Сапину и требованиям преподавателя.","oralAnswer":"Тазобедренный сустав (articulatio coxae). Тазобедренный сустав образован головкой бедренной кости и вертлужной впадиной. Шаровидный чашеобразный сустав; изучите вертлужную губу, капсулу, подвздошно-бедренную, лобково-бедренную и седалищно-бедренную связки. Обеспечивает движения вокруг трёх осей при высокой устойчивости и опорной функции.","source":"https://openstax.org/books/anatomy-and-physiology-2e/pages/9-introduction","review":"demo","questions":[{"id":"latin","type":"single","prompt":"Какое латинское название соответствует теме «Тазобедренный сустав»?","options":[{"id":"a","text":"articulatio coxae"},{"id":"b","text":"os hyoideum"},{"id":"c","text":"sutura sagittalis"}],"answer":["a"],"explanation":"Правильный термин: articulatio coxae."},{"id":"region","type":"single","prompt":"К какому разделу анатомии в данном курсе относится тема «Тазобедренный сустав»?","options":[{"id":"a","text":"Артрология"},{"id":"b","text":"Гистология"},{"id":"c","text":"Биохимия"}],"answer":["a"],"explanation":"Тема находится в разделе «Артрология»."}],"terms":[],"model":"skeleton","atlasQuery":"hip bone|femur"}}],null,["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"id","t":"d","k":"hip-joint","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"topic","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"КлинКонтур — учебная платформа для студентов МГУ"}],["$","meta","1",{"name":"description","content":"Независимая студенческая учебная платформа: медицинская латынь (Lingua Medica), анатомия 3D (в разработке) и закрытый справочник."}],["$","link","2",{"rel":"icon","href":"/clincontour/icon.svg?93b03bd292f1f8b2","type":"image/svg+xml","sizes":"any"}],["$","$L1d","3",{}]]}]}],null]}],null]}],"p":"$@1e","v":null,"s":"$7"}},"u":"$@1f","b":"LI0KCttGgQDUfjhOIjh-R"}
+0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"КлинКонтур — учебная платформа для студентов МГУ"}],["$","meta","1",{"name":"description","content":"Независимая студенческая учебная платформа: медицинская латынь (Lingua Medica), анатомия 3D (в разработке) и закрытый справочник."}],["$","link","2",{"rel":"icon","href":"/clincontour/icon.svg?93b03bd292f1f8b2","type":"image/svg+xml","sizes":"any"}],["$","$L1d","3",{}]]}]}],null]}],null]}],"p":"$@1e","v":null,"s":"$7"}},"u":"$@1f","b":"LBs63RSlf8wvCGNJX36Gr"}
 17:null
 1f:true
 7:300

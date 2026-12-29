@@ -3,31 +3,31 @@
 3:"$Sreact.fragment"
 5:"static/chunks/998-88b5f2bb99f626cf.js"
 6:"static/chunks/5318-96ef48bd882a9852.js"
-7:"static/chunks/5994-bd606fd176f9e64b.js"
-8:"static/chunks/app/layout-608e26e8912b8ec4.js"
+7:"static/chunks/4340-6dbf4ac3c0f39825.js"
+8:"static/chunks/app/layout-340e45e8eb46c59c.js"
 9:"ProgressProvider"
-a:I[89179,["998","$5","5318","$6","5994","$7","7177","$8"],"$9"]
-b:I[35292,["998","$5","5318","$6","5994","$7","7177","$8"],"Header"]
+a:I[89179,["998","$5","5318","$6","4340","$7","7177","$8"],"$9"]
+b:I[35292,["998","$5","5318","$6","4340","$7","7177","$8"],"Header"]
 16:I[72085,[],"default",1]
-:HL["/clincontour/_next/static/css/cf08bc53b73eac2e.css","style"]
+:HL["/clincontour/_next/static/css/6d7c73d92a41c001.css","style"]
 :HL["/clincontour/_next/static/css/c1f48def76c93f95.css","style"]
 :HL["/clincontour/_next/static/css/f5859df621b9fb5e.css","style"]
-:HL["/clincontour/_next/static/css/5297dae36e5a8ac1.css","style"]
+:HL["/clincontour/_next/static/css/2a42dfa642f15a43.css","style"]
 :HL["/clincontour/_next/static/css/647919e3bc713890.css","style"]
 :HL["/clincontour/_next/static/css/d78dd8fb7caf350c.css","style"]
-:HL["/clincontour/_next/static/css/1b8b6b6d00633810.css","style"]
+:HL["/clincontour/_next/static/css/01ab4eaeca1509a1.css","style"]
 4:T55e,(function(){var b="/clincontour";if(!b)return;function rw(u){if(typeof u!=="string")return u;if((u.startsWith("/models/")||u.startsWith("/atlas-full/")||u.startsWith("/images/")||u.startsWith("/latin-app/")||u.startsWith("/fonts/"))&&!u.startsWith(b+"/"))return b+u;var o=window.location.origin;if(u.startsWith(o+"/models/")||u.startsWith(o+"/atlas-full/")||u.startsWith(o+"/images/")||u.startsWith(o+"/latin-app/")||u.startsWith(o+"/fonts/"))return o+b+u.slice(o.length);return u;}var of=window.fetch;if(of){window.fetch=function(i,n){if(typeof i==="string")return of.call(this,rw(i),n);if(typeof URL!=="undefined"&&i instanceof URL){var r=rw(i.toString());return of.call(this,r===i.toString()?i:r,n);}if(i&&typeof i==="object"&&"url"in i&&typeof i.url==="string"){var ru=rw(i.url);if(ru!==i.url)return of.call(this,new Request(ru,i),n);}return of.call(this,i,n);};}var ox=XMLHttpRequest.prototype.open;if(ox){XMLHttpRequest.prototype.open=function(m,u){var a=Array.prototype.slice.call(arguments);if(typeof u==="string")a[1]=rw(u);return ox.apply(this,a);};}document.addEventListener("click",function(e){var el=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(!el)return;var h=el.getAttribute("href");if(h&&(h.startsWith("/models/")||h.startsWith("/atlas-full/")||h.startsWith("/latin-app/"))&&!h.startsWith(b+"/")){el.setAttribute("href",b+h);}},true);})();12:X
 13:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L14","p":false,"v":null}}]]
 10:[["children",{"s":"joints","h":512,"d":{"r":"$L11","p":false,"v":"$12"},"c":"$Q13"}]]
 e:[["children",{"s":"studio","h":512,"d":{"r":"$Lf","p":false,"v":null},"c":"$Q10"}]]
-0:{"P":null,"c":["","studio","joints",""],"q":"","i":false,"t":{"t":{"s":"","h":532,"d":{"r":["$","$L2",null,{"loading":[["$","div","l",{"className":"container","role":"status","children":[["$","div",null,{"className":"skeleton"}],["$","p",null,{"children":"Загружаем материалы…"}]]}],[],null],"children":["$","$3","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/clincontour/_next/static/css/cf08bc53b73eac2e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/clincontour/_next/static/css/c1f48def76c93f95.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/clincontour/_next/static/css/f5859df621b9fb5e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/clincontour/_next/static/css/5297dae36e5a8ac1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-theme":"light","suppressHydrationWarning":true,"data-static-preview":"true","data-source-sha":"d0217d41b347b9ae3a1c74ed8295c553290ebeff","children":[["$","head",null,{"children":[["$","meta",null,{"name":"theme-color","content":"#7F1D2C"}],["$","meta",null,{"name":"robots","content":"noindex,nofollow"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$4"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem('ffm-theme');if(t!=='dark'&&t!=='light'){var lr=localStorage.getItem('latin_aphorisms_v2');if(lr){var ls=JSON.parse(lr);if(ls&&(ls.theme==='dark'||ls.theme==='light'))t=ls.theme;}}document.documentElement.dataset.theme=t==='dark'?'dark':'light';}catch(e){document.documentElement.dataset.theme='light';}"}}]]}],["$","body",null,{"children":["$","$La",null,{"children":[["$","$Lb",null,{"hqAvailabilityMap":{"femur":"live_3d","temporal-bone":"live_3d","sphenoid-bone":"live_3d","pelvis":"live_3d","cervical-spine":"live_3d","radius-ulna":"live_3d","stomach":"queued_blender_build","cranium-basis":"queued_blender_build","tibia-fibula-pes":"queued_blender_build","thoracic-lumbar-sacrum":"queued_blender_build","respiratory":"queued_blender_build","clavicula":"live_3d","manus-ossa":"live_3d","viscerocranium":"queued_blender_build","costae-sternum":"queued_blender_build","knee-joint":"queued_blender_build","shoulder-myology":"queued_blender_build","vessels-aorta-portal":"queued_blender_build","cranial-peripheral-nerves":"queued_blender_build","endocrine-lymphatic":"queued_blender_build","reproductive-pelvis":"queued_blender_build","spinal-cord":"live_3d","liver-biliary":"queued_blender_build","ear-vestibulocochlear":"queued_blender_build"}}],"$Lc","$Ld"]}]}]]}]]}]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":"$L15","p":false,"v":null}},"m":"$undefined","G":["$16",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"LI0KCttGgQDUfjhOIjh-R"}
+0:{"P":null,"c":["","studio","joints",""],"q":"","i":false,"t":{"t":{"s":"","h":532,"d":{"r":["$","$L2",null,{"loading":[["$","div","l",{"className":"container","role":"status","children":[["$","div",null,{"className":"skeleton"}],["$","p",null,{"children":"Загружаем материалы…"}]]}],[],null],"children":["$","$3","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/clincontour/_next/static/css/6d7c73d92a41c001.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/clincontour/_next/static/css/c1f48def76c93f95.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/clincontour/_next/static/css/f5859df621b9fb5e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/clincontour/_next/static/css/2a42dfa642f15a43.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-theme":"light","suppressHydrationWarning":true,"data-static-preview":"true","data-source-sha":"1e2128aed164f44810ea12fa58f141f0f9533ae4","children":[["$","head",null,{"children":[["$","meta",null,{"name":"theme-color","content":"#7F1D2C"}],["$","meta",null,{"name":"robots","content":"noindex,nofollow"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$4"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem('ffm-theme');if(t!=='dark'&&t!=='light'){var lr=localStorage.getItem('latin_aphorisms_v2');if(lr){var ls=JSON.parse(lr);if(ls&&(ls.theme==='dark'||ls.theme==='light'))t=ls.theme;}}document.documentElement.dataset.theme=t==='dark'?'dark':'light';}catch(e){document.documentElement.dataset.theme='light';}"}}]]}],["$","body",null,{"children":["$","$La",null,{"children":[["$","$Lb",null,{"hqAvailabilityMap":{"femur":"live_3d","temporal-bone":"live_3d","sphenoid-bone":"live_3d","pelvis":"live_3d","cervical-spine":"live_3d","radius-ulna":"live_3d","stomach":"queued_blender_build","cranium-basis":"queued_blender_build","tibia-fibula-pes":"queued_blender_build","thoracic-lumbar-sacrum":"queued_blender_build","respiratory":"queued_blender_build","clavicula":"live_3d","manus-ossa":"live_3d","viscerocranium":"queued_blender_build","costae-sternum":"queued_blender_build","knee-joint":"queued_blender_build","shoulder-myology":"queued_blender_build","vessels-aorta-portal":"queued_blender_build","cranial-peripheral-nerves":"queued_blender_build","endocrine-lymphatic":"queued_blender_build","reproductive-pelvis":"queued_blender_build","spinal-cord":"live_3d","liver-biliary":"queued_blender_build","ear-vestibulocochlear":"queued_blender_build"}}],"$Lc","$Ld"]}]}]]}]]}]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":"$L15","p":false,"v":null}},"m":"$undefined","G":["$16",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"LBs63RSlf8wvCGNJX36Gr"}
 17:I[48815,[],""]
-18:"static/chunks/app/error-f19acadb9f30e5a8.js"
+18:"static/chunks/app/error-2e51f89cf5f52857.js"
 19:I[32099,["8039","$18"],"default"]
 1a:I[85139,[],""]
-1b:"static/chunks/app/page-508ff4aa18cc52ba.js"
+1b:"static/chunks/app/page-3da5d52a32318207.js"
 1c:I[70998,["998","$5","5318","$6","8974","$1b"],""]
-1d:I[35292,["998","$5","5318","$6","5994","$7","7177","$8"],"Footer"]
+1d:I[35292,["998","$5","5318","$6","4340","$7","7177","$8"],"Footer"]
 1f:I[65894,[],"OutletBoundary"]
 20:"$Sreact.suspense"
 22:"ViewportBoundary"
@@ -38,7 +38,7 @@ c:["$","main",null,{"id":"main","tabIndex":-1,"children":["$","$L17",null,{"para
 d:["$","$L1d",null,{"readOnly":true}]
 f:["$","$3","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/clincontour/_next/static/css/647919e3bc713890.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/clincontour/_next/static/css/d78dd8fb7caf350c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L17",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L1a",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 11:["$","$3","c",{"children":[null,["$","$L17",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L1a",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-14:["$","$3","c",{"children":["$L1e",[["$","link","0",{"rel":"stylesheet","href":"/clincontour/_next/static/css/1b8b6b6d00633810.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L1f",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]]}]
+14:["$","$3","c",{"children":["$L1e",[["$","link","0",{"rel":"stylesheet","href":"/clincontour/_next/static/css/01ab4eaeca1509a1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L1f",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]]}]
 15:["$","$3","h",{"children":[null,["$","$L23",null,{"children":"$L24"}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":"$L27"}]}],null]}],null]}]
 28:"static/chunks/17ef38eb-adb9540587da2952.js"
 29:"static/chunks/3fadc737-28ea572cedf9cc88.js"
@@ -46,20 +46,21 @@ f:["$","$3","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/clinc
 2b:"static/chunks/392-b42ffb78f528a39e.js"
 2c:"static/chunks/352-e4413e879d1af067.js"
 2d:"static/chunks/1927-eb0090ef1848bb91.js"
-2e:"static/chunks/4380-95d305576db145e6.js"
-2f:"static/chunks/3065-035edd248bd99e89.js"
-30:"static/chunks/9424-f6cdd03450b0106f.js"
-31:"static/chunks/7463-806a4da48d7447d3.js"
-32:"static/chunks/5920-e3a87c2192766cbb.js"
-33:"static/chunks/5019-af051a03bd9ea27b.js"
-34:"static/chunks/2221-d3b0ab76a0fca5f6.js"
-35:"static/chunks/4837-ac07aaf63f150841.js"
-36:"static/chunks/app/studio/joints/page-eeaecfdf30c2aa61.js"
-37:"StaticAwareJointsAtlas"
-38:I[3854,["4010","$28","3207","$29","9026","$2a","392","$2b","352","$2c","998","$5","5318","$6","1927","$2d","5994","$7","4380","$2e","3065","$2f","9424","$30","7463","$31","5920","$32","5019","$33","2221","$34","4837","$35","287","$36"],"$37"]
+2e:"static/chunks/2148-48ed81817c387654.js"
+2f:"static/chunks/4380-95d305576db145e6.js"
+30:"static/chunks/3065-035edd248bd99e89.js"
+31:"static/chunks/9424-f6cdd03450b0106f.js"
+32:"static/chunks/7463-806a4da48d7447d3.js"
+33:"static/chunks/5920-e3a87c2192766cbb.js"
+34:"static/chunks/5019-af051a03bd9ea27b.js"
+35:"static/chunks/2221-51e66579338cba37.js"
+36:"static/chunks/4837-ac07aaf63f150841.js"
+37:"static/chunks/app/studio/joints/page-acb969df233d6414.js"
+38:"StaticAwareJointsAtlas"
+39:I[3854,["4010","$28","3207","$29","9026","$2a","392","$2b","352","$2c","998","$5","5318","$6","1927","$2d","2148","$2e","4380","$2f","3065","$30","9424","$31","7463","$32","5920","$33","5019","$34","2221","$35","4837","$36","287","$37"],"$38"]
 12:C
-1e:["$","$L38",null,{"serverResolved":{"jointsKey":"browse||all|all|","initialRegion":"$undefined","initialMode":"browse","initialBiomechanicsType":"ginglymus","initialBiomechanicsTab":"explore","initialBiomechanicsReviewDue":false,"initialBiomechanicsQuestionId":null,"initialSapinScope":"all","initialSapinAxis":"all","initialSapinQuestionId":null}}]
+1e:["$","$L39",null,{"serverResolved":{"jointsKey":"browse||all|all|","initialRegion":"$undefined","initialMode":"browse","initialBiomechanicsType":"ginglymus","initialBiomechanicsTab":"explore","initialBiomechanicsReviewDue":false,"initialBiomechanicsQuestionId":null,"initialSapinScope":"all","initialSapinAxis":"all","initialSapinQuestionId":null}}]
 24:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-39:I[39907,[],"IconMark"]
+3a:I[39907,[],"IconMark"]
 21:null
-27:[["$","title","0",{"children":"Суставы, связки и биомеханика · 3D-разметка · КлинКонтур"}],["$","meta","1",{"name":"description","content":"Независимая студенческая учебная платформа: медицинская латынь (Lingua Medica), анатомия 3D (в разработке) и закрытый справочник."}],["$","link","2",{"rel":"icon","href":"/clincontour/icon.svg?93b03bd292f1f8b2","type":"image/svg+xml","sizes":"any"}],["$","$L39","3",{}]]
+27:[["$","title","0",{"children":"Суставы, связки и биомеханика · 3D-разметка · КлинКонтур"}],["$","meta","1",{"name":"description","content":"Независимая студенческая учебная платформа: медицинская латынь (Lingua Medica), анатомия 3D (в разработке) и закрытый справочник."}],["$","link","2",{"rel":"icon","href":"/clincontour/icon.svg?93b03bd292f1f8b2","type":"image/svg+xml","sizes":"any"}],["$","$L3a","3",{}]]

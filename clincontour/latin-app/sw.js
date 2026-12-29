@@ -1,4 +1,8 @@
-const CACHE_NAME = 'lingua-medica-v27';
+// CacheStorage is shared by the origin, including the independent Lingua PWA.
+const SCOPE = self.registration.scope;
+const PREFIX = 'clincontour-latin:' + SCOPE + ':';
+const CACHE_NAME = PREFIX + 'core-v1';
+const AUDIO_CACHE = PREFIX + 'audio';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -27,12 +31,28 @@ const CORE_ASSETS = [
   './js/app.js'
 ];
 
+// v27 used a shared namespace. Copy only our full audio responses, never
+// delete the legacy bucket or use it to resolve documents/scripts.
+async function preserveAudio() {
+  const legacy = 'lingua-medica-v27';
+  if (!(await caches.has(legacy))) return;
+  const old = await caches.open(legacy);
+  const audio = await caches.open(AUDIO_CACHE);
+  for (const req of await old.keys()) {
+    if (!req.url.startsWith(SCOPE) || !new URL(req.url).pathname.includes('/audio/')) continue;
+    if (await audio.match(req)) continue;
+    const response = await old.match(req);
+    if (response && response.status === 200) await audio.put(req, response);
+  }
+}
+
 self.addEventListener('install', event => {
+  // A failed precache must leave the previous worker in service.
   event.waitUntil(
     caches.open(CACHE_NAME)
       .then(cache => cache.addAll(CORE_ASSETS))
+      .then(() => preserveAudio().catch(() => {}))
       .then(() => self.skipWaiting())
-      .catch(() => self.skipWaiting())
   );
 });
 
@@ -40,50 +60,47 @@ self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys()
       .then(keys => Promise.all(
-        keys.filter(k => k.startsWith('lingua-medica-') && k !== CACHE_NAME).map(k => caches.delete(k))
+        keys.filter(key => key.startsWith(PREFIX) && key !== CACHE_NAME &&
+          /^core-v\d+$/.test(key.slice(PREFIX.length))).map(key => caches.delete(key))
       ))
       .then(() => self.clients.claim())
   );
 });
 
+function fetchAndStore(event, name) {
+  const req = event.request;
+  return fetch(req).then(response => {
+    if (response.status === 200 && response.url.startsWith(SCOPE)) {
+      const copy = response.clone();
+      event.waitUntil(caches.open(name).then(cache => cache.put(req, copy)).catch(() => {}));
+    }
+    return response;
+  });
+}
+
 self.addEventListener('fetch', event => {
   const req = event.request;
-  if (req.method !== 'GET') return;
-  const url = new URL(req.url);
-  if (url.origin !== self.location.origin) return;
+  if (req.method !== 'GET' || !req.url.startsWith(SCOPE)) return;
 
-  // Audio requests: never intercept Range requests (needed for HTML5 seek), cache full 200 responses
-  if (url.pathname.includes('/audio/')) {
+  if (new URL(req.url).pathname.includes('/audio/')) {
     if (req.headers.has('range')) return;
     event.respondWith(
-      caches.match(req).then(cached => {
-        if (cached) return cached;
-        return fetch(req).then(resp => {
-          if (resp && resp.ok && resp.status === 200) {
-            const copy = resp.clone();
-            caches.open(CACHE_NAME).then(c => c.put(req, copy)).catch(() => {});
-          }
-          return resp;
-        });
-      })
+      caches.match(req, { cacheName: AUDIO_CACHE })
+        .then(cached => cached || fetchAndStore(event, AUDIO_CACHE))
     );
     return;
   }
 
-  // Network-first for core app files so updates propagate immediately; HTML fallback ONLY for navigations
+  // Network-first, with an HTML fallback only for navigations.
   event.respondWith(
-    fetch(req)
-      .then(resp => {
-        if (resp && resp.ok && resp.status === 200) {
-          const copy = resp.clone();
-          caches.open(CACHE_NAME).then(c => c.put(req, copy)).catch(() => {});
-        }
-        return resp;
-      })
-      .catch(() => caches.match(req).then(cached => {
-        if (cached) return cached;
-        if (req.mode === 'navigate') return caches.match('./index.html');
-        return Response.error();
-      }))
+    fetchAndStore(event, CACHE_NAME).catch(async () => {
+      const cache = await caches.open(CACHE_NAME);
+      const cached = await cache.match(req);
+      if (cached) return cached;
+      if (req.mode === 'navigate') {
+        return (await cache.match('./index.html')) || Response.error();
+      }
+      return Response.error();
+    })
   );
 });
