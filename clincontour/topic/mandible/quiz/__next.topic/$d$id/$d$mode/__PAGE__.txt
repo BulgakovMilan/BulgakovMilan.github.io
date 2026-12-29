@@ -6,10 +6,10 @@ e:"static/chunks/5318-96ef48bd882a9852.js"
 f:"static/chunks/2148-48ed81817c387654.js"
 10:"static/chunks/4380-95d305576db145e6.js"
 11:"static/chunks/3065-035edd248bd99e89.js"
-12:"static/chunks/6909-ccaf27909c4bcba6.js"
+12:"static/chunks/6909-bf7d154eeb3d335b.js"
 13:"static/chunks/829-a4eeed61b40a7cfe.js"
 14:"static/chunks/2212-d624662109e9e647.js"
-15:"static/chunks/app/topic/%5Bid%5D/%5Bmode%5D/page-b31cbb595f75cbc0.js"
+15:"static/chunks/app/topic/%5Bid%5D/%5Bmode%5D/page-5d77e3c93dcf33cc.js"
 16:I[82212,["998","$d","5318","$e","2148","$f","4380","$10","3065","$11","6909","$12","829","$13","2212","$14","812","$15"],"Quiz"]
 17:I[65894,[],"OutletBoundary"]
 18:"$Sreact.suspense"
@@ -25,7 +25,7 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 a:[["children",{"s":{"n":"mode","t":"d","k":"quiz","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
 8:[["children",{"s":{"n":"id","t":"d","k":"mandible","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"topic","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"КлинКонтур — учебная платформа для студентов МГУ"}],["$","meta","1",{"name":"description","content":"Независимая студенческая учебная платформа: медицинская латынь (Lingua Medica), анатомия 3D (в разработке) и закрытый справочник."}],["$","link","2",{"rel":"icon","href":"/clincontour/icon.svg?93b03bd292f1f8b2","type":"image/svg+xml","sizes":"any"}],["$","$L1f","3",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"u":"$@21","b":"i8r_33v1DB9h2-c14PDqk"}
+0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"КлинКонтур — учебная платформа для студентов МГУ"}],["$","meta","1",{"name":"description","content":"Независимая студенческая учебная платформа: медицинская латынь (Lingua Medica), анатомия 3D (в разработке) и закрытый справочник."}],["$","link","2",{"rel":"icon","href":"/clincontour/icon.svg?93b03bd292f1f8b2","type":"image/svg+xml","sizes":"any"}],["$","$L1f","3",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"u":"$@21","b":"5MGOC_JcOjsTtsVVoZt4V"}
 19:null
 21:true
 7:300

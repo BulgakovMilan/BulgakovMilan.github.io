@@ -1,7 +1,7 @@
 2:"$Sreact.fragment"
 3:I[48815,[],""]
 4:I[85139,[],""]
-a:"static/chunks/app/joints/page-3aa5c0f53d875de3.js"
+a:"static/chunks/app/joints/page-ee05ffc33594f361.js"
 b:"StaticRedirectClient"
 c:I[81469,["4162","$a"],"$b"]
 d:I[65894,[],"OutletBoundary"]
@@ -17,7 +17,7 @@ e:"$Sreact.suspense"
 9:["$","meta",null,{"httpEquiv":"refresh","content":"0;url=/clincontour/studio/joints/"}]
 8:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"container","style":{"padding":"3rem 1rem"},"children":[["$","noscript",null,{"children":"$9"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"window.location.replace(\"/clincontour/studio/joints/\" + window.location.search + window.location.hash);"}}],["$","$Lc",null,{"target":"/clincontour/studio/joints/","label":"Суставы и связки"}]]}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$7"}}]]
 1:[["children",{"s":"joints","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"КлинКонтур — учебная платформа для студентов МГУ"}],["$","meta","1",{"name":"description","content":"Независимая студенческая учебная платформа: медицинская латынь (Lingua Medica), анатомия 3D (в разработке) и закрытый справочник."}],["$","link","2",{"rel":"icon","href":"/clincontour/icon.svg?93b03bd292f1f8b2","type":"image/svg+xml","sizes":"any"}],["$","$L15","3",{}]]}]}],null]}],null]}],"p":"$@16","v":null,"s":"$7"}},"u":"$@17","b":"i8r_33v1DB9h2-c14PDqk"}
+0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"КлинКонтур — учебная платформа для студентов МГУ"}],["$","meta","1",{"name":"description","content":"Независимая студенческая учебная платформа: медицинская латынь (Lingua Medica), анатомия 3D (в разработке) и закрытый справочник."}],["$","link","2",{"rel":"icon","href":"/clincontour/icon.svg?93b03bd292f1f8b2","type":"image/svg+xml","sizes":"any"}],["$","$L15","3",{}]]}]}],null]}],null]}],"p":"$@16","v":null,"s":"$7"}},"u":"$@17","b":"5MGOC_JcOjsTtsVVoZt4V"}
 f:null
 17:true
 7:300

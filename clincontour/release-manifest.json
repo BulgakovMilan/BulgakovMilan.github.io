@@ -1,13 +1,11 @@
-{
+﻿{
+    "project":  "clincontour",
+    "directive":  "DOT-CLINCONTOUR-LESSON-UX-20261229-235524",
     "sourceRepo":  "03-Anatomy-Unified-Platform",
-    "unitTests":  "1075 pass / 0 fail / 6 skip",
-    "standaloneLinguaTouched":  false,
-    "prePublishVisualAudit":  "failures=0 across 320/360/393/768/820x1180/1180x820/1024/1440 light+dark + WebGL ready",
-    "publishedAt":  "2026-12-30T00:26:44+03:00",
-    "previousLivePagesSha":  "0678c9fb7bef1b79926c87ac757281f8ecd31d39",
-    "directive":  "DOT-CLINCONTOUR-CURRICULUM-IA-20261229-235026",
     "sourceBranch":  "feat/msu-unified-platform-20261229",
-    "previousSourceSha":  "1e2128aed164f44810ea12fa58f141f0f9533ae4",
-    "sourceSha":  "4cc25459130c476238836362dc4861a49d570355",
-    "preUnifiedRollbackSha":  "540822e9"
+    "sourceSha":  "b3734d9ad1aa73e1ca6f85826b625055eab27961",
+    "previousSourceSha":  "4cc25459130c476238836362dc4861a49d570355",
+    "previousLivePagesSha":  "77145715996e56c67c7c0ca04dd5166921b9f91c",
+    "publishedAt":  "2026-12-30T01:24:15.3690679+03:00",
+    "standaloneLinguaMedicaUntouched":  true
 }
