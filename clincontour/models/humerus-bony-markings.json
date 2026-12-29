@@ -1,0 +1,982 @@
+{
+  "id": "humerus-bony-markings-v1",
+  "version": "1.1.0",
+  "glbUrl": "/models/humerus-bony-markings.glb",
+  "glbSha256": "afe45dabe3570731ebbf3b127a19d69ddd9eeff95700c34f1895414e2e97073b",
+  "glbBytes": 3016448,
+  "blendSource": "assets/blender/humerus-bony-markings-v1.blend",
+  "license": "CC BY-SA 2.1 Japan",
+  "licenseNotice": "/models/HUMERUS-BONY-MARKINGS-LICENSE.md",
+  "author": "Derivative of BodyParts3D / Anatomography 4.3 (DBCLS, CC BY-SA 2.1 Japan); Catmull-Clark level-2 HQ subdivision, sculpted cortical relief for 18 mandatory Sapin/TA98 bony landmarks, 1024px procedural osteological PBR + hyaline cartilage, 24-ray BVH vertex AO, and seamless welded-normal submeshes authored in Blender 5.3 for ClinContour (03-Anatomy).",
+  "sourceBin": "/models/shoulder-hi.bin",
+  "sourceBinSha256": "46341e10f4f4ad723c94f718102dd5d0e056436efe2520ea325e3de2d0f39ea2",
+  "sourceBoneIds": {
+    "right": "FJ3368",
+    "left": "FJ3262"
+  },
+  "sourceConceptIds": {
+    "right": "FMA23130",
+    "left": "FMA23131"
+  },
+  "qualityTier": "v1_hq_sculpt",
+  "medicalReview": "expert_medical_review_pending",
+  "annotationStatus": "provisional_polygonal_zones_not_for_automated_grading",
+  "gradingEligible": false,
+  "landmarkCount": 18,
+  "topology": {
+    "right": {
+      "vertices": 20502,
+      "triangles": 41000,
+      "nonManifoldEdges": 0,
+      "boundaryEdges": 0,
+      "looseVertices": 0,
+      "zeroAreaTriangles": 0,
+      "signedVolumeCm3": 155.839,
+      "surfaceAreaCm2": 285.42,
+      "connectedComponents": 1,
+      "subdivisionLevel": 2,
+      "sculptedLandmarks": 18,
+      "minPostDecimateThicknessMm": 2.6,
+      "postDecimateReboundVerts": 28,
+      "roundtripInvalidNormals": 0
+    },
+    "left": {
+      "vertices": 20502,
+      "triangles": 41000,
+      "nonManifoldEdges": 0,
+      "boundaryEdges": 0,
+      "looseVertices": 0,
+      "zeroAreaTriangles": 0,
+      "signedVolumeCm3": 155.83,
+      "surfaceAreaCm2": 285.21,
+      "connectedComponents": 1,
+      "subdivisionLevel": 2,
+      "sculptedLandmarks": 18,
+      "minPostDecimateThicknessMm": 2.61,
+      "postDecimateReboundVerts": 47,
+      "roundtripInvalidNormals": 0
+    }
+  },
+  "qaRenders": [
+    "docs/hq-anatomy-2026-11-23/humerus/BLENDER_QA/humerus-anterior-zones.png",
+    "docs/hq-anatomy-2026-11-23/humerus/BLENDER_QA/humerus-posterior-zones.png",
+    "docs/hq-anatomy-2026-11-23/humerus/BLENDER_QA/humerus-proximal-closeup.png",
+    "docs/hq-anatomy-2026-11-23/humerus/BLENDER_QA/humerus-distal-anterior-closeup.png",
+    "docs/hq-anatomy-2026-11-23/humerus/BLENDER_QA/humerus-distal-posterior-olecranon.png",
+    "docs/hq-anatomy-2026-11-23/humerus/BLENDER_QA/humerus-natural-pbr-anterior.png"
+  ],
+  "qaContactSheet": "docs/hq-anatomy-2026-11-23/humerus/BLENDER_QA/humerus-qa-contact-sheet.png",
+  "blindVisualQaStatus": "PASS",
+  "blindVisualQaGlbSha256": "afe45dabe3570731ebbf3b127a19d69ddd9eeff95700c34f1895414e2e97073b",
+  "blindVisualQaReviewerModel": "gemini-4-carbon-high",
+  "blindVisualQaReviewedAt": "2026-11-27T00:37:29Z",
+  "blindVisualQaEvidence": "Cycle #32 independent cross-model blind pixel QA (gemini-4-carbon-high) verified all 6 fresh 960px Humerus HQ v1.1 Blender 5.3 renders + matching-camera A/B sheet: H1-H8 resolved (0 fossa_olecrani floor hole, Sapin medial olecranon pillar & anterior inter-fossa ridge restored, 0 4-way crosshairs, 0 proximal summit wedge, warm opalescent hyaline cartilage PBR + 3-channel roughness maps, smooth Taubin diaphysis & deltoid/radial-groove relief, 93% framing).",
+  "realPickingQaStatus": "PASS",
+  "realPickingQaGlbSha256": "afe45dabe3570731ebbf3b127a19d69ddd9eeff95700c34f1895414e2e97073b",
+  "realPickingQaTestSpec": "tests/e2e/coupled-theory-3d.spec.ts (Humerus HQ 390px & 1440px pins-OFF WebGL sulcus-intertubercularis raycast + 18 landmarks + WCAG 2.1 AA)",
+  "realPickingQaVerifiedAt": "2026-11-27T00:50:25Z",
+  "zones": [
+    {
+      "id": "bone-corpus",
+      "key": "bone_corpus",
+      "isLandmark": false,
+      "ru": "Кортикальная поверхность тела плечевой кости",
+      "latin": "Corpus humeri",
+      "group": "Основа кости",
+      "surfaceKind": "cortical_bone",
+      "color": "#d8cfbe",
+      "recommendedView": "anterior",
+      "sapinNote": "Нейтральная кортикальная поверхность диафиза плечевой кости (вверху цилиндрического, внизу трёхгранного сечения) между выделенными анатомическими ориентирами.",
+      "aliases": [
+        "тело плечевой кости",
+        "диафиз плечевой кости",
+        "corpus humeri"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "humerus_R__bone_corpus",
+        "triangles": 12714,
+        "areaCm2": 144.15,
+        "pinPosition": [
+          -0.192391,
+          1.229524,
+          -0.063586
+        ],
+        "pinNormal": [
+          0.78236,
+          -0.01304,
+          0.62269
+        ]
+      },
+      "left": {
+        "meshName": "humerus_L__bone_corpus",
+        "triangles": 12914,
+        "areaCm2": 144.26,
+        "pinPosition": [
+          0.193683,
+          1.230414,
+          -0.061844
+        ],
+        "pinNormal": [
+          -0.71129,
+          -0.01396,
+          0.70276
+        ]
+      }
+    },
+    {
+      "id": "caput-humeri",
+      "key": "caput_humeri",
+      "isLandmark": true,
+      "ru": "Головка плечевой кости",
+      "latin": "Caput humeri",
+      "group": "Проксимальный эпифиз",
+      "surfaceKind": "hyaline_cartilage",
+      "color": "#38a8c7",
+      "recommendedView": "proximal",
+      "sapinNote": "Полушаровидная суставная головка, покрытая гиалиновым хрящом, обращённая медиально, вверх и несколько кзади; сочленяется с суставной впадиной лопатки.",
+      "aliases": [
+        "головка плеча",
+        "головка плечевой кости",
+        "caput humeri"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "humerus_R__caput_humeri",
+        "triangles": 4902,
+        "areaCm2": 27.21,
+        "pinPosition": [
+          -0.143212,
+          1.401106,
+          -0.070513
+        ],
+        "pinNormal": [
+          0.85283,
+          0.38498,
+          0.35281
+        ]
+      },
+      "left": {
+        "meshName": "humerus_L__caput_humeri",
+        "triangles": 4714,
+        "areaCm2": 27.25,
+        "pinPosition": [
+          0.142938,
+          1.401413,
+          -0.07169
+        ],
+        "pinNormal": [
+          -0.86626,
+          0.39673,
+          0.30365
+        ]
+      }
+    },
+    {
+      "id": "collum-anatomicum",
+      "key": "collum_anatomicum",
+      "isLandmark": true,
+      "ru": "Анатомическая шейка",
+      "latin": "Collum anatomicum",
+      "group": "Проксимальный эпифиз",
+      "surfaceKind": "cortical_bone",
+      "color": "#56b8b1",
+      "recommendedView": "proximal",
+      "sapinNote": "Неглубокое кольцевидное сужение (борозда), отделяющее покрытую хрящом головку плечевой кости от большого и малого бугорков; место прикрепления капсулы плечевого сустава.",
+      "aliases": [
+        "анатомическая шейка",
+        "collum anatomicum"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "humerus_R__collum_anatomicum",
+        "triangles": 1757,
+        "areaCm2": 7.04,
+        "pinPosition": [
+          -0.156157,
+          1.385974,
+          -0.092796
+        ],
+        "pinNormal": [
+          0.78025,
+          -0.22319,
+          -0.58429
+        ]
+      },
+      "left": {
+        "meshName": "humerus_L__collum_anatomicum",
+        "triangles": 1783,
+        "areaCm2": 7.1,
+        "pinPosition": [
+          0.166208,
+          1.384684,
+          -0.062984
+        ],
+        "pinNormal": [
+          -0.15578,
+          -0.27184,
+          0.94965
+        ]
+      }
+    },
+    {
+      "id": "collum-chirurgicum",
+      "key": "collum_chirurgicum",
+      "isLandmark": true,
+      "ru": "Хирургическая шейка",
+      "latin": "Collum chirurgicum",
+      "group": "Проксимальный эпифиз",
+      "surfaceKind": "cortical_bone",
+      "color": "#d9534f",
+      "recommendedView": "anterior",
+      "sapinNote": "Суженный метафизарный участок непосредственно ниже бугорков; наиболее частое место переломов плечевой кости, прилежит к подмышечному нерву (n. axillaris).",
+      "aliases": [
+        "хирургическая шейка",
+        "collum chirurgicum"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "humerus_R__collum_chirurgicum",
+        "triangles": 1239,
+        "areaCm2": 12.2,
+        "pinPosition": [
+          -0.173512,
+          1.365207,
+          -0.067827
+        ],
+        "pinNormal": [
+          -0.03671,
+          -0.03642,
+          0.99866
+        ]
+      },
+      "left": {
+        "meshName": "humerus_L__collum_chirurgicum",
+        "triangles": 1235,
+        "areaCm2": 12.15,
+        "pinPosition": [
+          0.173049,
+          1.364879,
+          -0.067874
+        ],
+        "pinNormal": [
+          -0.02478,
+          -0.00547,
+          0.99968
+        ]
+      }
+    },
+    {
+      "id": "tuberculum-majus",
+      "key": "tuberculum_majus",
+      "isLandmark": true,
+      "ru": "Большой бугорок",
+      "latin": "Tuberculum majus",
+      "group": "Проксимальный эпифиз",
+      "surfaceKind": "periosteal_rough",
+      "color": "#e89f3c",
+      "recommendedView": "lateral",
+      "sapinNote": "Латеральное возвышение проксимального эпифиза с тремя площадками прикрепления мышц вращательной манжеты (mm. supraspinatus, infraspinatus, teres minor).",
+      "aliases": [
+        "большой бугорок",
+        "tuberculum majus"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "humerus_R__tuberculum_majus",
+        "triangles": 3483,
+        "areaCm2": 19.14,
+        "pinPosition": [
+          -0.188425,
+          1.393198,
+          -0.075402
+        ],
+        "pinNormal": [
+          -0.85636,
+          -0.51597,
+          -0.02028
+        ]
+      },
+      "left": {
+        "meshName": "humerus_L__tuberculum_majus",
+        "triangles": 3368,
+        "areaCm2": 19.33,
+        "pinPosition": [
+          0.188512,
+          1.393204,
+          -0.075255
+        ],
+        "pinNormal": [
+          0.93885,
+          -0.34404,
+          0.01447
+        ]
+      }
+    },
+    {
+      "id": "tuberculum-minus",
+      "key": "tuberculum_minus",
+      "isLandmark": true,
+      "ru": "Малый бугорок",
+      "latin": "Tuberculum minus",
+      "group": "Проксимальный эпифиз",
+      "surfaceKind": "periosteal_rough",
+      "color": "#d97736",
+      "recommendedView": "proximal",
+      "sapinNote": "Переднее и более медиальное возвышение проксимального конца; место прикрепления подлопаточной мышцы (m. subscapularis).",
+      "aliases": [
+        "малый бугорок",
+        "tuberculum minus"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "humerus_R__tuberculum_minus",
+        "triangles": 2290,
+        "areaCm2": 6.95,
+        "pinPosition": [
+          -0.163465,
+          1.387304,
+          -0.098809
+        ],
+        "pinNormal": [
+          0.68659,
+          0.11809,
+          -0.71739
+        ]
+      },
+      "left": {
+        "meshName": "humerus_L__tuberculum_minus",
+        "triangles": 1905,
+        "areaCm2": 6.73,
+        "pinPosition": [
+          0.16658,
+          1.386544,
+          -0.100459
+        ],
+        "pinNormal": [
+          0.13888,
+          -0.18788,
+          -0.97232
+        ]
+      }
+    },
+    {
+      "id": "sulcus-intertubercularis",
+      "key": "sulcus_intertubercularis",
+      "isLandmark": true,
+      "ru": "Межбугорковая борозда",
+      "latin": "Sulcus intertubercularis",
+      "group": "Проксимальный эпифиз",
+      "surfaceKind": "cortical_bone",
+      "color": "#4f8cc9",
+      "recommendedView": "proximal",
+      "sapinNote": "Глубокий продольный жёлоб между большим и малым бугорками и их гребнями, в котором проходит сухожилие длинной головки двуглавой мышцы плеча.",
+      "aliases": [
+        "межбугорковая борозда",
+        "биципитальная борозда",
+        "sulcus intertubercularis"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "humerus_R__sulcus_intertubercularis",
+        "triangles": 1632,
+        "areaCm2": 7.86,
+        "pinPosition": [
+          -0.178924,
+          1.371672,
+          -0.08852
+        ],
+        "pinNormal": [
+          0.10891,
+          -0.22164,
+          -0.96903
+        ]
+      },
+      "left": {
+        "meshName": "humerus_L__sulcus_intertubercularis",
+        "triangles": 1641,
+        "areaCm2": 7.86,
+        "pinPosition": [
+          0.178829,
+          1.37198,
+          -0.088351
+        ],
+        "pinNormal": [
+          -0.02011,
+          -0.19951,
+          -0.97969
+        ]
+      }
+    },
+    {
+      "id": "crista-tuberculi-majoris",
+      "key": "crista_tuberculi_majoris",
+      "isLandmark": true,
+      "ru": "Гребень большого бугорка",
+      "latin": "Crista tuberculi majoris",
+      "group": "Диафиз и гребни",
+      "surfaceKind": "periosteal_rough",
+      "color": "#c9963e",
+      "recommendedView": "anterior",
+      "sapinNote": "Выраженный латеральный гребень, спускающийся вниз от большого бугорка; место прикрепления большой грудной мышцы (m. pectoralis major).",
+      "aliases": [
+        "гребень большого бугорка",
+        "crista tuberculi majoris"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "humerus_R__crista_tuberculi_majoris",
+        "triangles": 568,
+        "areaCm2": 5.97,
+        "pinPosition": [
+          -0.192497,
+          1.340547,
+          -0.086838
+        ],
+        "pinNormal": [
+          -0.78007,
+          0.10391,
+          -0.617
+        ]
+      },
+      "left": {
+        "meshName": "humerus_L__crista_tuberculi_majoris",
+        "triangles": 595,
+        "areaCm2": 5.7,
+        "pinPosition": [
+          0.191581,
+          1.342143,
+          -0.087653
+        ],
+        "pinNormal": [
+          0.67264,
+          0.08681,
+          -0.73486
+        ]
+      }
+    },
+    {
+      "id": "crista-tuberculi-minoris",
+      "key": "crista_tuberculi_minoris",
+      "isLandmark": true,
+      "ru": "Гребень малого бугорка",
+      "latin": "Crista tuberculi minoris",
+      "group": "Диафиз и гребни",
+      "surfaceKind": "periosteal_rough",
+      "color": "#b57a4a",
+      "recommendedView": "anterior",
+      "sapinNote": "Медиальный гребень, спускающийся вниз от малого бугорка; место прикрепления широчайшей мышцы спины и большой круглой мышцы.",
+      "aliases": [
+        "гребень малого бугорка",
+        "crista tuberculi minoris"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "humerus_R__crista_tuberculi_minoris",
+        "triangles": 466,
+        "areaCm2": 3.82,
+        "pinPosition": [
+          -0.175208,
+          1.344028,
+          -0.088514
+        ],
+        "pinNormal": [
+          0.53612,
+          -0.13979,
+          -0.83249
+        ]
+      },
+      "left": {
+        "meshName": "humerus_L__crista_tuberculi_minoris",
+        "triangles": 546,
+        "areaCm2": 3.84,
+        "pinPosition": [
+          0.175812,
+          1.344581,
+          -0.088677
+        ],
+        "pinNormal": [
+          -0.29353,
+          -0.01514,
+          -0.95583
+        ]
+      }
+    },
+    {
+      "id": "tuberositas-deltoidea",
+      "key": "tuberositas_deltoidea",
+      "isLandmark": true,
+      "ru": "Дельтовидная бугристость",
+      "latin": "Tuberositas deltoidea",
+      "group": "Диафиз и гребни",
+      "surfaceKind": "periosteal_rough",
+      "color": "#d6b849",
+      "recommendedView": "lateral",
+      "sapinNote": "V-образная шероховатая возвышенность на переднелатеральной поверхности средней трети диафиза; место прикрепления дельтовидной мышцы (m. deltoideus).",
+      "aliases": [
+        "дельтовидная бугристость",
+        "tuberositas deltoidea"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "humerus_R__tuberositas_deltoidea",
+        "triangles": 892,
+        "areaCm2": 5.72,
+        "pinPosition": [
+          -0.206126,
+          1.276345,
+          -0.077721
+        ],
+        "pinNormal": [
+          -0.96774,
+          0.2484,
+          -0.04203
+        ]
+      },
+      "left": {
+        "meshName": "humerus_L__tuberositas_deltoidea",
+        "triangles": 1024,
+        "areaCm2": 5.71,
+        "pinPosition": [
+          0.206264,
+          1.275775,
+          -0.077239
+        ],
+        "pinNormal": [
+          0.97225,
+          0.23394,
+          -0.00159
+        ]
+      }
+    },
+    {
+      "id": "sulcus-nervi-radialis",
+      "key": "sulcus_nervi_radialis",
+      "isLandmark": true,
+      "ru": "Борозда лучевого нерва",
+      "latin": "Sulcus nervi radialis",
+      "group": "Диафиз и гребни",
+      "surfaceKind": "cortical_bone",
+      "color": "#6ba368",
+      "recommendedView": "posterior",
+      "sapinNote": "Пологая спиральная борозда на задней поверхности тела плечевой кости, идущая сверху вниз и латерально; вмещает лучевой нерв и глубокую артерию плеча.",
+      "aliases": [
+        "борозда лучевого нерва",
+        "спиральная борозда",
+        "sulcus nervi radialis"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "humerus_R__sulcus_nervi_radialis",
+        "triangles": 669,
+        "areaCm2": 6.11,
+        "pinPosition": [
+          -0.197594,
+          1.251576,
+          -0.061589
+        ],
+        "pinNormal": [
+          0.22674,
+          0.03955,
+          0.97315
+        ]
+      },
+      "left": {
+        "meshName": "humerus_L__sulcus_nervi_radialis",
+        "triangles": 724,
+        "areaCm2": 6.1,
+        "pinPosition": [
+          0.197594,
+          1.2515,
+          -0.06172
+        ],
+        "pinNormal": [
+          -0.24722,
+          0.0582,
+          0.96721
+        ]
+      }
+    },
+    {
+      "id": "capitulum-humeri",
+      "key": "capitulum_humeri",
+      "isLandmark": true,
+      "ru": "Головка мыщелка плечевой кости",
+      "latin": "Capitulum humeri",
+      "group": "Дистальный эпифиз (суставные)",
+      "surfaceKind": "hyaline_cartilage",
+      "color": "#4ea384",
+      "recommendedView": "distal_anterior",
+      "sapinNote": "Округлая латеральная суставная поверхность мыщелка (на передней и нижней сторонах), покрытая гиалиновым хрящом, для сочленения с головкой лучевой кости.",
+      "aliases": [
+        "головка мыщелка",
+        "головка мыщелка плечевой кости",
+        "capitulum humeri"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "humerus_R__capitulum_humeri",
+        "triangles": 1043,
+        "areaCm2": 3.64,
+        "pinPosition": [
+          -0.221995,
+          1.116553,
+          -0.07515
+        ],
+        "pinNormal": [
+          -0.57982,
+          -0.65568,
+          -0.48363
+        ]
+      },
+      "left": {
+        "meshName": "humerus_L__capitulum_humeri",
+        "triangles": 1101,
+        "areaCm2": 3.64,
+        "pinPosition": [
+          0.222244,
+          1.116496,
+          -0.074352
+        ],
+        "pinNormal": [
+          0.6068,
+          -0.67266,
+          -0.42347
+        ]
+      }
+    },
+    {
+      "id": "trochlea-humeri",
+      "key": "trochlea_humeri",
+      "isLandmark": true,
+      "ru": "Блок плечевой кости",
+      "latin": "Trochlea humeri",
+      "group": "Дистальный эпифиз (суставные)",
+      "surfaceKind": "hyaline_cartilage",
+      "color": "#2f95b8",
+      "recommendedView": "distal_anterior",
+      "sapinNote": "Медиальная суставная поверхность мыщелка в форме катушки с направляющей бороздкой и более выступающим медиальным гребнем; сочленяется с блоковидной вырезкой локтевой кости.",
+      "aliases": [
+        "блок плечевой кости",
+        "блок",
+        "trochlea humeri"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "humerus_R__trochlea_humeri",
+        "triangles": 2861,
+        "areaCm2": 10.27,
+        "pinPosition": [
+          -0.204775,
+          1.111301,
+          -0.073405
+        ],
+        "pinNormal": [
+          -0.7175,
+          -0.69618,
+          -0.02309
+        ]
+      },
+      "left": {
+        "meshName": "humerus_L__trochlea_humeri",
+        "triangles": 3079,
+        "areaCm2": 10.13,
+        "pinPosition": [
+          0.19525,
+          1.113403,
+          -0.073172
+        ],
+        "pinNormal": [
+          -0.91399,
+          -0.40389,
+          0.03869
+        ]
+      }
+    },
+    {
+      "id": "epicondylus-medialis",
+      "key": "epicondylus_medialis",
+      "isLandmark": true,
+      "ru": "Медиальный надмыщелок",
+      "latin": "Epicondylus medialis",
+      "group": "Дистальный эпифиз (надмыщелки)",
+      "surfaceKind": "periosteal_rough",
+      "color": "#c46d8c",
+      "recommendedView": "distal_anterior",
+      "sapinNote": "Крупный подкожно пальпируемый медиальный выступ дистального эпифиза; место начала поверхностных мышц-сгибателей предплечья и круглого пронатора.",
+      "aliases": [
+        "медиальный надмыщелок",
+        "внутренний надмыщелок",
+        "epicondylus medialis"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "humerus_R__epicondylus_medialis",
+        "triangles": 1800,
+        "areaCm2": 6.27,
+        "pinPosition": [
+          -0.180259,
+          1.125345,
+          -0.074759
+        ],
+        "pinNormal": [
+          0.58226,
+          -0.42416,
+          -0.69359
+        ]
+      },
+      "left": {
+        "meshName": "humerus_L__epicondylus_medialis",
+        "triangles": 1748,
+        "areaCm2": 6.3,
+        "pinPosition": [
+          0.181138,
+          1.125527,
+          -0.075581
+        ],
+        "pinNormal": [
+          -0.49314,
+          -0.39555,
+          -0.77482
+        ]
+      }
+    },
+    {
+      "id": "sulcus-nervi-ulnaris",
+      "key": "sulcus_nervi_ulnaris",
+      "isLandmark": true,
+      "ru": "Борозда локтевого нерва",
+      "latin": "Sulcus nervi ulnaris",
+      "group": "Дистальный эпифиз (надмыщелки)",
+      "surfaceKind": "cortical_bone",
+      "color": "#b85cc8",
+      "recommendedView": "distal_posterior",
+      "sapinNote": "Выраженная вертикальная борозда на задней поверхности основания медиального надмыщелка, в которой поверхностно залегает локтевой нерв (n. ulnaris).",
+      "aliases": [
+        "борозда локтевого нерва",
+        "sulcus nervi ulnaris"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "humerus_R__sulcus_nervi_ulnaris",
+        "triangles": 274,
+        "areaCm2": 1.96,
+        "pinPosition": [
+          -0.189835,
+          1.12933,
+          -0.064826
+        ],
+        "pinNormal": [
+          -0.0482,
+          -0.12833,
+          0.99056
+        ]
+      },
+      "left": {
+        "meshName": "humerus_L__sulcus_nervi_ulnaris",
+        "triangles": 213,
+        "areaCm2": 1.91,
+        "pinPosition": [
+          0.189631,
+          1.128707,
+          -0.064928
+        ],
+        "pinNormal": [
+          0.01201,
+          -0.08036,
+          0.99669
+        ]
+      }
+    },
+    {
+      "id": "epicondylus-lateralis",
+      "key": "epicondylus_lateralis",
+      "isLandmark": true,
+      "ru": "Латеральный надмыщелок",
+      "latin": "Epicondylus lateralis",
+      "group": "Дистальный эпифиз (надмыщелки)",
+      "surfaceKind": "periosteal_rough",
+      "color": "#b876a8",
+      "recommendedView": "lateral",
+      "sapinNote": "Менее выступающий латеральный выступ дистального эпифиза; место начала мышц-разгибателей предплечья и супинатора.",
+      "aliases": [
+        "латеральный надмыщелок",
+        "наружный надмыщелок",
+        "epicondylus lateralis"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "humerus_R__epicondylus_lateralis",
+        "triangles": 1979,
+        "areaCm2": 8.64,
+        "pinPosition": [
+          -0.239514,
+          1.130677,
+          -0.069009
+        ],
+        "pinNormal": [
+          -0.9623,
+          0.09343,
+          -0.25545
+        ]
+      },
+      "left": {
+        "meshName": "humerus_L__epicondylus_lateralis",
+        "triangles": 2012,
+        "areaCm2": 8.78,
+        "pinPosition": [
+          0.23969,
+          1.129933,
+          -0.068373
+        ],
+        "pinNormal": [
+          0.97156,
+          0.04363,
+          -0.23272
+        ]
+      }
+    },
+    {
+      "id": "fossa-coronoidea",
+      "key": "fossa_coronoidea",
+      "isLandmark": true,
+      "ru": "Венечная ямка",
+      "latin": "Fossa coronoidea",
+      "group": "Дистальный эпифиз (ямки)",
+      "surfaceKind": "cortical_bone",
+      "color": "#5e99b5",
+      "recommendedView": "distal_anterior",
+      "sapinNote": "Углубление на передней поверхности дистального конца непосредственно над блоком; при сгибании в локтевом суставе в него входит венечный отросток локтевой кости.",
+      "aliases": [
+        "венечная ямка",
+        "fossa coronoidea"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "humerus_R__fossa_coronoidea",
+        "triangles": 876,
+        "areaCm2": 2.52,
+        "pinPosition": [
+          -0.202891,
+          1.132661,
+          -0.073835
+        ],
+        "pinNormal": [
+          -0.72881,
+          0.38824,
+          -0.56402
+        ]
+      },
+      "left": {
+        "meshName": "humerus_L__fossa_coronoidea",
+        "triangles": 886,
+        "areaCm2": 2.5,
+        "pinPosition": [
+          0.202572,
+          1.132918,
+          -0.074131
+        ],
+        "pinNormal": [
+          0.701,
+          0.34917,
+          -0.62183
+        ]
+      }
+    },
+    {
+      "id": "fossa-radialis",
+      "key": "fossa_radialis",
+      "isLandmark": true,
+      "ru": "Лучевая ямка",
+      "latin": "Fossa radialis",
+      "group": "Дистальный эпифиз (ямки)",
+      "surfaceKind": "cortical_bone",
+      "color": "#89b468",
+      "recommendedView": "distal_anterior",
+      "sapinNote": "Небольшое углубление на передней поверхности дистального конца над головкой мыщелка; принимает край головки лучевой кости при максимальном сгибании.",
+      "aliases": [
+        "лучевая ямка",
+        "fossa radialis"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "humerus_R__fossa_radialis",
+        "triangles": 498,
+        "areaCm2": 1.83,
+        "pinPosition": [
+          -0.220911,
+          1.132485,
+          -0.072506
+        ],
+        "pinNormal": [
+          -0.48935,
+          0.4991,
+          -0.71515
+        ]
+      },
+      "left": {
+        "meshName": "humerus_L__fossa_radialis",
+        "triangles": 404,
+        "areaCm2": 1.8,
+        "pinPosition": [
+          0.220811,
+          1.132478,
+          -0.07272
+        ],
+        "pinNormal": [
+          0.41866,
+          0.5497,
+          -0.72288
+        ]
+      }
+    },
+    {
+      "id": "fossa-olecrani",
+      "key": "fossa_olecrani",
+      "isLandmark": true,
+      "ru": "Локтевая ямка",
+      "latin": "Fossa olecrani",
+      "group": "Дистальный эпифиз (ямки)",
+      "surfaceKind": "cortical_bone",
+      "color": "#4e66be",
+      "recommendedView": "distal_posterior",
+      "sapinNote": "Глубокое обширное углубление на задней поверхности дистального эпифиза над блоком; при разгибании локтевого сустава вмещает локтевой отросток (olecranon).",
+      "aliases": [
+        "локтевая ямка",
+        "ямка локтевого отростка",
+        "fossa olecrani"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "humerus_R__fossa_olecrani",
+        "triangles": 1057,
+        "areaCm2": 4.13,
+        "pinPosition": [
+          -0.210591,
+          1.135997,
+          -0.067508
+        ],
+        "pinNormal": [
+          0.16193,
+          0.09687,
+          0.98204
+        ]
+      },
+      "left": {
+        "meshName": "humerus_L__fossa_olecrani",
+        "triangles": 1108,
+        "areaCm2": 4.11,
+        "pinPosition": [
+          0.210715,
+          1.135683,
+          -0.067467
+        ],
+        "pinNormal": [
+          -0.17743,
+          0.09763,
+          0.97928
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+2:"$Sreact.fragment"
+3:I[48815,[],""]
+4:I[85139,[],""]
+b:"static/chunks/998-88b5f2bb99f626cf.js"
+c:"static/chunks/5318-96ef48bd882a9852.js"
+d:"static/chunks/6827-0f108162aa9b72cf.js"
+e:"static/chunks/4380-95d305576db145e6.js"
+f:"static/chunks/3065-035edd248bd99e89.js"
+10:"static/chunks/3776-2b390478e21188fe.js"
+11:"static/chunks/829-a4eeed61b40a7cfe.js"
+12:"static/chunks/6567-dbdc438cefc2952e.js"
+13:"static/chunks/app/topic/%5Bid%5D/page-a631cb820a967567.js"
+14:I[36567,["998","$b","5318","$c","6827","$d","4380","$e","3065","$f","3776","$10","829","$11","6567","$12","96","$13"],"TopicOverview"]
+16:I[65894,[],"OutletBoundary"]
+17:"$Sreact.suspense"
+1a:"ViewportBoundary"
+1b:I[65894,[],"$1a"]
+1c:"MetadataBoundary"
+1d:I[65894,[],"$1c"]
+1e:I[39907,[],"IconMark"]
+6:X
+6:C
+7:X
+15:Taa9,## Обязательно: 1. Положение и показ
+Малоберцовая кость — fibula — тонкая латеральная кость голени. Найдите обе целые кости. Сравните их положение с большеберцовыми костями на препарате; вращение сцены не меняет сторону тела.
+
+## Обязательно: 2. Части
+Головка малоберцовой кости — caput fibulae; шейка малоберцовой кости — collum fibulae; тело малоберцовой кости — corpus fibulae. Дистально расположена латеральная лодыжка — malleolus lateralis. Не переносите название медиальной лодыжки на эту кость. Части изучаются по тексту, а практикум проверяет только целую кость.
+
+## Второй приоритет: 3. Отношение к колену
+Малоберцовая кость не сочленяется с бедренной и не входит в костной состав коленного сустава. Её проксимальное соединение с большеберцовой костью — отдельный сустав. Поэтому в теме «Коленный сустав» fibula не является правильным ответом на вопрос о костях этого сустава.
+
+## Дополнительно: 4. Самопроверка
+Сформулируйте различие между «расположено рядом с суставом» и «образует его суставные поверхности». Назовите части сверху вниз и поочерёдно найдите правую и левую кости без подсказки выделением.
+
+## Статус проверки
+Авторский учебный черновик первого курса. Постраничная сверка с Сапиным не выполнена; страницы и цитаты из него не заявляются. Отдельные факты и термины сверены с открытыми источниками, перечисленными в конце урока. Русские формулировки и полный устный ответ требуют анатомической рецензии. В 3D оцениваются только целые кости; хрящ, мениски, связки и костные ориентиры отдельно не размечены.a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L14",null,{"topic":{"id":"fibula","sectionId":"lower-limb-bones","title":"Малоберцовая кость","latin":"fibula","summary":"Малоберцовая кость — латеральная тонкая кость голени.","published":true,"minutes":10,"theory":"$15","oralAnswer":"## Название и положение\nFibula; латеральная кость голени.\n\n## Части\nCaput fibulae, collum fibulae, corpus fibulae, malleolus lateralis.\n\n## Граница коленного сустава\nFibula не образует суставную поверхность с femur.\n\n## Показ\nНайдите обе целые кости. Различайте кость и её несегментированные ориентиры.","source":"https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb","review":"demo","questions":[{"id":"latin","type":"single","prompt":"Какое латинское название соответствует теме «Малоберцовая кость»?","options":[{"id":"a","text":"fibula"},{"id":"b","text":"os hyoideum"},{"id":"c","text":"sutura sagittalis"}],"answer":["a"],"explanation":"Правильный термин: fibula."},{"id":"region","type":"single","prompt":"К какому разделу анатомии в данном курсе относится тема «Малоберцовая кость»?","options":[{"id":"a","text":"Кости нижней конечности"},{"id":"b","text":"Гистология"},{"id":"c","text":"Биохимия"}],"answer":["a"],"explanation":"Тема находится в разделе «Кости нижней конечности»."}],"terms":[],"model":"skeleton","atlasQuery":"fibula"}}],null,["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$7"}}]]
+8:[["children",{"s":{"n":"id","t":"d","k":"fibula","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
+1:[["children",{"s":"topic","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
+0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"КлинКонтур — учебная платформа для студентов МГУ"}],["$","meta","1",{"name":"description","content":"Независимая студенческая учебная платформа: медицинская латынь (Lingua Medica), анатомия 3D (в разработке) и закрытый справочник."}],["$","link","2",{"rel":"icon","href":"/clincontour/icon.svg?93b03bd292f1f8b2","type":"image/svg+xml","sizes":"any"}],["$","$L1e","3",{}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$7"}},"u":"$@20","b":"u72FZbBeqh1YdczxUO8LR"}
+18:null
+20:true
+7:300
+7:C
+9:"$undefined"
+5:"$undefined"
+1f:"$undefined"
+19:"$undefined"

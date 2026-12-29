@@ -1,0 +1,1840 @@
+{
+  "id": "scapula-bony-markings-v2",
+  "version": "2.0.0",
+  "qualityTier": "v2_hq_sculpt",
+  "glbUrl": "/models/scapula-bony-markings.glb",
+  "glbSha256": "6f3568ddfd82d80303cc5957cee971050d430c62961c1a27b2154989eb82bca3",
+  "glbBytes": 5404312,
+  "blendSource": "assets/blender/scapula-bony-markings-v2.blend",
+  "license": "CC BY-SA 2.1 Japan",
+  "licenseNotice": "/models/SCAPULA-BONY-MARKINGS-LICENSE.md",
+  "author": "Derivative of BodyParts3D / Anatomography 4.3 (DBCLS, CC BY-SA 2.1 Japan); Catmull-Clark HQ refinement (~50k tris/side), BVH thin-blade safety guard, sculpted relief for all 20 Sapin/TA98 bony landmarks, 17 toggleable 3D Origo/Insertio muscle attachment overlays, isotropic 1024px cortical bone & glossy hyaline glenoid cartilage PBR, and 24-ray BVH vertex AO COLOR_0 authored in Blender 5.3 for ClinContour (03-Anatomy).",
+  "sourceBin": "/models/shoulder-hi.bin",
+  "sourceBinSha256": "46341e10f4f4ad723c94f718102dd5d0e056436efe2520ea325e3de2d0f39ea2",
+  "sourceBoneIds": {
+    "right": "FJ3384",
+    "left": "FJ3279"
+  },
+  "sourceConceptIds": {
+    "right": "FMA13395",
+    "left": "FMA13396"
+  },
+  "medicalReview": "expert_medical_review_pending",
+  "annotationStatus": "provisional_polygonal_zones_not_for_automated_grading",
+  "gradingEligible": false,
+  "landmarkCount": 20,
+  "topology": {
+    "right": {
+      "vertices": 25002,
+      "triangles": 50000,
+      "nonManifoldEdges": 0,
+      "boundaryEdges": 0,
+      "looseVertices": 0,
+      "zeroAreaTriangles": 0,
+      "signedVolumeCm3": 74.778,
+      "surfaceAreaCm2": 323.7,
+      "connectedComponents": 1,
+      "eulerCharacteristic": 2,
+      "genus": 0,
+      "subdivisionLevel": 1,
+      "sculptedLandmarks": 20,
+      "bvhBladeClampedVertices": 967,
+      "minBladeThicknessMm": 0.898,
+      "roundtripInvalidNormals": 0
+    },
+    "left": {
+      "vertices": 25002,
+      "triangles": 50000,
+      "nonManifoldEdges": 0,
+      "boundaryEdges": 0,
+      "looseVertices": 0,
+      "zeroAreaTriangles": 0,
+      "signedVolumeCm3": 74.834,
+      "surfaceAreaCm2": 323.65,
+      "connectedComponents": 1,
+      "eulerCharacteristic": 2,
+      "genus": 0,
+      "subdivisionLevel": 1,
+      "sculptedLandmarks": 20,
+      "bvhBladeClampedVertices": 1024,
+      "minBladeThicknessMm": 1.594,
+      "roundtripInvalidNormals": 0
+    }
+  },
+  "roundtripVerify": {
+    "roundtripInvalidNormals": 0,
+    "verifiedZoneMeshes": 42,
+    "verifiedOverlayMeshes": 34,
+    "bilateralVolumeDiffPct": 0.075,
+    "bilateralAreaDiffPct": 0.015
+  },
+  "origoInsertio": {
+    "rootNode": "origo_insertio_root",
+    "defaultHiddenScale": 1e-05,
+    "activeScale": 1.0,
+    "origoColor": "#d94848",
+    "insertioColor": "#28b8c9",
+    "origoCount": 11,
+    "insertioCount": 6,
+    "attachments": [
+      {
+        "id": "m-supraspinatus",
+        "key": "m_supraspinatus",
+        "type": "origo",
+        "color": "#d94848",
+        "ru": "Надостная мышца (начало)",
+        "latin": "M. supraspinatus (Origo)",
+        "zoneIds": [
+          "fossa-supraspinata"
+        ],
+        "sapinNote": "Начинается от медиальных 2/3 надостной ямки (fossa supraspinata) и надостной фасции.",
+        "reviewStatus": "expert_medical_review_pending",
+        "right": {
+          "meshName": "origo_insertio__right__m_supraspinatus",
+          "triangles": 3019,
+          "areaCm2": 22.0,
+          "pinPosition": [
+            -0.092221,
+            1.390862,
+            -0.03278
+          ],
+          "pinNormal": [
+            -0.32129,
+            0.8574,
+            0.40204
+          ]
+        },
+        "left": {
+          "meshName": "origo_insertio__left__m_supraspinatus",
+          "triangles": 3125,
+          "areaCm2": 21.92,
+          "pinPosition": [
+            0.091709,
+            1.390948,
+            -0.032506
+          ],
+          "pinNormal": [
+            0.34743,
+            0.84037,
+            0.41601
+          ]
+        }
+      },
+      {
+        "id": "m-infraspinatus",
+        "key": "m_infraspinatus",
+        "type": "origo",
+        "color": "#d94848",
+        "ru": "Подостная мышца (начало)",
+        "latin": "M. infraspinatus (Origo)",
+        "zoneIds": [
+          "fossa-infraspinata"
+        ],
+        "sapinNote": "Начинается от медиальных 2/3 подостной ямки (fossa infraspinata) и подостной фасции.",
+        "reviewStatus": "expert_medical_review_pending",
+        "right": {
+          "meshName": "origo_insertio__right__m_infraspinatus",
+          "triangles": 1085,
+          "areaCm2": 38.19,
+          "pinPosition": [
+            -0.092771,
+            1.339191,
+            -0.015522
+          ],
+          "pinNormal": [
+            -0.44762,
+            0.23229,
+            0.86353
+          ]
+        },
+        "left": {
+          "meshName": "origo_insertio__left__m_infraspinatus",
+          "triangles": 1057,
+          "areaCm2": 38.25,
+          "pinPosition": [
+            0.092667,
+            1.339884,
+            -0.015635
+          ],
+          "pinNormal": [
+            0.44528,
+            0.23614,
+            0.86369
+          ]
+        }
+      },
+      {
+        "id": "m-subscapularis",
+        "key": "m_subscapularis",
+        "type": "origo",
+        "color": "#d94848",
+        "ru": "Подлопаточная мышца (начало)",
+        "latin": "M. subscapularis (Origo)",
+        "zoneIds": [
+          "fossa-subscapularis",
+          "lineae-musculares"
+        ],
+        "sapinNote": "Начинается от подлопаточной ямки (fossa subscapularis) и косых мышечных линий (lineae musculares).",
+        "reviewStatus": "expert_medical_review_pending",
+        "right": {
+          "meshName": "origo_insertio__right__m_subscapularis",
+          "triangles": 3487,
+          "areaCm2": 62.26,
+          "pinPosition": [
+            -0.096559,
+            1.351592,
+            -0.025154
+          ],
+          "pinNormal": [
+            0.44375,
+            -0.30554,
+            -0.84246
+          ]
+        },
+        "left": {
+          "meshName": "origo_insertio__left__m_subscapularis",
+          "triangles": 3591,
+          "areaCm2": 62.11,
+          "pinPosition": [
+            0.096608,
+            1.353102,
+            -0.025741
+          ],
+          "pinNormal": [
+            -0.38862,
+            -0.312,
+            -0.86697
+          ]
+        }
+      },
+      {
+        "id": "m-deltoideus",
+        "key": "m_deltoideus",
+        "type": "origo",
+        "color": "#d94848",
+        "ru": "Дельтовидная мышца (начало: остистая и акромиальная части)",
+        "latin": "M. deltoideus (Origo: pars spinalis et acromialis)",
+        "zoneIds": [
+          "spina-scapulae",
+          "angulus-acromii",
+          "acromion"
+        ],
+        "sapinNote": "Начинается от нижней губы ости лопатки (labium inferius), угла акромиона и латерального края акромиона.",
+        "reviewStatus": "expert_medical_review_pending",
+        "right": {
+          "meshName": "origo_insertio__right__m_deltoideus",
+          "triangles": 4184,
+          "areaCm2": 19.06,
+          "pinPosition": [
+            -0.138718,
+            1.401954,
+            -0.033356
+          ],
+          "pinNormal": [
+            -0.39967,
+            -0.57259,
+            0.71582
+          ]
+        },
+        "left": {
+          "meshName": "origo_insertio__left__m_deltoideus",
+          "triangles": 4137,
+          "areaCm2": 18.96,
+          "pinPosition": [
+            0.138132,
+            1.40164,
+            -0.033341
+          ],
+          "pinNormal": [
+            0.37678,
+            -0.59996,
+            0.70576
+          ]
+        }
+      },
+      {
+        "id": "m-teres-minor",
+        "key": "m_teres_minor",
+        "type": "origo",
+        "color": "#d94848",
+        "ru": "Малая круглая мышца (начало)",
+        "latin": "M. teres minor (Origo)",
+        "zoneIds": [
+          "margo-lateralis"
+        ],
+        "sapinNote": "Начинается от верхних 2/3 дорсальной полосы латерального края лопатки.",
+        "reviewStatus": "expert_medical_review_pending",
+        "right": {
+          "meshName": "origo_insertio__right__m_teres_minor",
+          "triangles": 537,
+          "areaCm2": 5.13,
+          "pinPosition": [
+            -0.119462,
+            1.329988,
+            -0.028484
+          ],
+          "pinNormal": [
+            -0.20411,
+            0.45599,
+            0.86626
+          ]
+        },
+        "left": {
+          "meshName": "origo_insertio__left__m_teres_minor",
+          "triangles": 557,
+          "areaCm2": 5.04,
+          "pinPosition": [
+            0.118982,
+            1.33052,
+            -0.028672
+          ],
+          "pinNormal": [
+            0.19367,
+            0.45579,
+            0.86876
+          ]
+        }
+      },
+      {
+        "id": "m-teres-major",
+        "key": "m_teres_major",
+        "type": "origo",
+        "color": "#d94848",
+        "ru": "Большая круглая мышца (начало)",
+        "latin": "M. teres major (Origo)",
+        "zoneIds": [
+          "margo-lateralis",
+          "angulus-inferior"
+        ],
+        "sapinNote": "Начинается от нижней трети латерального края и дорсальной поверхности нижнего угла лопатки.",
+        "reviewStatus": "expert_medical_review_pending",
+        "right": {
+          "meshName": "origo_insertio__right__m_teres_major",
+          "triangles": 1000,
+          "areaCm2": 10.71,
+          "pinPosition": [
+            -0.103669,
+            1.288571,
+            -0.008998
+          ],
+          "pinNormal": [
+            -0.58121,
+            0.00619,
+            0.81373
+          ]
+        },
+        "left": {
+          "meshName": "origo_insertio__left__m_teres_major",
+          "triangles": 1056,
+          "areaCm2": 10.7,
+          "pinPosition": [
+            0.103654,
+            1.287617,
+            -0.008929
+          ],
+          "pinNormal": [
+            0.61957,
+            0.00056,
+            0.78494
+          ]
+        }
+      },
+      {
+        "id": "m-biceps-brachii-longum",
+        "key": "m_biceps_brachii_longum",
+        "type": "origo",
+        "color": "#d94848",
+        "ru": "Двуглавая мышца плеча, длинная головка (начало)",
+        "latin": "M. biceps brachii, caput longum (Origo)",
+        "zoneIds": [
+          "tuberculum-supraglenoidale"
+        ],
+        "sapinNote": "Начинается от надсуставного бугорка (tuberculum supraglenoidale) и верхней части суставной губы.",
+        "reviewStatus": "expert_medical_review_pending",
+        "right": {
+          "meshName": "origo_insertio__right__m_biceps_brachii_longum",
+          "triangles": 399,
+          "areaCm2": 1.58,
+          "pinPosition": [
+            -0.142376,
+            1.399309,
+            -0.067535
+          ],
+          "pinNormal": [
+            -0.97423,
+            0.06461,
+            -0.21611
+          ]
+        },
+        "left": {
+          "meshName": "origo_insertio__left__m_biceps_brachii_longum",
+          "triangles": 420,
+          "areaCm2": 1.54,
+          "pinPosition": [
+            0.142425,
+            1.399155,
+            -0.067383
+          ],
+          "pinNormal": [
+            0.97695,
+            0.04432,
+            -0.20882
+          ]
+        }
+      },
+      {
+        "id": "m-biceps-brachii-breve",
+        "key": "m_biceps_brachii_breve",
+        "type": "origo",
+        "color": "#d94848",
+        "ru": "Двуглавая мышца плеча, короткая головка (начало)",
+        "latin": "M. biceps brachii, caput breve (Origo)",
+        "zoneIds": [
+          "processus-coracoideus"
+        ],
+        "sapinNote": "Начинается от верхушки клювовидного отростка (processus coracoideus) общим сухожилием с m. coracobrachialis.",
+        "reviewStatus": "expert_medical_review_pending",
+        "right": {
+          "meshName": "origo_insertio__right__m_biceps_brachii_breve",
+          "triangles": 1705,
+          "areaCm2": 3.34,
+          "pinPosition": [
+            -0.133082,
+            1.405125,
+            -0.10382
+          ],
+          "pinNormal": [
+            -0.01091,
+            0.58103,
+            -0.81381
+          ]
+        },
+        "left": {
+          "meshName": "origo_insertio__left__m_biceps_brachii_breve",
+          "triangles": 1687,
+          "areaCm2": 3.32,
+          "pinPosition": [
+            0.132661,
+            1.405104,
+            -0.103825
+          ],
+          "pinNormal": [
+            -0.00157,
+            0.56846,
+            -0.82271
+          ]
+        }
+      },
+      {
+        "id": "m-coracobrachialis",
+        "key": "m_coracobrachialis",
+        "type": "origo",
+        "color": "#d94848",
+        "ru": "Клювовидно-плечевая мышца (начало)",
+        "latin": "M. coracobrachialis (Origo)",
+        "zoneIds": [
+          "processus-coracoideus"
+        ],
+        "sapinNote": "Начинается от медиального участка верхушки клювовидного отростка (processus coracoideus).",
+        "reviewStatus": "expert_medical_review_pending",
+        "right": {
+          "meshName": "origo_insertio__right__m_coracobrachialis",
+          "triangles": 434,
+          "areaCm2": 1.26,
+          "pinPosition": [
+            -0.123123,
+            1.403542,
+            -0.096736
+          ],
+          "pinNormal": [
+            0.81083,
+            -0.49316,
+            -0.3152
+          ]
+        },
+        "left": {
+          "meshName": "origo_insertio__left__m_coracobrachialis",
+          "triangles": 420,
+          "areaCm2": 1.26,
+          "pinPosition": [
+            0.123213,
+            1.403549,
+            -0.097046
+          ],
+          "pinNormal": [
+            -0.81032,
+            -0.48823,
+            -0.32407
+          ]
+        }
+      },
+      {
+        "id": "m-triceps-brachii-longum",
+        "key": "m_triceps_brachii_longum",
+        "type": "origo",
+        "color": "#d94848",
+        "ru": "Трёхглавая мышца плеча, длинная головка (начало)",
+        "latin": "M. triceps brachii, caput longum (Origo)",
+        "zoneIds": [
+          "tuberculum-infraglenoidale"
+        ],
+        "sapinNote": "Начинается от подсуставного бугорка (tuberculum infraglenoidale).",
+        "reviewStatus": "expert_medical_review_pending",
+        "right": {
+          "meshName": "origo_insertio__right__m_triceps_brachii_longum",
+          "triangles": 556,
+          "areaCm2": 1.96,
+          "pinPosition": [
+            -0.134958,
+            1.351407,
+            -0.048767
+          ],
+          "pinNormal": [
+            -0.87844,
+            -0.24136,
+            0.41242
+          ]
+        },
+        "left": {
+          "meshName": "origo_insertio__left__m_triceps_brachii_longum",
+          "triangles": 586,
+          "areaCm2": 1.94,
+          "pinPosition": [
+            0.135015,
+            1.351398,
+            -0.048952
+          ],
+          "pinNormal": [
+            0.89451,
+            -0.26315,
+            0.3614
+          ]
+        }
+      },
+      {
+        "id": "m-omohyoideus",
+        "key": "m_omohyoideus",
+        "type": "origo",
+        "color": "#d94848",
+        "ru": "Лопаточно-подъязычная мышца, нижнее брюшко (начало)",
+        "latin": "M. omohyoideus, venter inferior (Origo)",
+        "zoneIds": [
+          "margo-superior",
+          "incisura-scapulae"
+        ],
+        "sapinNote": "Начинается от верхнего края лопатки непосредственно медиальнее incisura scapulae и от lig. transversum scapulae superius.",
+        "reviewStatus": "expert_medical_review_pending",
+        "right": {
+          "meshName": "origo_insertio__right__m_omohyoideus",
+          "triangles": 438,
+          "areaCm2": 1.54,
+          "pinPosition": [
+            -0.093002,
+            1.404542,
+            -0.046019
+          ],
+          "pinNormal": [
+            -0.64231,
+            0.45141,
+            0.61941
+          ]
+        },
+        "left": {
+          "meshName": "origo_insertio__left__m_omohyoideus",
+          "triangles": 557,
+          "areaCm2": 1.54,
+          "pinPosition": [
+            0.092096,
+            1.405055,
+            -0.04542
+          ],
+          "pinNormal": [
+            0.6481,
+            0.44254,
+            0.61977
+          ]
+        }
+      },
+      {
+        "id": "m-trapezius",
+        "key": "m_trapezius",
+        "type": "insertio",
+        "color": "#28b8c9",
+        "ru": "Трапециевидная мышца (прикрепление)",
+        "latin": "M. trapezius (Insertio)",
+        "zoneIds": [
+          "spina-scapulae",
+          "trigonum-spinae",
+          "acromion"
+        ],
+        "sapinNote": "Прикрепляется к верхней губе ости лопатки (labium superius), медиальному краю акромиона и бугорку у вершины trigonum spinae.",
+        "reviewStatus": "expert_medical_review_pending",
+        "right": {
+          "meshName": "origo_insertio__right__m_trapezius",
+          "triangles": 3313,
+          "areaCm2": 19.8,
+          "pinPosition": [
+            -0.126549,
+            1.407136,
+            -0.032951
+          ],
+          "pinNormal": [
+            0.67043,
+            0.507,
+            -0.54174
+          ]
+        },
+        "left": {
+          "meshName": "origo_insertio__left__m_trapezius",
+          "triangles": 3350,
+          "areaCm2": 19.77,
+          "pinPosition": [
+            0.125861,
+            1.406675,
+            -0.032515
+          ],
+          "pinNormal": [
+            -0.65682,
+            0.51968,
+            -0.54637
+          ]
+        }
+      },
+      {
+        "id": "m-serratus-anterior",
+        "key": "m_serratus_anterior",
+        "type": "insertio",
+        "color": "#28b8c9",
+        "ru": "Передняя зубчатая мышца (прикрепление)",
+        "latin": "M. serratus anterior (Insertio)",
+        "zoneIds": [
+          "margo-medialis",
+          "angulus-inferior",
+          "angulus-superior"
+        ],
+        "sapinNote": "Прикрепляется вдоль всей передней (рёберной) губы медиального края лопатки, максимально мощно — у нижнего угла.",
+        "reviewStatus": "expert_medical_review_pending",
+        "right": {
+          "meshName": "origo_insertio__right__m_serratus_anterior",
+          "triangles": 1735,
+          "areaCm2": 15.78,
+          "pinPosition": [
+            -0.068776,
+            1.339249,
+            -0.0115
+          ],
+          "pinNormal": [
+            0.22713,
+            -0.31787,
+            -0.92052
+          ]
+        },
+        "left": {
+          "meshName": "origo_insertio__left__m_serratus_anterior",
+          "triangles": 1773,
+          "areaCm2": 15.79,
+          "pinPosition": [
+            0.068067,
+            1.338571,
+            -0.011111
+          ],
+          "pinNormal": [
+            -0.26369,
+            -0.3374,
+            -0.90367
+          ]
+        }
+      },
+      {
+        "id": "m-levator-scapulae",
+        "key": "m_levator_scapulae",
+        "type": "insertio",
+        "color": "#28b8c9",
+        "ru": "Мышца, поднимающая лопатку (прикрепление)",
+        "latin": "M. levator scapulae (Insertio)",
+        "zoneIds": [
+          "angulus-superior",
+          "margo-medialis"
+        ],
+        "sapinNote": "Прикрепляется к верхнему углу и верхнему отрезку дорсальной губы медиального края выше trigonum spinae.",
+        "reviewStatus": "expert_medical_review_pending",
+        "right": {
+          "meshName": "origo_insertio__right__m_levator_scapulae",
+          "triangles": 1616,
+          "areaCm2": 7.04,
+          "pinPosition": [
+            -0.068669,
+            1.399646,
+            -0.022873
+          ],
+          "pinNormal": [
+            -0.54888,
+            0.23229,
+            0.80298
+          ]
+        },
+        "left": {
+          "meshName": "origo_insertio__left__m_levator_scapulae",
+          "triangles": 1698,
+          "areaCm2": 6.94,
+          "pinPosition": [
+            0.06868,
+            1.398499,
+            -0.022569
+          ],
+          "pinNormal": [
+            0.53934,
+            0.22571,
+            0.81127
+          ]
+        }
+      },
+      {
+        "id": "m-rhomboideus-minor",
+        "key": "m_rhomboideus_minor",
+        "type": "insertio",
+        "color": "#28b8c9",
+        "ru": "Малая ромбовидная мышца (прикрепление)",
+        "latin": "M. rhomboideus minor (Insertio)",
+        "zoneIds": [
+          "margo-medialis",
+          "trigonum-spinae"
+        ],
+        "sapinNote": "Прикрепляется к дорсальной губе медиального края на уровне корня ости (trigonum spinae scapulae).",
+        "reviewStatus": "expert_medical_review_pending",
+        "right": {
+          "meshName": "origo_insertio__right__m_rhomboideus_minor",
+          "triangles": 665,
+          "areaCm2": 3.22,
+          "pinPosition": [
+            -0.05977,
+            1.37332,
+            -0.014822
+          ],
+          "pinNormal": [
+            0.28506,
+            -0.26928,
+            -0.91991
+          ]
+        },
+        "left": {
+          "meshName": "origo_insertio__left__m_rhomboideus_minor",
+          "triangles": 629,
+          "areaCm2": 3.33,
+          "pinPosition": [
+            0.061493,
+            1.37361,
+            -0.015421
+          ],
+          "pinNormal": [
+            -0.25675,
+            -0.22524,
+            -0.93986
+          ]
+        }
+      },
+      {
+        "id": "m-rhomboideus-major",
+        "key": "m_rhomboideus_major",
+        "type": "insertio",
+        "color": "#28b8c9",
+        "ru": "Большая ромбовидная мышца (прикрепление)",
+        "latin": "M. rhomboideus major (Insertio)",
+        "zoneIds": [
+          "margo-medialis"
+        ],
+        "sapinNote": "Прикрепляется к дорсальной губе медиального края лопатки от уровня ости до нижнего угла.",
+        "reviewStatus": "expert_medical_review_pending",
+        "right": {
+          "meshName": "origo_insertio__right__m_rhomboideus_major",
+          "triangles": 2120,
+          "areaCm2": 15.38,
+          "pinPosition": [
+            -0.06822,
+            1.320657,
+            -0.005548
+          ],
+          "pinNormal": [
+            0.37426,
+            -0.26837,
+            -0.88764
+          ]
+        },
+        "left": {
+          "meshName": "origo_insertio__left__m_rhomboideus_major",
+          "triangles": 2206,
+          "areaCm2": 15.58,
+          "pinPosition": [
+            0.069853,
+            1.320696,
+            -0.006206
+          ],
+          "pinNormal": [
+            -0.36441,
+            -0.26812,
+            -0.89181
+          ]
+        }
+      },
+      {
+        "id": "m-pectoralis-minor",
+        "key": "m_pectoralis_minor",
+        "type": "insertio",
+        "color": "#28b8c9",
+        "ru": "Малая грудная мышца (прикрепление)",
+        "latin": "M. pectoralis minor (Insertio)",
+        "zoneIds": [
+          "processus-coracoideus"
+        ],
+        "sapinNote": "Прикрепляется к верхнемедиальному краю и верхней поверхности клювовидного отростка (processus coracoideus).",
+        "reviewStatus": "expert_medical_review_pending",
+        "right": {
+          "meshName": "origo_insertio__right__m_pectoralis_minor",
+          "triangles": 1983,
+          "areaCm2": 6.99,
+          "pinPosition": [
+            -0.11952,
+            1.412581,
+            -0.084422
+          ],
+          "pinNormal": [
+            0.18225,
+            0.81767,
+            -0.54608
+          ]
+        },
+        "left": {
+          "meshName": "origo_insertio__left__m_pectoralis_minor",
+          "triangles": 1924,
+          "areaCm2": 6.96,
+          "pinPosition": [
+            0.119602,
+            1.412217,
+            -0.084988
+          ],
+          "pinNormal": [
+            -0.17696,
+            0.83461,
+            -0.52164
+          ]
+        }
+      }
+    ]
+  },
+  "qaRenders": [
+    "docs/hq-anatomy-2026-11-23/scapula/BLENDER_QA/scapula-v2-anterior.png",
+    "docs/hq-anatomy-2026-11-23/scapula/BLENDER_QA/scapula-v2-posterior.png",
+    "docs/hq-anatomy-2026-11-23/scapula/BLENDER_QA/scapula-v2-lateral-glenoid.png",
+    "docs/hq-anatomy-2026-11-23/scapula/BLENDER_QA/scapula-v2-superior.png",
+    "docs/hq-anatomy-2026-11-23/scapula/BLENDER_QA/scapula-v2-medial-trigonum.png",
+    "docs/hq-anatomy-2026-11-23/scapula/BLENDER_QA/scapula-v2-natural-pbr-closeup.png"
+  ],
+  "qaOrigoInsertioRender": "docs/hq-anatomy-2026-11-23/scapula/BLENDER_QA/scapula-v2-origo-insertio.png",
+  "qaContactSheet": "docs/hq-anatomy-2026-11-23/scapula/BLENDER_QA/scapula-v2-qa-contact-sheet.png",
+  "qaBeforeAfter": "docs/hq-anatomy-2026-11-23/scapula/BLENDER_QA/scapula-before-after-v1-v2.png",
+  "zones": [
+    {
+      "id": "bone-corpus",
+      "key": "bone_corpus",
+      "isLandmark": false,
+      "ru": "Кортикальная поверхность тела лопатки",
+      "latin": "Corpus scapulae",
+      "group": "Основа кости",
+      "surfaceKind": "cortical_bone",
+      "color": "#d8cfbe",
+      "recommendedView": "posterior",
+      "sapinNote": "Нейтральная кортикальная поверхность тела лопатки между выделенными анатомическими ориентирами.",
+      "aliases": [
+        "тело лопатки",
+        "corpus scapulae"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "right__bone_corpus",
+        "triangles": 4795,
+        "areaCm2": 20.37,
+        "pinPosition": [
+          -0.127663,
+          1.358116,
+          -0.056707
+        ],
+        "pinNormal": [
+          0.27174,
+          -0.39606,
+          -0.87709
+        ]
+      },
+      "left": {
+        "meshName": "left__bone_corpus",
+        "triangles": 4683,
+        "areaCm2": 16.76,
+        "pinPosition": [
+          0.13011,
+          1.385646,
+          -0.051749
+        ],
+        "pinNormal": [
+          0.78671,
+          -0.48547,
+          0.38132
+        ]
+      }
+    },
+    {
+      "id": "fossa-subscapularis",
+      "key": "fossa_subscapularis",
+      "isLandmark": true,
+      "ru": "Подлопаточная ямка",
+      "latin": "Fossa subscapularis",
+      "group": "Поверхности",
+      "surfaceKind": "cortical_bone",
+      "color": "#4f8cc9",
+      "recommendedView": "anterior",
+      "sapinNote": "Вогнутая рёберная (передняя) поверхность лопатки (facies costalis), пересечённая косыми мышечными линиями; место начала подлопаточной мышцы (m. subscapularis).",
+      "aliases": [
+        "рёберная поверхность",
+        "facies costalis",
+        "подлопаточная ямка"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "right__fossa_subscapularis",
+        "triangles": 2561,
+        "areaCm2": 32.69,
+        "pinPosition": [
+          -0.098353,
+          1.380872,
+          -0.033267
+        ],
+        "pinNormal": [
+          0.50977,
+          -0.2856,
+          -0.81152
+        ]
+      },
+      "left": {
+        "meshName": "left__fossa_subscapularis",
+        "triangles": 2613,
+        "areaCm2": 39.53,
+        "pinPosition": [
+          0.093829,
+          1.374611,
+          -0.029101
+        ],
+        "pinNormal": [
+          -0.46979,
+          -0.17115,
+          -0.86603
+        ]
+      }
+    },
+    {
+      "id": "spina-scapulae",
+      "key": "spina_scapulae",
+      "isLandmark": true,
+      "ru": "Ость лопатки",
+      "latin": "Spina scapulae",
+      "group": "Поверхности и гребни",
+      "surfaceKind": "periosteal_rough",
+      "color": "#d97736",
+      "recommendedView": "posterior",
+      "sapinNote": "Мощный костный гребень на задней поверхности с утолщённым гребнем (crista spinae scapulae), верхней (labium superius — m. trapezius) и нижней (labium inferius — m. deltoideus) губами, разделяющий надостную и подостную ямки.",
+      "aliases": [
+        "ость",
+        "ости лопатки",
+        "гребень ости лопатки",
+        "crista spinae scapulae",
+        "spina scapulae"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "right__spina_scapulae",
+        "triangles": 4815,
+        "areaCm2": 30.93,
+        "pinPosition": [
+          -0.113995,
+          1.395789,
+          -0.025363
+        ],
+        "pinNormal": [
+          -0.44397,
+          -0.80504,
+          0.39345
+        ]
+      },
+      "left": {
+        "meshName": "left__spina_scapulae",
+        "triangles": 4953,
+        "areaCm2": 30.91,
+        "pinPosition": [
+          0.114784,
+          1.3962,
+          -0.025406
+        ],
+        "pinNormal": [
+          0.42769,
+          -0.78746,
+          0.44384
+        ]
+      }
+    },
+    {
+      "id": "acromion",
+      "key": "acromion",
+      "isLandmark": true,
+      "ru": "Акромион",
+      "latin": "Acromion",
+      "group": "Отростки",
+      "surfaceKind": "periosteal_rough",
+      "color": "#e89f3c",
+      "recommendedView": "superior",
+      "sapinNote": "Уплощённое латеральное продолжение ости лопатки, нависающее над плечевым суставом и сочленяющееся с ключицей.",
+      "aliases": [
+        "плечевой отросток",
+        "акромион",
+        "acromion"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "right__acromion",
+        "triangles": 4441,
+        "areaCm2": 19.39,
+        "pinPosition": [
+          -0.155965,
+          1.413746,
+          -0.054283
+        ],
+        "pinNormal": [
+          -0.15583,
+          -0.896,
+          -0.41582
+        ]
+      },
+      "left": {
+        "meshName": "left__acromion",
+        "triangles": 4184,
+        "areaCm2": 19.37,
+        "pinPosition": [
+          0.161007,
+          1.416734,
+          -0.059769
+        ],
+        "pinNormal": [
+          0.43626,
+          -0.83532,
+          -0.33452
+        ]
+      }
+    },
+    {
+      "id": "facies-articularis-clavicularis",
+      "key": "facies_articularis_clavicularis",
+      "isLandmark": true,
+      "ru": "Ключичная суставная поверхность",
+      "latin": "Facies articularis clavicularis",
+      "group": "Суставные ориентиры",
+      "surfaceKind": "hyaline_cartilage",
+      "color": "#56b8b1",
+      "recommendedView": "superior",
+      "sapinNote": "Небольшая овальная суставная площадка на переднемедиальном крае акромиона для сочленения с акромиальным концом ключицы (articulatio acromioclavicularis).",
+      "aliases": [
+        "суставная площадка для ключицы",
+        "facies articularis clavicularis",
+        "ключичная суставная поверхность"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "right__facies_articularis_clavicularis",
+        "triangles": 1061,
+        "areaCm2": 2.59,
+        "pinPosition": [
+          -0.145068,
+          1.424547,
+          -0.071405
+        ],
+        "pinNormal": [
+          0.6533,
+          0.75708,
+          0.00602
+        ]
+      },
+      "left": {
+        "meshName": "left__facies_articularis_clavicularis",
+        "triangles": 1062,
+        "areaCm2": 2.61,
+        "pinPosition": [
+          0.145745,
+          1.425141,
+          -0.070821
+        ],
+        "pinNormal": [
+          -0.65603,
+          0.75468,
+          -0.00946
+        ]
+      }
+    },
+    {
+      "id": "fossa-supraspinata",
+      "key": "fossa_supraspinata",
+      "isLandmark": true,
+      "ru": "Надостная ямка",
+      "latin": "Fossa supraspinata",
+      "group": "Поверхности",
+      "surfaceKind": "cortical_bone",
+      "color": "#6ba368",
+      "recommendedView": "superior",
+      "sapinNote": "Углубление на задней поверхности лопатки выше ости; место начала надостной мышцы (m. supraspinatus).",
+      "aliases": [
+        "надостная ямка",
+        "fossa supraspinata"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "right__fossa_supraspinata",
+        "triangles": 1726,
+        "areaCm2": 14.43,
+        "pinPosition": [
+          -0.09785,
+          1.390888,
+          -0.037975
+        ],
+        "pinNormal": [
+          -0.40143,
+          0.80258,
+          0.44127
+        ]
+      },
+      "left": {
+        "meshName": "left__fossa_supraspinata",
+        "triangles": 1642,
+        "areaCm2": 14.12,
+        "pinPosition": [
+          0.097673,
+          1.390973,
+          -0.037935
+        ],
+        "pinNormal": [
+          0.35608,
+          0.81992,
+          0.44826
+        ]
+      }
+    },
+    {
+      "id": "fossa-infraspinata",
+      "key": "fossa_infraspinata",
+      "isLandmark": true,
+      "ru": "Подостная ямка",
+      "latin": "Fossa infraspinata",
+      "group": "Поверхности",
+      "surfaceKind": "cortical_bone",
+      "color": "#89b468",
+      "recommendedView": "posterior",
+      "sapinNote": "Обширное углубление на задней поверхности лопатки ниже ости; место начала подостной мышцы (m. infraspinatus).",
+      "aliases": [
+        "подостная ямка",
+        "fossa infraspinata"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "right__fossa_infraspinata",
+        "triangles": 2482,
+        "areaCm2": 59.32,
+        "pinPosition": [
+          -0.094925,
+          1.340659,
+          -0.017413
+        ],
+        "pinNormal": [
+          -0.49072,
+          0.22603,
+          0.84149
+        ]
+      },
+      "left": {
+        "meshName": "left__fossa_infraspinata",
+        "triangles": 2407,
+        "areaCm2": 59.08,
+        "pinPosition": [
+          0.096426,
+          1.341468,
+          -0.018564
+        ],
+        "pinNormal": [
+          0.52147,
+          0.24374,
+          0.81772
+        ]
+      }
+    },
+    {
+      "id": "processus-coracoideus",
+      "key": "processus_coracoideus",
+      "isLandmark": true,
+      "ru": "Клювовидный отросток",
+      "latin": "Processus coracoideus",
+      "group": "Отростки",
+      "surfaceKind": "periosteal_rough",
+      "color": "#c46d8c",
+      "recommendedView": "anterior",
+      "sapinNote": "Крючковидный отросток верхнего края, направленный вперёд и латерально; место прикрепления m. pectoralis minor и начала m. coracobrachialis и короткой головки m. biceps brachii.",
+      "aliases": [
+        "клювовидный отросток",
+        "processus coracoideus"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "right__processus_coracoideus",
+        "triangles": 7123,
+        "areaCm2": 22.16,
+        "pinPosition": [
+          -0.127222,
+          1.402993,
+          -0.079278
+        ],
+        "pinNormal": [
+          -0.63642,
+          -0.1433,
+          -0.75792
+        ]
+      },
+      "left": {
+        "meshName": "left__processus_coracoideus",
+        "triangles": 7005,
+        "areaCm2": 22.28,
+        "pinPosition": [
+          0.126907,
+          1.40256,
+          -0.079431
+        ],
+        "pinNormal": [
+          0.66164,
+          -0.13898,
+          -0.73683
+        ]
+      }
+    },
+    {
+      "id": "cavitas-glenoidalis",
+      "key": "cavitas_glenoidalis",
+      "isLandmark": true,
+      "ru": "Суставная впадина",
+      "latin": "Cavitas glenoidalis",
+      "group": "Суставные ориентиры",
+      "surfaceKind": "hyaline_cartilage",
+      "color": "#38a8c7",
+      "recommendedView": "lateral",
+      "sapinNote": "Неглубокая грушевидная суставная площадка на латеральном угле лопатки, покрытая гиалиновым хрящом и окаймлённая хрящевой губой (labrum glenoidale), для сочленения с головкой плечевой кости.",
+      "aliases": [
+        "суставная впадина",
+        "cavitas glenoidalis",
+        "латеральный угол",
+        "angulus lateralis"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "right__cavitas_glenoidalis",
+        "triangles": 2308,
+        "areaCm2": 7.74,
+        "pinPosition": [
+          -0.144743,
+          1.379352,
+          -0.066232
+        ],
+        "pinNormal": [
+          -0.62293,
+          0.59969,
+          -0.50233
+        ]
+      },
+      "left": {
+        "meshName": "left__cavitas_glenoidalis",
+        "triangles": 2611,
+        "areaCm2": 8.49,
+        "pinPosition": [
+          0.144418,
+          1.378945,
+          -0.067104
+        ],
+        "pinNormal": [
+          0.59253,
+          0.63762,
+          -0.4923
+        ]
+      }
+    },
+    {
+      "id": "tuberculum-supraglenoidale",
+      "key": "tuberculum_supraglenoidale",
+      "isLandmark": true,
+      "ru": "Надсуставной бугорок",
+      "latin": "Tuberculum supraglenoidale",
+      "group": "Суставные ориентиры",
+      "surfaceKind": "periosteal_rough",
+      "color": "#9b7bd4",
+      "recommendedView": "lateral",
+      "sapinNote": "Небольшое возвышение непосредственно над верхним краем суставной впадины; место начала длинной головки двуглавой мышцы плеча (caput longum m. bicipitis brachii).",
+      "aliases": [
+        "надсуставной бугорок",
+        "tuberculum supraglenoidale"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "right__tuberculum_supraglenoidale",
+        "triangles": 445,
+        "areaCm2": 1.57,
+        "pinPosition": [
+          -0.142169,
+          1.400076,
+          -0.067156
+        ],
+        "pinNormal": [
+          -0.96898,
+          0.02507,
+          -0.24587
+        ]
+      },
+      "left": {
+        "meshName": "left__tuberculum_supraglenoidale",
+        "triangles": 496,
+        "areaCm2": 1.63,
+        "pinPosition": [
+          0.141898,
+          1.400729,
+          -0.068024
+        ],
+        "pinNormal": [
+          0.95586,
+          0.04746,
+          -0.28997
+        ]
+      }
+    },
+    {
+      "id": "tuberculum-infraglenoidale",
+      "key": "tuberculum_infraglenoidale",
+      "isLandmark": true,
+      "ru": "Подсуставной бугорок",
+      "latin": "Tuberculum infraglenoidale",
+      "group": "Суставные ориентиры",
+      "surfaceKind": "periosteal_rough",
+      "color": "#7b68be",
+      "recommendedView": "lateral",
+      "sapinNote": "Шероховатое возвышение под нижним краем суставной впадины; место начала длинной головки трёхглавой мышцы плеча (caput longum m. tricipitis brachii).",
+      "aliases": [
+        "подсуставной бугорок",
+        "tuberculum infraglenoidale"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "right__tuberculum_infraglenoidale",
+        "triangles": 663,
+        "areaCm2": 2.62,
+        "pinPosition": [
+          -0.130953,
+          1.351348,
+          -0.051387
+        ],
+        "pinNormal": [
+          0.17754,
+          -0.45165,
+          -0.87435
+        ]
+      },
+      "left": {
+        "meshName": "left__tuberculum_infraglenoidale",
+        "triangles": 687,
+        "areaCm2": 2.53,
+        "pinPosition": [
+          0.130903,
+          1.351777,
+          -0.051618
+        ],
+        "pinNormal": [
+          -0.18369,
+          -0.47278,
+          -0.86182
+        ]
+      }
+    },
+    {
+      "id": "incisura-scapulae",
+      "key": "incisura_scapulae",
+      "isLandmark": true,
+      "ru": "Вырезка лопатки",
+      "latin": "Incisura scapulae",
+      "group": "Отростки и вырезка",
+      "surfaceKind": "cortical_bone",
+      "color": "#d9534f",
+      "recommendedView": "anterior",
+      "sapinNote": "Чёткая полулунная вырезка на верхнем крае медиальнее основания клювовидного отростка; перекрыта lig. transversum scapulae superius (под связкой проходит n. suprascapularis, над ней — a. suprascapularis).",
+      "aliases": [
+        "вырезка лопатки",
+        "incisura scapulae"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "right__incisura_scapulae",
+        "triangles": 1405,
+        "areaCm2": 3.92,
+        "pinPosition": [
+          -0.102349,
+          1.396619,
+          -0.049468
+        ],
+        "pinNormal": [
+          -0.51001,
+          0.62455,
+          0.59146
+        ]
+      },
+      "left": {
+        "meshName": "left__incisura_scapulae",
+        "triangles": 1404,
+        "areaCm2": 3.87,
+        "pinPosition": [
+          0.101916,
+          1.397506,
+          -0.050038
+        ],
+        "pinNormal": [
+          0.50864,
+          0.61493,
+          0.60262
+        ]
+      }
+    },
+    {
+      "id": "margo-medialis",
+      "key": "margo_medialis",
+      "isLandmark": true,
+      "ru": "Медиальный край",
+      "latin": "Margo medialis",
+      "group": "Края",
+      "surfaceKind": "periosteal_rough",
+      "color": "#c9963e",
+      "recommendedView": "posterior",
+      "sapinNote": "Наиболее длинный тонкий край лопатки, обращённый к позвоночному столбу; место прикрепления ромбовидных мышц сзади и передней зубчатой мышцы спереди.",
+      "aliases": [
+        "медиальный край",
+        "позвоночный край",
+        "margo medialis"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "right__margo_medialis",
+        "triangles": 2914,
+        "areaCm2": 18.14,
+        "pinPosition": [
+          -0.068873,
+          1.333253,
+          -0.009355
+        ],
+        "pinNormal": [
+          0.2302,
+          -0.28062,
+          -0.93181
+        ]
+      },
+      "left": {
+        "meshName": "left__margo_medialis",
+        "triangles": 2925,
+        "areaCm2": 15.12,
+        "pinPosition": [
+          0.064897,
+          1.336762,
+          -0.009365
+        ],
+        "pinNormal": [
+          -0.25773,
+          -0.29099,
+          -0.92136
+        ]
+      }
+    },
+    {
+      "id": "margo-lateralis",
+      "key": "margo_lateralis",
+      "isLandmark": true,
+      "ru": "Латеральный край",
+      "latin": "Margo lateralis",
+      "group": "Края",
+      "surfaceKind": "periosteal_rough",
+      "color": "#b57a4a",
+      "recommendedView": "lateral",
+      "sapinNote": "Утолщённый край лопатки, идущий от подсуставного бугорка книзу к нижнему углу; место начала малой и большой круглых мышц.",
+      "aliases": [
+        "латеральный край",
+        "подмышечный край",
+        "margo lateralis"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "right__margo_lateralis",
+        "triangles": 2203,
+        "areaCm2": 16.36,
+        "pinPosition": [
+          -0.117716,
+          1.311047,
+          -0.026954
+        ],
+        "pinNormal": [
+          -0.75126,
+          -0.4552,
+          -0.47792
+        ]
+      },
+      "left": {
+        "meshName": "left__margo_lateralis",
+        "triangles": 2415,
+        "areaCm2": 22.72,
+        "pinPosition": [
+          0.11105,
+          1.314217,
+          -0.027093
+        ],
+        "pinNormal": [
+          -0.70961,
+          -0.09944,
+          -0.69754
+        ]
+      }
+    },
+    {
+      "id": "margo-superior",
+      "key": "margo_superior",
+      "isLandmark": true,
+      "ru": "Верхний край",
+      "latin": "Margo superior",
+      "group": "Края",
+      "surfaceKind": "cortical_bone",
+      "color": "#5e99b5",
+      "recommendedView": "superior",
+      "sapinNote": "Короткий острый край между верхним углом и вырезкой лопатки; место начала нижнего брюшка лопаточно-подъязычной мышцы (m. omohyoideus).",
+      "aliases": [
+        "верхний край",
+        "margo superior"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "right__margo_superior",
+        "triangles": 325,
+        "areaCm2": 1.86,
+        "pinPosition": [
+          -0.090583,
+          1.405633,
+          -0.044647
+        ],
+        "pinNormal": [
+          -0.68262,
+          0.38137,
+          0.62337
+        ]
+      },
+      "left": {
+        "meshName": "left__margo_superior",
+        "triangles": 425,
+        "areaCm2": 1.88,
+        "pinPosition": [
+          0.09028,
+          1.40487,
+          -0.043849
+        ],
+        "pinNormal": [
+          0.66601,
+          0.39766,
+          0.63111
+        ]
+      }
+    },
+    {
+      "id": "angulus-inferior",
+      "key": "angulus_inferior",
+      "isLandmark": true,
+      "ru": "Нижний угол",
+      "latin": "Angulus inferior",
+      "group": "Углы",
+      "surfaceKind": "periosteal_rough",
+      "color": "#d6b849",
+      "recommendedView": "posterior",
+      "sapinNote": "Утолщённый закруглённый угол на стыке медиального и латерального краёв; проецируется на уровне VII–VIII рёбер и легко пальпируется.",
+      "aliases": [
+        "нижний угол",
+        "angulus inferior"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "right__angulus_inferior",
+        "triangles": 2177,
+        "areaCm2": 10.67,
+        "pinPosition": [
+          -0.094936,
+          1.273229,
+          -0.009939
+        ],
+        "pinNormal": [
+          0.34244,
+          -0.07686,
+          -0.93639
+        ]
+      },
+      "left": {
+        "meshName": "left__angulus_inferior",
+        "triangles": 2372,
+        "areaCm2": 13.03,
+        "pinPosition": [
+          0.095313,
+          1.276706,
+          -0.01035
+        ],
+        "pinNormal": [
+          -0.36361,
+          -0.08338,
+          -0.92781
+        ]
+      }
+    },
+    {
+      "id": "angulus-superior",
+      "key": "angulus_superior",
+      "isLandmark": true,
+      "ru": "Верхний угол",
+      "latin": "Angulus superior",
+      "group": "Углы",
+      "surfaceKind": "periosteal_rough",
+      "color": "#4ea384",
+      "recommendedView": "posterior",
+      "sapinNote": "Закруглённый угол на стыке верхнего и медиального краёв (уровень II ребра); место прикрепления мышцы, поднимающей лопатку (m. levator scapulae).",
+      "aliases": [
+        "верхний угол",
+        "angulus superior"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "right__angulus_superior",
+        "triangles": 1680,
+        "areaCm2": 6.76,
+        "pinPosition": [
+          -0.073001,
+          1.410358,
+          -0.031377
+        ],
+        "pinNormal": [
+          0.66326,
+          0.22755,
+          -0.71296
+        ]
+      },
+      "left": {
+        "meshName": "left__angulus_superior",
+        "triangles": 1788,
+        "areaCm2": 6.7,
+        "pinPosition": [
+          0.074899,
+          1.407868,
+          -0.033367
+        ],
+        "pinNormal": [
+          -0.61159,
+          0.09588,
+          -0.78534
+        ]
+      }
+    },
+    {
+      "id": "trigonum-spinae",
+      "key": "trigonum_spinae",
+      "isLandmark": true,
+      "ru": "Треугольник ости лопатки",
+      "latin": "Trigonum spinae scapulae",
+      "group": "Поверхности и гребни",
+      "surfaceKind": "cortical_bone",
+      "color": "#e07a5f",
+      "recommendedView": "posterior",
+      "sapinNote": "Гладкая плоская треугольная площадка у медиального края лопатки на уровне остистого отростка Th3, от которой берёт начало ость лопатки; скользящая опора сухожилия нижней части трапециевидной мышцы.",
+      "aliases": [
+        "треугольник ости",
+        "треугольник ости лопатки",
+        "корень ости лопатки",
+        "trigonum spinae",
+        "trigonum spinae scapulae"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "right__trigonum_spinae",
+        "triangles": 954,
+        "areaCm2": 3.44,
+        "pinPosition": [
+          -0.068015,
+          1.377017,
+          -0.01252
+        ],
+        "pinNormal": [
+          -0.48118,
+          -0.57651,
+          0.66038
+        ]
+      },
+      "left": {
+        "meshName": "left__trigonum_spinae",
+        "triangles": 932,
+        "areaCm2": 3.48,
+        "pinPosition": [
+          0.068167,
+          1.376935,
+          -0.012729
+        ],
+        "pinNormal": [
+          0.5251,
+          -0.55932,
+          0.64143
+        ]
+      }
+    },
+    {
+      "id": "collum-scapulae",
+      "key": "collum_scapulae",
+      "isLandmark": true,
+      "ru": "Шейка лопатки",
+      "latin": "Collum scapulae",
+      "group": "Суставные ориентиры",
+      "surfaceKind": "cortical_bone",
+      "color": "#3d9970",
+      "recommendedView": "lateral",
+      "sapinNote": "Суженный участок кости медиальнее суставной впадины и книзу от большого выреза (остисто-суставной вырезки, incisura spinoglenoidea), соединяющий латеральный угол с телом лопатки; сзади к шейке прилежат надлопаточные сосуды и нерв.",
+      "aliases": [
+        "шейка лопатки",
+        "collum scapulae",
+        "остисто-суставная вырезка"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "right__collum_scapulae",
+        "triangles": 2453,
+        "areaCm2": 9.95,
+        "pinPosition": [
+          -0.131658,
+          1.378842,
+          -0.053847
+        ],
+        "pinNormal": [
+          -0.41656,
+          0.03044,
+          0.9086
+        ]
+      },
+      "left": {
+        "meshName": "left__collum_scapulae",
+        "triangles": 2453,
+        "areaCm2": 9.94,
+        "pinPosition": [
+          0.130845,
+          1.378714,
+          -0.053489
+        ],
+        "pinNormal": [
+          0.4487,
+          0.02259,
+          0.8934
+        ]
+      }
+    },
+    {
+      "id": "angulus-acromii",
+      "key": "angulus_acromii",
+      "isLandmark": true,
+      "ru": "Угол акромиона",
+      "latin": "Angulus acromii",
+      "group": "Отростки",
+      "surfaceKind": "periosteal_rough",
+      "color": "#f28f3b",
+      "recommendedView": "posterior",
+      "sapinNote": "Чётко пальпируемый подкожный заднелатеральный угол (~95°), в котором нижняя губа ости лопатки резко переходит вперёд в латеральный край акромиона; классический антропометрический и клинический ориентир плечевого пояса.",
+      "aliases": [
+        "угол акромиона",
+        "акромиальный угол",
+        "angulus acromii"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "right__angulus_acromii",
+        "triangles": 1434,
+        "areaCm2": 5.79,
+        "pinPosition": [
+          -0.157704,
+          1.415597,
+          -0.037391
+        ],
+        "pinNormal": [
+          0.0812,
+          0.68982,
+          0.71941
+        ]
+      },
+      "left": {
+        "meshName": "left__angulus_acromii",
+        "triangles": 1412,
+        "areaCm2": 5.82,
+        "pinPosition": [
+          0.157274,
+          1.41594,
+          -0.037662
+        ],
+        "pinNormal": [
+          -0.06064,
+          0.72361,
+          0.68754
+        ]
+      }
+    },
+    {
+      "id": "lineae-musculares",
+      "key": "lineae_musculares",
+      "isLandmark": true,
+      "ru": "Мышечные линии подлопаточной ямки",
+      "latin": "Lineae musculares (Fossa subscapularis)",
+      "group": "Поверхности",
+      "surfaceKind": "periosteal_rough",
+      "color": "#3b6eb5",
+      "recommendedView": "anterior",
+      "sapinNote": "Три–четыре косых костных гребешка на рёберной поверхности в подлопаточной ямке, расходящихся от медиального края к шейке лопатки; следы прикрепления внутримышечных сухожильных перегородок подлопаточной мышцы (m. subscapularis).",
+      "aliases": [
+        "мышечные линии",
+        "мышечные гребешки",
+        "lineae musculares"
+      ],
+      "reviewStatus": "expert_medical_review_pending",
+      "right": {
+        "meshName": "right__lineae_musculares",
+        "triangles": 2035,
+        "areaCm2": 32.97,
+        "pinPosition": [
+          -0.10309,
+          1.34253,
+          -0.026723
+        ],
+        "pinNormal": [
+          0.5083,
+          -0.39063,
+          -0.76749
+        ]
+      },
+      "left": {
+        "meshName": "left__lineae_musculares",
+        "triangles": 1531,
+        "areaCm2": 23.77,
+        "pinPosition": [
+          0.101112,
+          1.339909,
+          -0.024108
+        ],
+        "pinNormal": [
+          -0.48084,
+          -0.42094,
+          -0.76916
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+﻿{
+    "schemaVersion":  "1.0.0",
+    "project":  "ClinContour — Unified MSU Student Platform",
+    "releaseKind":  "unified_static_platform",
+    "ownerEvent":  "DOT-CLINCONTOUR-UNIFIED-PUBLISH-20261229-165653",
+    "sourceRepo":  "BulgakovMilan/ffm-anatomy-platform",
+    "sourceBranch":  "feat/msu-unified-platform-20261229",
+    "sourceCommit":  "88cd8b553cdef6a6fa1eaf82f89b43b3e5fa2cf9",
+    "sourceCommitShort":  "88cd8b5",
+    "publishedAt":  "2026-12-29T14:13:02.6772689Z",
+    "publicUrl":  "https://bulgakovmilan.github.io/clincontour/",
+    "basePath":  "/clincontour",
+    "pagesRepo":  "BulgakovMilan/BulgakovMilan.github.io",
+    "pagesBranch":  "main",
+    "preservedUrls":  [
+                          "https://bulgakovmilan.github.io/",
+                          "https://bulgakovmilan.github.io/clincontour-preview/",
+                          "https://bulgakovmilan.github.io/lingua-medica/",
+                          "https://navigator-msu.ru/",
+                          "https://handbook.navigator-msu.ru/"
+                      ],
+    "rollbackPagesBaseCommit":  "540822e942fb4e84a2bb236bc172ad6ef2d50b1c",
+    "customDomainTarget":  "clincontour.navigator-msu.ru (pending 1 CNAME record in Timeweb DNS)",
+    "sections":  {
+                     "home":  "active",
+                     "latin":  "active (full Lingua Medica, shared localStorage origin with /lingua-medica/)",
+                     "anatomy":  "in_development (explicitly labeled)",
+                     "handbook":  "restricted_fail_closed (external invite-only login at https://handbook.navigator-msu.ru/login?returnTo=/portal)"
+                 },
+    "disclaimer":  "Independent student project; not an official MSU platform."
+}

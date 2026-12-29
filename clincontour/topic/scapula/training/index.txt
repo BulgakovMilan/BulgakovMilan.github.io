@@ -1,0 +1,87 @@
+1:"LoadingBoundaryProvider"
+2:I[48815,[],"$1"]
+3:"$Sreact.fragment"
+5:"static/chunks/998-88b5f2bb99f626cf.js"
+6:"static/chunks/5318-96ef48bd882a9852.js"
+7:"static/chunks/5994-bd606fd176f9e64b.js"
+8:"static/chunks/app/layout-9ddc47dcdbe6abad.js"
+9:"ProgressProvider"
+a:I[89179,["998","$5","5318","$6","5994","$7","7177","$8"],"$9"]
+b:I[35292,["998","$5","5318","$6","5994","$7","7177","$8"],"Header"]
+18:I[72085,[],"default",1]
+:HL["/clincontour/_next/static/css/74a4e4eedda662d3.css","style"]
+:HL["/clincontour/_next/static/css/c1f48def76c93f95.css","style"]
+:HL["/clincontour/_next/static/css/f0af00b0c67e39d7.css","style"]
+:HL["/clincontour/_next/static/css/55075c40ddbb6fbb.css","style"]
+4:T55e,(function(){var b="/clincontour";if(!b)return;function rw(u){if(typeof u!=="string")return u;if((u.startsWith("/models/")||u.startsWith("/atlas-full/")||u.startsWith("/images/")||u.startsWith("/latin-app/")||u.startsWith("/fonts/"))&&!u.startsWith(b+"/"))return b+u;var o=window.location.origin;if(u.startsWith(o+"/models/")||u.startsWith(o+"/atlas-full/")||u.startsWith(o+"/images/")||u.startsWith(o+"/latin-app/")||u.startsWith(o+"/fonts/"))return o+b+u.slice(o.length);return u;}var of=window.fetch;if(of){window.fetch=function(i,n){if(typeof i==="string")return of.call(this,rw(i),n);if(typeof URL!=="undefined"&&i instanceof URL){var r=rw(i.toString());return of.call(this,r===i.toString()?i:r,n);}if(i&&typeof i==="object"&&"url"in i&&typeof i.url==="string"){var ru=rw(i.url);if(ru!==i.url)return of.call(this,new Request(ru,i),n);}return of.call(this,i,n);};}var ox=XMLHttpRequest.prototype.open;if(ox){XMLHttpRequest.prototype.open=function(m,u){var a=Array.prototype.slice.call(arguments);if(typeof u==="string")a[1]=rw(u);return ox.apply(this,a);};}document.addEventListener("click",function(e){var el=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(!el)return;var h=el.getAttribute("href");if(h&&(h.startsWith("/models/")||h.startsWith("/atlas-full/")||h.startsWith("/latin-app/"))&&!h.startsWith(b+"/")){el.setAttribute("href",b+h);}},true);})();10:X
+15:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L16","p":false,"v":null}}]]
+13:[["children",{"s":{"n":"mode","t":"d","k":"training","s":[]},"h":512,"d":{"r":"$L14","p":false,"v":"$10"},"c":"$Q15"}]]
+11:[["children",{"s":{"n":"id","t":"d","k":"scapula","s":[]},"h":512,"d":{"r":"$L12","p":false,"v":"$10"},"c":"$Q13"}]]
+e:[["children",{"s":"topic","h":512,"d":{"r":"$Lf","p":false,"v":"$10"},"c":"$Q11"}]]
+0:{"P":null,"c":["","topic","scapula","training",""],"q":"","i":false,"t":{"t":{"s":"","h":532,"d":{"r":["$","$L2",null,{"loading":[["$","div","l",{"className":"container","role":"status","children":[["$","div",null,{"className":"skeleton"}],["$","p",null,{"children":"Загружаем материалы…"}]]}],[],null],"children":["$","$3","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/clincontour/_next/static/css/74a4e4eedda662d3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/clincontour/_next/static/css/c1f48def76c93f95.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/clincontour/_next/static/css/f0af00b0c67e39d7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/clincontour/_next/static/css/55075c40ddbb6fbb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-theme":"light","suppressHydrationWarning":true,"data-static-preview":"true","data-source-sha":"88cd8b553cdef6a6fa1eaf82f89b43b3e5fa2cf9","children":[["$","head",null,{"children":[["$","meta",null,{"name":"theme-color","content":"#7F1D2C"}],["$","meta",null,{"name":"robots","content":"noindex,nofollow"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$4"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem('ffm-theme');if(t!=='dark'&&t!=='light'){var lr=localStorage.getItem('latin_aphorisms_v2');if(lr){var ls=JSON.parse(lr);if(ls&&(ls.theme==='dark'||ls.theme==='light'))t=ls.theme;}}document.documentElement.dataset.theme=t==='dark'?'dark':'light';}catch(e){document.documentElement.dataset.theme='light';}"}}]]}],["$","body",null,{"children":["$","$La",null,{"children":[["$","$Lb",null,{"hqAvailabilityMap":{"femur":"live_3d","temporal-bone":"live_3d","sphenoid-bone":"live_3d","pelvis":"live_3d","cervical-spine":"live_3d","radius-ulna":"live_3d","stomach":"queued_blender_build","cranium-basis":"queued_blender_build","tibia-fibula-pes":"queued_blender_build","thoracic-lumbar-sacrum":"queued_blender_build","respiratory":"queued_blender_build","clavicula":"live_3d","manus-ossa":"live_3d","viscerocranium":"queued_blender_build","costae-sternum":"queued_blender_build","knee-joint":"queued_blender_build","shoulder-myology":"queued_blender_build","vessels-aorta-portal":"queued_blender_build","cranial-peripheral-nerves":"queued_blender_build","endocrine-lymphatic":"queued_blender_build","reproductive-pelvis":"queued_blender_build","spinal-cord":"live_3d","liver-biliary":"queued_blender_build","ear-vestibulocochlear":"queued_blender_build"}}],"$Lc","$Ld"]}]}]]}]]}]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":"$L17","p":false,"v":null}},"m":"$undefined","G":["$18",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"u72FZbBeqh1YdczxUO8LR"}
+19:I[48815,[],""]
+1a:"static/chunks/app/error-d03173c1d5b173fb.js"
+1b:I[32099,["8039","$1a"],"default"]
+1c:I[85139,[],""]
+1d:"static/chunks/app/page-d5362e61d05ba344.js"
+1e:I[70998,["998","$5","5318","$6","8974","$1d"],""]
+1f:I[35292,["998","$5","5318","$6","5994","$7","7177","$8"],"Footer"]
+21:I[65894,[],"OutletBoundary"]
+22:"$Sreact.suspense"
+24:"ViewportBoundary"
+25:I[65894,[],"$24"]
+27:"MetadataBoundary"
+28:I[65894,[],"$27"]
+c:["$","main",null,{"id":"main","tabIndex":-1,"children":["$","$L19",null,{"parallelRouterKey":"children","error":"$1b","errorStyles":[],"errorScripts":null,"template":["$","$L1c",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"container empty","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":"Материал не найден"}],["$","p",null,{"children":"Возможно, он ещё не опубликован."}],["$","$L1e",null,{"href":"/disciplines","className":"button","children":"К дисциплинам"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]
+d:["$","$L1f",null,{"readOnly":true}]
+f:["$","$3","c",{"children":[null,["$","$L19",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L1c",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$3","c",{"children":[null,["$","$L19",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L1c",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+14:["$","$3","c",{"children":[null,["$","$L19",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L1c",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+16:["$","$3","c",{"children":["$L20",null,["$","$L21",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]]}]
+17:["$","$3","h",{"children":[null,["$","$L25",null,{"children":"$L26"}],["$","$L28",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":"$L29"}]}],null]}],null]}]
+2a:"static/chunks/6827-0f108162aa9b72cf.js"
+2b:"static/chunks/4380-95d305576db145e6.js"
+2c:"static/chunks/3065-035edd248bd99e89.js"
+2d:"static/chunks/3776-2b390478e21188fe.js"
+2e:"static/chunks/829-a4eeed61b40a7cfe.js"
+2f:"static/chunks/6567-dbdc438cefc2952e.js"
+30:"static/chunks/app/topic/%5Bid%5D/%5Bmode%5D/page-e0343e4ef98a3cf4.js"
+31:I[13863,["998","$5","5318","$6","6827","$2a","4380","$2b","3065","$2c","3776","$2d","829","$2e","6567","$2f","812","$30"],"Atlas"]
+10:C
+32:T1416,## 1. Что это за кость
+Лопатка (scapula) — парная плоская кость треугольной формы, входящая вместе с ключицей в состав пояса верхней конечности. Она лежит на заднебоковой поверхности грудной клетки, примерно на уровне II–VII рёбер. Лопатка соединяется с плечевой костью в плечевом суставе, а с ключицей — в акромиально-ключичном. С рёбрами истинного сустава не образует.
+
+## 2. Научитесь ориентировать лопатку
+Латеральный угол утолщён и несёт суставную впадину (cavitas glenoidalis) — она обращена к головке плечевой кости. Ость (spina scapulae) заметна на задней поверхности: значит, поверхность с остью — задняя, а вогнутая, обращённая к рёбрам, — рёберная. Акромион — продолжение ости латерально, а клювовидный отросток выступает вперёд.
+
+## 3. Две поверхности — обязательно
+Рёберная поверхность (facies costalis) вогнута и образует подлопаточную ямку (fossa subscapularis), где располагается подлопаточная мышца. Задняя поверхность (facies posterior) разделена остью лопатки (spina scapulae) на надостную ямку (fossa supraspinata) и подостную ямку (fossa infraspinata). Латерально ость переходит в акромион (acromion), имеющий суставную площадку для ключицы.
+
+## 4. Три края и три угла — обязательно
+Края: верхний (margo superior), медиальный, обращённый к позвоночному столбу (margo medialis), и латеральный, более утолщённый (margo lateralis). Углы: верхний (angulus superior), нижний (angulus inferior), латеральный (angulus lateralis). У латерального угла находятся шейка лопатки (collum scapulae) и суставная впадина (cavitas glenoidalis).
+
+## 5. Отростки и костные ориентиры — обязательно
+От ости кнаружи отходит акромион (acromion), который сочленяется с акромиальным концом ключицы. Клювовидный отросток (processus coracoideus) выступает вперёд в верхнелатеральной части лопатки и служит местом прикрепления мышц и связок. На верхнем крае рядом с его основанием находится вырезка лопатки (incisura scapulae).
+
+## 6. Что знать вторым приоритетом
+Над суставной впадиной расположен надсуставной бугорок (tuberculum supraglenoidale), под ней — подсуставной бугорок (tuberculum infraglenoidale). Они связаны с началом длинных головок двуглавой и трёхглавой мышц плеча соответственно. Суставная впадина относительно неглубокая; подвижность плечевого сустава сочетается с необходимостью мышечной и связочной стабилизации.
+
+## 7. Вопросы, на которых часто путаются
+Не называйте акромион суставной впадиной: акромион соединяется с ключицей, а суставная впадина — с головкой плечевой кости. Не перепутайте рёберную поверхность и заднюю: ость есть именно сзади. Не говорите, что лопатка образует обычный сустав с рёбрами: движение по грудной клетке обеспечивается мышцами.
+
+## Как закреплять тему
+Вращайте модель рядом с теорией и выбирайте выделенные термины. Самопроверка на модели охватывает только три целые кости с отдельными ID: лопатку, ключицу и плечевую кость. Внутрикостные ориентиры пока не сегментированы и не оцениваются. Затем пройдите обычный тест и прочитайте готовый связный ответ преподавателю.33:Ta24,Лопатка, scapula, — парная плоская кость треугольной формы, которая вместе с ключицей образует пояс верхней конечности. Она расположена на заднебоковой поверхности грудной клетки примерно на уровне второго–седьмого рёбер.
+
+У лопатки различают две поверхности. Рёберная поверхность — facies costalis — обращена к грудной клетке, вогнута и образует подлопаточную ямку — fossa subscapularis. Задняя поверхность — facies posterior — разделена остью лопатки, spina scapulae, на надостную ямку — fossa supraspinata — и подостную ямку — fossa infraspinata. Ость латерально продолжается в акромион — acromion, который сочленяется с ключицей.
+
+Лопатка имеет три края: верхний — margo superior, медиальный — margo medialis и латеральный — margo lateralis. Также различают три угла: верхний — angulus superior, нижний — angulus inferior и латеральный — angulus lateralis.
+
+Кроме акромиона, у лопатки есть клювовидный отросток — processus coracoideus, направленный вперёд. На верхнем крае расположена вырезка лопатки — incisura scapulae.
+
+Латеральный угол утолщён; здесь находятся шейка лопатки — collum scapulae — и суставная впадина — cavitas glenoidalis, которая сочленяется с головкой плечевой кости и участвует в образовании плечевого сустава. Над впадиной расположен надсуставной бугорок — tuberculum supraglenoidale, а под ней — подсуставной бугорок — tuberculum infraglenoidale.
+
+Таким образом, лопатка служит основой для соединения верхней конечности с поясом, обеспечивает места прикрепления мышц и участвует в образовании плечевого и акромиально-ключичного суставов.20:["$","$L31",null,{"topic":{"id":"scapula","sectionId":"osteology","title":"Лопатка","latin":"Scapula","summary":"Поверхности, отростки и основные ориентиры лопатки. Первый шаг в изучении пояса верхней конечности.","published":true,"minutes":18,"theory":"$32","oralAnswer":"$33","source":"https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle","review":"demo","questions":[{"id":"q-acromion","type":"single","prompt":"Как называется латеральное продолжение ости лопатки?","options":[{"id":"a","text":"Акромион"},{"id":"b","text":"Суставная впадина"},{"id":"c","text":"Нижний угол"}],"answer":["a"],"explanation":"Латерально ость продолжается в акромион. Вернитесь к разделу «Ость и акромион», если перепутали ориентиры."},{"id":"q-glenoid","type":"single","prompt":"С чем сочленяется суставная впадина лопатки?","options":[{"id":"a","text":"С грудиной"},{"id":"b","text":"С головкой плечевой кости"},{"id":"c","text":"С первым ребром"}],"answer":["b"],"explanation":"Суставная впадина участвует в образовании плечевого сустава вместе с головкой плечевой кости."},{"id":"q-latin","type":"short","prompt":"Введите латинское название акромиона.","options":[],"answer":["acromion"],"explanation":"Латинский термин — acromion. Регистр и пробелы по краям не учитываются."},{"id":"q-oral","type":"oral","prompt":"Как вы отличите ость лопатки от суставной впадины?","options":[],"answer":["Ость — выступ на задней поверхности, продолжающийся в акромион. Суставная впадина расположена латерально и сочленяется с головкой плечевой кости."],"explanation":"Критерии самопроверки: названы расположение, связь ости с акромионом и суставная функция впадины. Автоматическая оценка не выставляется."},{"id":"s-acromion","type":"structure","prompt":"Укажите акромион — acromion","options":[],"answer":["acromion"],"explanation":"На техническом стенде акромиону соответствует куб. Это проверка механизма выбора, а не знания анатомии."},{"id":"s-spine","type":"structure","prompt":"Укажите ость лопатки — spina scapulae","options":[],"answer":["spine"],"explanation":"На техническом стенде ID spine назначен бруску."},{"id":"s-glenoid","type":"structure","prompt":"Укажите суставную впадину — cavitas glenoidalis","options":[],"answer":["glenoid"],"explanation":"На техническом стенде ID glenoid назначен кольцу."}],"terms":[{"id":"acromion","ru":"Акромион","la":"acromion","description":"Латеральное продолжение ости лопатки. На тестовом стенде обозначен отдельным кубом; его положение не передаёт анатомию.","position":[1.25,0.8,0],"shape":"box","scale":[0.65,0.45,0.6]},{"id":"spine","ru":"Ость лопатки","la":"spina scapulae","description":"Ориентир задней поверхности. На тестовом стенде обозначена условным бруском.","position":[-0.7,0.25,0],"shape":"box","scale":[1.2,0.28,0.45]},{"id":"glenoid","ru":"Суставная впадина","la":"cavitas glenoidalis","description":"Сочленяется с головкой плечевой кости. На тестовом стенде обозначена кольцом.","position":[0.7,-0.85,0],"shape":"torus","scale":[0.65,0.65,0.65]}],"model":"scapula"},"training":true}]
+26:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+34:I[39907,[],"IconMark"]
+23:null
+29:[["$","title","0",{"children":"КлинКонтур — учебная платформа для студентов МГУ"}],["$","meta","1",{"name":"description","content":"Независимая студенческая учебная платформа: медицинская латынь (Lingua Medica), анатомия 3D (в разработке) и закрытый справочник."}],["$","link","2",{"rel":"icon","href":"/clincontour/icon.svg?93b03bd292f1f8b2","type":"image/svg+xml","sizes":"any"}],["$","$L34","3",{}]]
