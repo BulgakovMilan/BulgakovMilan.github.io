@@ -1,11 +1,22 @@
-﻿{
-    "project":  "clincontour",
-    "directive":  "DOT-CLINCONTOUR-LESSON-UX-20261229-235524",
+{
+    "theoryCoverage":  {
+                           "sapinComprehensiveTopics":  12,
+                           "editorialExpandedTopics":  12,
+                           "coupledModulesDeepened":  1,
+                           "totalCoupledModules":  30,
+                           "draftStubTopics":  39,
+                           "totalTopics":  63
+                       },
+    "sourceSha":  "e426b8316422f6cc54637575ed3392a258d15308",
     "sourceRepo":  "03-Anatomy-Unified-Platform",
-    "sourceBranch":  "feat/msu-unified-platform-20261229",
-    "sourceSha":  "b3734d9ad1aa73e1ca6f85826b625055eab27961",
-    "previousSourceSha":  "4cc25459130c476238836362dc4861a49d570355",
-    "previousLivePagesSha":  "77145715996e56c67c7c0ca04dd5166921b9f91c",
-    "publishedAt":  "2026-12-30T01:24:15.3690679+03:00",
-    "standaloneLinguaMedicaUntouched":  true
+    "directive":  "DOT-CLINCONTOUR-THEORY-COMPLETENESS-20261230-013726",
+    "clinicalCertificationStatus":  "EXPERT_MEDICAL_REVIEW_PENDING",
+    "publishedAt":  "2026-12-30T04:55:11.0234959+03:00",
+    "afterWebglAudit":  "32/32 PASS",
+    "previousLivePagesSha":  "c70a0d967ffd363fb6083d08396485b2033f792b",
+    "resumeDirective":  "DOT-CLINCONTOUR-THEORY-RESUME-20261230-041648",
+    "medicalReviewerVerdict":  "PASS_WITH_ZERO_CRITICAL",
+    "medicalReviewerSession":  "b881b51b-8bb8-4693-948a-8508bad85432",
+    "product":  "ClinContour",
+    "sourceBranch":  "feat/msu-unified-platform-20261229"
 }
